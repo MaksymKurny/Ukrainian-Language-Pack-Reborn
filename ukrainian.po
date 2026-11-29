@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-11-28 18:42\n"
+"PO-Revision-Date: 2026-11-29 18:55\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -63336,7 +63336,7 @@ msgstr "Un moment, гра вже розпочалась."
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY"
 msgid "It's missing the key ingredient! The flaghole!"
-msgstr ""
+msgstr "Полю бракує ключового інгредієнта! Лунки!"
 
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM"
@@ -63371,7 +63371,7 @@ msgstr "Не думаю, що привид це оцінить."
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN"
 msgid "It is stuck!"
-msgstr ""
+msgstr "Застрягло!"
 
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG"
@@ -64326,7 +64326,7 @@ msgstr "Маю надію, що це допоможе."
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING"
 msgid "It seems the rocks are allergic to the enlightened!"
-msgstr ""
+msgstr "Схоже, каміння має алергію на просвітлених!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_DUSK
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_DUSK"
@@ -64606,12 +64606,12 @@ msgstr "Не знаю, що він зробив, але ясність розу�
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_GRUE_NOCHARLIE
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_GRUE_NOCHARLIE"
 msgid "What the devil!"
-msgstr ""
+msgstr "Якого біса!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_GRUE_NOCHARLIE_ATTACK
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_GRUE_NOCHARLIE_ATTACK"
 msgid "Gah! I do believe something bit me!"
-msgstr ""
+msgstr "Ай! Здається, мене щось укусило!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
@@ -65281,7 +65281,7 @@ msgstr "А-а-а!"
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_STOMP_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_STOMP_SHROUDEN"
 msgid "Like crushing the grapes... or a giant grape!"
-msgstr ""
+msgstr "Немов чавити виноград... або велетенську виноградину!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_TALK_TO_PLANTS.1
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_TALK_TO_PLANTS.1"
@@ -66146,7 +66146,7 @@ msgstr "Маленький овоч приготував її сам."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_ROCKY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_ROCKY"
 msgid "Now it can protect my squishy body!"
-msgstr ""
+msgstr "Тепер моя начинка буде надійно захищена!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_SANITY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_SANITY"
@@ -66266,7 +66266,7 @@ msgstr "Вона готова."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING"
 msgid "Oh dear, oh dear! It's watching me!"
-msgstr ""
+msgstr "Ой леле, лелечко! Воно дивиться на мене!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_KEY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_KEY"
@@ -66291,32 +66291,32 @@ msgstr "Тут зроблено написи якоюсь мовою?"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC"
 msgid "I've never prepared giant bat larynx."
-msgstr ""
+msgstr "Я ще ніколи не готував гортань велетенського кажана."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL"
 msgid "A most elevated presentation."
-msgstr ""
+msgstr "Презентація цієї страви виходить за межі гравітації."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC"
 msgid "No amount of lemon or butter will make that appealing."
-msgstr ""
+msgstr "Жодне у світі масло або лимон не здатні надати їй апетитного вигляду."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL"
 msgid "A most elevated presentation."
-msgstr ""
+msgstr "Презентація цієї страви виходить за межі гравітації."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC"
 msgid "It smells quite foul!"
-msgstr ""
+msgstr "Вони жахливо смердять!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL"
 msgid "A most elevated presentation."
-msgstr ""
+msgstr "Презентація цієї страви виходить за межі гравітації."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RUBBLE.LINE_1
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ATRIUM_RUBBLE.LINE_1"
@@ -66476,12 +66476,12 @@ msgstr "Його приготували з міцних інгредієнтів
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT.ACID
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT.ACID"
 msgid "That bat has bad breath!"
-msgstr ""
+msgstr "У того кажана смердить із рота!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT.GENERIC"
 msgid "If I only had a bat..."
-msgstr ""
+msgstr "Якби ж то зловити мені кажана..."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBAT"
@@ -66491,12 +66491,12 @@ msgstr "Жахливе знаряддя."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBOSSCAVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBOSSCAVE.GENERIC"
 msgid "Oh no, is something inside?"
-msgstr ""
+msgstr "О ні, там хтось є?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBOSSCAVE.VACANT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BATBOSSCAVE.VACANT"
 msgid "Nobody home?"
-msgstr ""
+msgstr "Нікого немає вдома?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BATCAVE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BATCAVE"
@@ -66591,22 +66591,22 @@ msgstr "Не вистачає часнику..."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS.ACID"
 msgid "It's out of control!"
-msgstr ""
+msgstr "Він із глузду зсунувся!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS.GENERIC"
 msgid "Goodness! It has a taste for blood!"
-msgstr ""
+msgstr "Лишенько! Йому до смаку кров!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSSCORPSEHAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSSCORPSEHAT"
 msgid "Can I just cook it and eat it instead?"
-msgstr ""
+msgstr "Може, просто зготувати його та з'їсти?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BAT_BOSS_SHADOW"
 msgid "A flying shadow, oh my!"
-msgstr ""
+msgstr "Летюча тінь, лишенько!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.BEARDHAIR
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.BEARDHAIR"
@@ -67901,97 +67901,97 @@ msgstr "Доволі вибаглива група відвідувачів."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFBALL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFBALL"
 msgid "Look at those cute little dimples!"
-msgstr ""
+msgstr "Які в нього милі маленькі ямочки!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFCLUB
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFCLUB"
 msgid "A gentle instrument!"
-msgstr ""
+msgstr "Делікатний інструмент!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY"
 msgid "If I don't arrange it the same as before, will the outcome be different?"
-msgstr ""
+msgstr "Якщо я не розставлю все так само, як раніше, чи зміниться від цього результат?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY"
 msgid "This course is but an appetizer."
-msgstr ""
+msgstr "Це всього-на-всього закуска."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD"
 msgid "Now we are spicing things up!"
-msgstr ""
+msgstr "А ось цей уже для справжніх гострих відчуттів!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM"
 msgid "Medium! Just the way I like it!"
-msgstr ""
+msgstr "Солодка середина! Саме таке мені до вподоби!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT"
 msgid "Aren't you quite the unwelcome guest!"
-msgstr ""
+msgstr "А ось ти в цьому закладі небажаний гість!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN"
 msgid "The wind is an unwelcome guest!"
-msgstr ""
+msgstr "Вітру в цьому закладі не дуже раді!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE"
 msgid "Simple, it holds the course together."
-msgstr ""
+msgstr "Хоч і проста, але на ній тримається гра."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL"
 msgid "Like a nightmare soufflé."
-msgstr ""
+msgstr "Немов суфле з кошмару."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER"
 msgid "It would make a real mess of dinner!"
-msgstr ""
+msgstr "На такій вечерю не подаси, усе розлетиться!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING"
 msgid "I wonder if it can flip crepes."
-msgstr ""
+msgstr "Цікаво, чи можна ним перевертати млинці."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE"
 msgid "It has fast digestion."
-msgstr ""
+msgstr "Вона має швидке травлення."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_HOLE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_HOLE"
 msgid "The ball is delivered here!"
-msgstr ""
+msgstr "М'яч подають сюди!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT"
 msgid "Where shall we end?"
-msgstr ""
+msgstr "Де б нам поставити крапку?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC"
 msgid "All I need now is a token."
-msgstr ""
+msgstr "Зараз я потребую лише жетона."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
 msgid "It's missing the key ingredient! The flaghole!"
-msgstr ""
+msgstr "Полю бракує ключового інгредієнта! Лунки!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
 msgid "The game has already begun!"
-msgstr ""
+msgstr "Гра вже почалася!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT"
 msgid "Where should we begin?"
-msgstr ""
+msgstr "Де б нам почати?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_HERDING_CHICK
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CARNIVALGAME_HERDING_CHICK"
@@ -68431,12 +68431,12 @@ msgstr "Якщо поєднати його з грилем і додати м'я
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIEARENA_SPIKE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIEARENA_SPIKE"
 msgid "So menacing!"
-msgstr ""
+msgstr "Яка страхітлива!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIEARENA_TELEPORTER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIEARENA_TELEPORTER"
 msgid "Oh! I must remember to take all my things!"
-msgstr ""
+msgstr "О! Мені слід не забути прихопити з собою всі речі!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIERESIDUE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIERESIDUE"
@@ -68451,7 +68451,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_BOSS"
 msgid "How can she be even more terrifying?"
-msgstr ""
+msgstr "Як їй удалося зробитися ще страшнішою?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_HAND
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_HAND"
@@ -68471,17 +68471,17 @@ msgstr "П'єса? Тут?"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.GENERIC"
 msgid "Mon dieu... Is that the face I've seen peering from the shadows?"
-msgstr ""
+msgstr "Mon dieu... Невже це те саме обличчя, що визирало до мене з тіні?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.SCENE2
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.SCENE2"
 msgid "She's cooking up something big!"
-msgstr ""
+msgstr "Ох і добрячу ж кашу вона заварила!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.SCENE3
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_NPC.SCENE3"
 msgid "She's cooking up something big!"
-msgstr ""
+msgstr "Ох і добрячу ж кашу вона заварила!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_STAGE_POST
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHARLIE_STAGE_POST"
@@ -68516,7 +68516,7 @@ msgstr "У такому вигляді вона мені подобається 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW"
 msgid "Ugh, I can still feel it on my head."
-msgstr ""
+msgstr "Ох, я досі відчуваю його на своїй голові."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_BEARGER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_BEARGER"
@@ -68566,7 +68566,7 @@ msgstr "Ну хоча б він не намагається поцупити м�
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_CHARLIE_BOSS"
 msgid "I wonder what happened to her?"
-msgstr ""
+msgstr "Цікаво, що з нею сталося?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_CLAYHOUND
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_CLAYHOUND"
@@ -68696,7 +68696,7 @@ msgstr "Маю надію, що вона не стане поганим прик
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW"
 msgid "I'll never look at lobster the same way again."
-msgstr ""
+msgstr "Я вже ніколи не дивитимуся на лобстера так само, як раніше."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_ROOK.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_ROOK.GENERIC"
@@ -68716,7 +68716,7 @@ msgstr "Схоже, він уважав себе вершиною харчово
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_SHROUDEN"
 msgid "I never want to see that thing again!"
-msgstr ""
+msgstr "Я більше ніколи не хочу його бачити!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_STALKER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_STALKER"
@@ -68761,7 +68761,7 @@ msgstr "Він мав неабиякий апетит."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW"
 msgid "It had a hunger that could not be satiated."
-msgstr ""
+msgstr "Воно мало такий голод, який неможливо було погамувати."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_YOTD
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_YOTD"
@@ -71841,12 +71841,12 @@ msgstr "Така жвава!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.KING_CANE.EMPTY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.KING_CANE.EMPTY"
 msgid "It is missing the key ingredient!"
-msgstr ""
+msgstr "Йому бракує ключового інгредієнта!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.KING_CANE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.KING_CANE.GENERIC"
 msgid "It seems a powerful instrument!"
-msgstr ""
+msgstr "Схоже, це могутнє знаряддя!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.KITCOONDECOR1.BURNT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.KITCOONDECOR1.BURNT"
@@ -72596,7 +72596,7 @@ msgstr "Вже час для маскараду?"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MASK_CHARLIE_BOSSHAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MASK_CHARLIE_BOSSHAT"
 msgid "A face of horror."
-msgstr ""
+msgstr "Обличчя жаху."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MASK_DOLLBROKENHAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MASK_DOLLBROKENHAT"
@@ -75211,7 +75211,7 @@ msgstr "Фіолетове кам'яне око."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.QUEEN_TORCH
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.QUEEN_TORCH"
 msgid "It will make a lovely night light!"
-msgstr ""
+msgstr "З нього вийде гарненький нічничок!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.RABBIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RABBIT.GENERIC"
@@ -75566,37 +75566,37 @@ msgstr "Брили розміром з укус."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.ACID
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.ACID"
 msgid "That lobster is shrinking!"
-msgstr ""
+msgstr "Той лобстер тане на очах!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.BOULDER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.BOULDER"
 msgid "Don't you go rolling off on me."
-msgstr ""
+msgstr "Тільки не стань для мене каменем спотикання."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY.GENERIC"
 msgid "Hmm... I would have to be careful to not chip a tooth."
-msgstr ""
+msgstr "Хм-м... Треба бути обережним, щоб не зламати об нього зуб."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.ACID"
 msgid "That doesn't look like butter!"
-msgstr ""
+msgstr "Не думаю, що то на ньому масло!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.BOULDER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.BOULDER"
 msgid "That boulder looks off."
-msgstr ""
+msgstr "Ця брила якась дивна."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS.GENERIC"
 msgid "I'm going to need a lot of lemon and butter!"
-msgstr ""
+msgstr "Мені знадобиться чимало масла та лимонів!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCKY_BOSS_SHADOW"
 msgid "That lobster has turned."
-msgstr ""
+msgstr "Той лобстер зіпсований."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN"
@@ -76251,12 +76251,12 @@ msgstr "Лишенько. Я не впевнений, що вона мені д�
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SHROUDEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SHROUDEN.GENERIC"
 msgid "I would like to wake up from this nightmare."
-msgstr ""
+msgstr "Я б жадав прокинутися від цього кошмару."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SHROUDEN.PUDDLE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SHROUDEN.PUDDLE"
 msgid "Perhaps I should crush that terrible eye!"
-msgstr ""
+msgstr "Мабуть, мені слід роздавити те жахливе око!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SIESTAHUT.BURNT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SIESTAHUT.BURNT"
@@ -78516,7 +78516,7 @@ msgstr "Лишенько, він гниє."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "It must be strange seeing your old self."
-msgstr ""
+msgstr "Це, мабуть, дивно бачити себе минулого."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE2"
@@ -80246,7 +80246,7 @@ msgstr "Той черв має голодний вигляд!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WORM_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WORM_BOSS_SHADOW"
 msgid "That is a lot of dark meat!"
-msgstr ""
+msgstr "Ціла купа темного м'яса!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WORTOX.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WORTOX.ATTACKER"
@@ -272131,7 +272131,7 @@ msgstr "Варлі не дає мені зазирнути всередину. �
 #. STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.OPEN_CRAFTING.SHADOWMAGIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.OPEN_CRAFTING.SHADOWMAGIC"
 msgid "I don't think he knows how to use it."
-msgstr "Не думаю, що він уміє користуватися нею."
+msgstr "Не думаю, що він уміє користуватися ним."
 
 #. STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.PICK.NOTHING_INSIDE
 msgctxt "STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.PICK.NOTHING_INSIDE"
@@ -286136,7 +286136,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.SPIDERQUEEN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.SPIDERQUEEN"
 msgid "Your majesty, please don't hurt me!"
-msgstr ""
+msgstr "Ваша величносте, прошу, не кривдьте мене!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.SPIDERQUEENCORPSE.BURNING
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.SPIDERQUEENCORPSE.BURNING"
@@ -288341,27 +288341,27 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.ATTACKER"
 msgid "Hyuyuyu, I don't think she liked my last prank."
-msgstr ""
+msgstr "Ху-ху-ху, схоже, мій розіграш їй не сподобався."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.FIRESTARTER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.FIRESTARTER"
 msgid "Oooh, mind if I join in?"
-msgstr ""
+msgstr "О-о-о, дозволите приєднатися?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.GENERIC"
 msgid "Have you been anytime interesting lately, %s?"
-msgstr "Куди тебе часом заносить, %s?"
+msgstr "І куди вас часом заносить, %s?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.GHOST"
 msgid "You're looking much tastier than usual, %s!"
-msgstr "Ти сьогодні апетитніше, ніж зазвичай, %s!"
+msgstr "Ви сьогодні апетитніше, ніж зазвичай, %s!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.MURDERER"
 msgid "You wouldn't kill an imp in the prime of his life, would you?"
-msgstr ""
+msgstr "Не станете ж ви вбивати біса в розквіті сил?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WANDA.REVIVER"
@@ -288451,17 +288451,17 @@ msgstr "%s просто обожнює їжу. Не збагну цих люде
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.GHOST"
 msgid "The culinarian's become the culination, hyuyu!"
-msgstr ""
+msgstr "Кухар докуховарився, ху-ху!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.MURDERER"
 msgid "Don't hurt me-hee-hee!"
-msgstr ""
+msgstr "Тільки не кривдьте мене-е-е!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WARLY.REVIVER"
 msgid "I guess %s doesn't have a taste for souls."
-msgstr "Певне, душі тобі не до смаку, %s."
+msgstr "Певне, душі вам не до смаку, %s."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAR_BLUEPRINT
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAR_BLUEPRINT"
@@ -288611,27 +288611,27 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.ATTACKER"
 msgid "Not the horns!"
-msgstr ""
+msgstr "Роги не чіпайте!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.FIRESTARTER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.FIRESTARTER"
 msgid "%s, you have a funnybone after all!"
-msgstr "%s, то в тебе все-таки є почуття гумору!"
+msgstr "%s, то у вас таки є почуття гумору!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.GENERIC"
 msgid "He has a bit of magic, that one."
-msgstr ""
+msgstr "А він щось тямить у чарах."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.GHOST"
 msgid "What a tasty looking soul!"
-msgstr ""
+msgstr "Яка ж апетитна душа!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.MURDERER"
 msgid "Eep! Don't banish me from this plane!"
-msgstr ""
+msgstr "Йой! Не проганяйте мене з цього виміру!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELL.REVIVER"
@@ -288641,7 +288641,7 @@ msgstr "Спасибі, спасибі, %s!"
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELLJOURNAL.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WAXWELLJOURNAL.GENERIC"
 msgid "I don't think he knows how to use it."
-msgstr ""
+msgstr "Не думаю, що він уміє користуватися ним."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WEBBER.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WEBBER.ATTACKER"
@@ -288691,7 +288691,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.ATTACKER"
 msgid "I don't like the game you're playing."
-msgstr ""
+msgstr "Не до вподоби мені твої ігри."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.FIRESTARTER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.FIRESTARTER"
@@ -288701,27 +288701,27 @@ msgstr "Ху-ху, оце так чорний гумор, %s!"
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.GENERIC"
 msgid "Do my claws scare you? Hyuyu!"
-msgstr ""
+msgstr "Мої кігтики тебе лякають? Ху-ху!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.GHOST"
 msgid "Don't worry, I'm not gonna eat you."
-msgstr ""
+msgstr "Та не бійся, не з'їм я тебе."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.MURDERER"
 msgid "I was just playing around! Please don't hurt me!"
-msgstr ""
+msgstr "Я ж просто граюся! Прошу, не ображай мене!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY.REVIVER"
 msgid "Thanks for not eating that soul, %s!"
-msgstr ""
+msgstr "Спасибі, що не їси цю душу, %s!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY_RESURRECTIONGRAVE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WENDY_RESURRECTIONGRAVE"
 msgid "A just-in-case vase!"
-msgstr ""
+msgstr "Клас! Ваза про запас!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WEREITEM_BEAVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WEREITEM_BEAVER"
@@ -288741,32 +288741,32 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.ATTACKER"
 msgid "Those punches weren't part of the bit!"
-msgstr ""
+msgstr "Агов, ударів у сценарії не було!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.FIRESTARTER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.FIRESTARTER"
 msgid "Ooohoohoo, what have you been up to?"
-msgstr ""
+msgstr "У-ху-ху, і що ти тут удумав?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.GENERIC"
 msgid "%s, let's practice our routine!"
-msgstr ""
+msgstr "%s, потренуймо наш номер!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.GHOST"
 msgid "%s, did you get more delicious?"
-msgstr ""
+msgstr "%s, тепер ти смакуєш іще краще?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.MURDERER"
 msgid "Don't hurt me, %s!"
-msgstr ""
+msgstr "Не ображай мене, %s!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WES.REVIVER"
 msgid "Thank-you, thank-you, funny friend!"
-msgstr ""
+msgstr "Спасибі, спасибі, кумедний друже!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WETGOOP
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WETGOOP"
@@ -288791,32 +288791,32 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.ATTACKER"
 msgid "I'm sorry about the exploding pen gag, hyuyu!"
-msgstr ""
+msgstr "Даруйте за той жарт із вибуховою ручкою, ху-ху!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.FIRESTARTER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.FIRESTARTER"
 msgid "You're having too much fun, %s!"
-msgstr ""
+msgstr "Ви, здається, аж надто захопилися, %s!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.GENERIC"
 msgid "%s needs to have some fun."
-msgstr ""
+msgstr "%s, вам би трохи розважитися."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.GHOST
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.GHOST"
 msgid "Mmm, fresh soul!"
-msgstr ""
+msgstr "М-м-м, свіженька душа!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.MURDERER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.MURDERER"
 msgid "Hyuyu! Please don't kill me!"
-msgstr ""
+msgstr "Ху-ху! Прошу, не вбивайте мене!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.REVIVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WICKERBOTTOM.REVIVER"
 msgid "%s wouldn't lose a soul so easily!"
-msgstr ""
+msgstr "%s, від вас душа так легко не вислизне!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WILLOW.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WILLOW.ATTACKER"
@@ -289746,117 +289746,117 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_BEE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_BEE"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_CHESS
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_CHESS"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_COLD
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_COLD"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_DIGESTION
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_DIGESTION"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_HEAT
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_HEAT"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_LIGHT
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_LIGHT"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_LIGHT2
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_LIGHT2"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHEALTH
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHEALTH"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHEALTH2
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHEALTH2"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHUNGER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHUNGER"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHUNGER1
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXHUNGER1"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXSANITY
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXSANITY"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXSANITY1
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MAXSANITY1"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MOVESPEED
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MOVESPEED"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MOVESPEED2
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MOVESPEED2"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MUSIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_MUSIC"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_NIGHTVISION
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_NIGHTVISION"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_RADAR
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_RADAR"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SCREECH
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SCREECH"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SHIELDING
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SHIELDING"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SPIN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_SPIN"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_STACKSIZE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_STACKSIZE"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_TASER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78MODULE_TASER"
 msgid "Are you the brightest bulb of the bunch?"
-msgstr ""
+msgstr "То ти в нас світла голова?"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78_BACKUPBODY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.WX78_BACKUPBODY.GENERIC"
