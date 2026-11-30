@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-11-29 18:55\n"
+"PO-Revision-Date: 2026-11-30 18:51\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -24861,7 +24861,7 @@ msgstr "Ми можемо почекати, поки гра скінчиться
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY"
 msgid "We can't play until there's a flaghole, Woby!"
-msgstr ""
+msgstr "Ми не можемо грати без лунки, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM"
@@ -24896,7 +24896,7 @@ msgstr "Здається, цей привид уже звик до такого 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN"
 msgid "It won't come out, Woby!"
-msgstr ""
+msgstr "Він не виймається, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG"
@@ -25876,7 +25876,7 @@ msgstr "Це має допомогти... Можливо."
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING"
 msgid "These rocks don't like it when we're enlightened, Woby!"
-msgstr ""
+msgstr "Цим каменюччям не до вподоби наша просвітленість, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_DUSK
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_DUSK"
@@ -26101,12 +26101,12 @@ msgstr "Хм. Мені одному здається, що атмосфера т
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_GRUE_NOCHARLIE
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_GRUE_NOCHARLIE"
 msgid "Woah! What are you?"
-msgstr ""
+msgstr "Ого! А ти що таке?"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_GRUE_NOCHARLIE_ATTACK
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_GRUE_NOCHARLIE_ATTACK"
 msgid "Hey w-wait- I thought we could be friends!"
-msgstr ""
+msgstr "Агов, с-стривайте... Я думав, ми будемо друзями!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
@@ -26796,7 +26796,7 @@ msgstr "Йой! Мене аж до душі пробрало!"
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_STOMP_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_STOMP_SHROUDEN"
 msgid "This is so gross! I love it!"
-msgstr ""
+msgstr "Яка ж бридота! Мені подобається!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_STORYTELLING_ABORT_FIREWENTOUT.1
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_STORYTELLING_ABORT_FIREWENTOUT.1"
@@ -27921,7 +27921,7 @@ msgstr "Е-ех. Чому я не можу її носити?"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_ROCKY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_ROCKY"
 msgid "Aww the lobster man gave his shell for us."
-msgstr ""
+msgstr "Лобстерисько поділилося з нами своїм панциром. Як мило."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_SANITY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_SANITY"
@@ -28041,7 +28041,7 @@ msgstr "Вона працює!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING"
 msgid "That is the scariest eye I've ever seen in my life, Woby! So cool!"
-msgstr ""
+msgstr "Це найстрашніше око, яке я коли-небудь бачив у житті, Вобі! Крутезно!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_KEY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_KEY"
@@ -28066,32 +28066,32 @@ msgstr "І що це все означає?!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC"
 msgid "I think it's its voice box, Woby."
-msgstr ""
+msgstr "Схоже, це його голосовий апарат, Вобі."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL"
 msgid "Neat! It's floating, Woby!"
-msgstr ""
+msgstr "Круто! Вона літає, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC"
 msgid "It's the big lobster man's claw!"
-msgstr ""
+msgstr "Це клешня того лобстериська!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL"
 msgid "Neat! It's floating, Woby!"
-msgstr ""
+msgstr "Круто! Вона літає, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC"
 msgid "Look at all those worm guts!"
-msgstr ""
+msgstr "Які ж здоровезні нутрощі були в того черва!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL"
 msgid "Neat! It's floating, Woby!"
-msgstr ""
+msgstr "Круто! Вони літають, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RUBBLE.LINE_1
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ATRIUM_RUBBLE.LINE_1"
@@ -28251,12 +28251,12 @@ msgstr "Навряд чи ми зможемо його розколоти."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT.ACID
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT.ACID"
 msgid "It's gone batty! Get it, Woby?"
-msgstr ""
+msgstr "Кажу тобі, той кажан зовсім озвірів! Зрозуміла жарт, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT.GENERIC"
 msgid "Maybe if we're lucky it'll turn into a vampire!"
-msgstr ""
+msgstr "Може, якщо нам пощастить, він перетвориться на вампіра!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBAT"
@@ -28266,12 +28266,12 @@ msgstr "Віддубашу кажаном!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBOSSCAVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBOSSCAVE.GENERIC"
 msgid "Stay back, Woby! Something's watching us!"
-msgstr ""
+msgstr "Не підходь, Вобі! На нас хтось дивиться!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBOSSCAVE.VACANT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BATBOSSCAVE.VACANT"
 msgid "I think no one's home, Woby."
-msgstr ""
+msgstr "Гадаю, нікого немає вдома, Вобі."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BATCAVE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BATCAVE"
@@ -28366,22 +28366,22 @@ msgstr "Е-е... Вобі, не хочеш скуштувати?"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS.ACID"
 msgid "It's sure drooling something awful!"
-msgstr ""
+msgstr "З його рота тече щось дуже жахливе!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS.GENERIC"
 msgid "A real vampire bat!"
-msgstr ""
+msgstr "Справжній кажан-вампір!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSSCORPSEHAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSSCORPSEHAT"
 msgid "There's nothing in the Pinetree manual about wearing a bat on my head."
-msgstr ""
+msgstr "У моєму «Довіднику скаута Шишколісся» нічого не сказано про носіння кажанів на голові."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BAT_BOSS_SHADOW"
 msgid "See Wobes? That's called a shadow-bat-dog."
-msgstr ""
+msgstr "Бачиш, Вобі? Він зветься тіньовий кажанопес."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BEARDHAIR
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BEARDHAIR"
@@ -29676,97 +29676,97 @@ msgstr "На перший погляд, не так уже й складно!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFBALL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFBALL"
 msgid "Remember not to chase this ball, Woby!"
-msgstr ""
+msgstr "Тобі не слід ганятися за цим м'ячем, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFCLUB
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFCLUB"
 msgid "It's all about control, see? Not power. Just careful aim, steady hands and good attitude!"
-msgstr ""
+msgstr "Тут усе залежить від контролю, розумієш? Не від сили. Лише точність, тверда рука та гарний настрій!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY"
 msgid "I can't wait to play our very own custom mini-golf course, Woby!"
-msgstr ""
+msgstr "Не можу дочекатися, коли ми гратимемо на нашому власному полі для мінігольфа, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY"
 msgid "Elementary, my dear Woby!"
-msgstr ""
+msgstr "Елементарно, моя люба Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD"
 msgid "This will be a tricky one, Woby! But we can do it!"
-msgstr ""
+msgstr "Гра буде непростою, Вобі! Але ми впораємося!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM"
 msgid "Promise not to chase the ball, Woby?"
-msgstr ""
+msgstr "Обіцяєш, що не ганятимешся за м'ячиком, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT"
 msgid "Wow, neat carving!"
-msgstr ""
+msgstr "Ого, круте різьблення!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN"
 msgid "Look, Woby! We have a fan!"
-msgstr ""
+msgstr "Глянь, Вобі! На полі вітер гуляє!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE"
 msgid "That will keep the ball from rolling off... and you too, Woby!"
-msgstr ""
+msgstr "З нею м'яч нізащо не залишить поле... і ти теж, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL"
 msgid "Bark when it goes down, Woby!"
-msgstr ""
+msgstr "Гавкни, коли вона опуститься, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER"
 msgid "Let's take it for a spin!"
-msgstr ""
+msgstr "У мене вже голова йде обертом!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING"
 msgid "Launch time! Not lunch time, Woby!"
-msgstr ""
+msgstr "Сподіваюся, ця дошка нам не дошкулятиме, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE"
 msgid "Maybe it's a shortcut!"
-msgstr ""
+msgstr "Може, це коротший шлях!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_HOLE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_HOLE"
 msgid "And this is where the ball goes, Woby!"
-msgstr ""
+msgstr "А ось сюди треба загнати м'яч, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT"
 msgid "Where should the flaghole go, Wobes?"
-msgstr ""
+msgstr "Де б нам розмістити лунку, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC"
 msgid "Now we just need to give it a token!"
-msgstr ""
+msgstr "Тепер нам треба дати йому жетон!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
 msgid "We can't play until there's a flaghole, Woby!"
-msgstr ""
+msgstr "Ми не можемо грати без лунки, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
 msgid "It has a token already!"
-msgstr ""
+msgstr "Він уже має жетон!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT"
 msgid "Where should we start, Woby girl?"
-msgstr ""
+msgstr "Де буде початок, люба Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_HERDING_CHICK
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CARNIVALGAME_HERDING_CHICK"
@@ -30206,12 +30206,12 @@ msgstr "Такого добра багато залишається після �
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIEARENA_SPIKE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIEARENA_SPIKE"
 msgid "They grow up so fast! Eh, Woby?"
-msgstr ""
+msgstr "Вони так швидко ростуть! Еге ж, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIEARENA_TELEPORTER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIEARENA_TELEPORTER"
 msgid "We better not leave anything behind, Woby!"
-msgstr ""
+msgstr "Ліпше нам не залишати нічого позаду, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIERESIDUE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIERESIDUE"
@@ -30226,7 +30226,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_BOSS"
 msgid "Woah. Are you the queen of monsters now, ma'am? Your highness?"
-msgstr ""
+msgstr "Ого. Тепер ви королева монстрів, пані? Ваша високосте?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_HAND
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_HAND"
@@ -30246,17 +30246,17 @@ msgstr "Цікаво, кому дістанеться яка роль?"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.GENERIC"
 msgid "Excuse me, ma'am! It's dangerous here, do you need any assistance?"
-msgstr ""
+msgstr "Перепрошую, пані! Тут знаходитись небезпечно. Вам не потрібна допомога?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.SCENE2
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.SCENE2"
 msgid "She needs our help, Woby!"
-msgstr ""
+msgstr "Вона потребує нашої допомоги, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.SCENE3
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_NPC.SCENE3"
 msgid "She needs our help, Woby!"
-msgstr ""
+msgstr "Вона потребує нашої допомоги, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_STAGE_POST
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHARLIE_STAGE_POST"
@@ -30291,7 +30291,7 @@ msgstr "А ти від неї добряче тремтіла, правда, В�
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW"
 msgid "What a sucker! Get it, Woby?"
-msgstr ""
+msgstr "Він був іще тою бідою на нашу голову! Зрозуміла жарт, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_BEARGER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_BEARGER"
@@ -30341,7 +30341,7 @@ msgstr "Вона не така цікава, як статуя монстра, �
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_CHARLIE_BOSS"
 msgid "She sure had a lot going on!"
-msgstr ""
+msgstr "Не скажу, що в неї було нудне життя!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_CLAYHOUND
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_CLAYHOUND"
@@ -30471,7 +30471,7 @@ msgstr "Вона нагадує один із тих розіграшів, як�
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW"
 msgid "It got real rocky with this guy!"
-msgstr ""
+msgstr "Він мав добрячий камінь за пазухою!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_ROOK.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_ROOK.GENERIC"
@@ -30491,7 +30491,7 @@ msgstr "Твій гавкіт був гірший за його укуси, Во
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_SHROUDEN"
 msgid "It can't hurt us now, Woby!"
-msgstr ""
+msgstr "Тепер воно нам не зашкодить, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_STALKER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_STALKER"
@@ -30536,7 +30536,7 @@ msgstr "Він був огидним усередині й зовні!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW"
 msgid "That was a whopper, eh, Woby?"
-msgstr ""
+msgstr "Ох і здоровилом він був, еге ж, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_YOTD
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_YOTD"
@@ -33616,12 +33616,12 @@ msgstr "Усе гаразд..."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.KING_CANE.EMPTY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.KING_CANE.EMPTY"
 msgid "Let's find a gem for it, Woby!"
-msgstr ""
+msgstr "Знайдімо йому самоцвіт, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.KING_CANE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.KING_CANE.GENERIC"
 msgid "Now that is a neat staff!"
-msgstr ""
+msgstr "Який крутезний жезл!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.KITCOONDECOR1.BURNT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.KITCOONDECOR1.BURNT"
@@ -34471,7 +34471,7 @@ msgstr "Круто! Моторошна маска!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MASK_CHARLIE_BOSSHAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MASK_CHARLIE_BOSSHAT"
 msgid "Ooooh, what's that on the back!"
-msgstr ""
+msgstr "О-о-о-о-о, а що це там ззаду?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MASK_DOLLBROKENHAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MASK_DOLLBROKENHAT"
@@ -37756,7 +37756,7 @@ msgstr "Жменька дивного насіння."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.QUEEN_TORCH
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.QUEEN_TORCH"
 msgid "That's gotta be a special flame, Wobes!"
-msgstr ""
+msgstr "Це, мабуть, якийсь особливий вогонь, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.RABBIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RABBIT.GENERIC"
@@ -38111,37 +38111,37 @@ msgstr "Можливо, я міг би облаштувати ним місце 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.ACID
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.ACID"
 msgid "Hey what's that growing on you, little guy?"
-msgstr ""
+msgstr "Агов, а що це на тобі таке понаростало, малюче?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.BOULDER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.BOULDER"
 msgid "It would be more useful in smaller pieces."
-msgstr ""
+msgstr "Від менших шматочків було б більше користі."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY.GENERIC"
 msgid "Wow! Look at you!"
-msgstr ""
+msgstr "Овва! Ти ба, який!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.ACID"
 msgid "Something's happening to its shell!"
-msgstr ""
+msgstr "З його панциром щось коїться!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.BOULDER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.BOULDER"
 msgid "Look at that weird boulder, Wobes!"
-msgstr ""
+msgstr "Диви, яка дивна брила, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS.GENERIC"
 msgid "Neat claw!"
-msgstr ""
+msgstr "Крута клешня!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCKY_BOSS_SHADOW"
 msgid "Its shell's all shadowy!"
-msgstr ""
+msgstr "У нього такий тінистий панцир!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN"
@@ -38796,12 +38796,12 @@ msgstr "Вона така дивна! Можна мені її залишити?
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SHROUDEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SHROUDEN.GENERIC"
 msgid "I can't stop staring at it!"
-msgstr ""
+msgstr "Мені важко відірвати від нього очі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SHROUDEN.PUDDLE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SHROUDEN.PUDDLE"
 msgid "Let's smush that crazy eye, Woby!"
-msgstr ""
+msgstr "Розчавімо це безглузде око, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SIESTAHUT.BURNT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SIESTAHUT.BURNT"
@@ -41066,7 +41066,7 @@ msgstr "Бідолаха має кепський вигляд, еге ж, Воб
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "I know, Woby. It makes him sad."
-msgstr ""
+msgstr "Я знаю, Вобі. Йому від цього сумно."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_STATUE.LORE2"
@@ -42801,7 +42801,7 @@ msgstr "Монстр-черв!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WORM_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WORM_BOSS_SHADOW"
 msgid "Woah."
-msgstr ""
+msgstr "Ого."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WORTOX.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WORTOX.ATTACKER"
@@ -157431,7 +157431,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.APPRAISE.NOTNOW
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.APPRAISE.NOTNOW"
 msgid "Patience is a virtue."
-msgstr "Терпіння породжує стійкість."
+msgstr "Терпіння — це чеснота."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.ATTUNE.NOHEALTH
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.ATTUNE.NOHEALTH"
@@ -159411,7 +159411,7 @@ msgstr "Думаю, на цей раз вечеря буде без риби."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_OCEANFISHING_IDLE_QUOTE.1
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_OCEANFISHING_IDLE_QUOTE.1"
 msgid "Patience is a virtue."
-msgstr "Терпіння породжує стійкість."
+msgstr "Терпіння — це чеснота."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_OCEANFISHING_IDLE_QUOTE.2
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_OCEANFISHING_IDLE_QUOTE.2"
@@ -168751,7 +168751,7 @@ msgstr "Завдяки йому можна зробити збір риби на
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.OCEAN_TRAWLER.LOWERED
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.OCEAN_TRAWLER.LOWERED"
 msgid "Patience is a virtue."
-msgstr "Терпіння породжує стійкість."
+msgstr "Терпіння — це чеснота."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.OCEAN_TRAWLER_KIT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.OCEAN_TRAWLER_KIT"
@@ -169466,7 +169466,7 @@ msgstr "Доволі жваве кухонне приладдя."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PORTABLECOOKPOT_ITEM.COOKING_LONG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PORTABLECOOKPOT_ITEM.COOKING_LONG"
 msgid "Patience is a virtue!"
-msgstr "Терпіння породжує стійкість!"
+msgstr "Терпіння — це чеснота!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PORTABLECOOKPOT_ITEM.COOKING_SHORT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PORTABLECOOKPOT_ITEM.COOKING_SHORT"
@@ -357726,7 +357726,7 @@ msgstr "Поживні речовини з моря в пляшці."
 #. STRINGS.RECIPE_DESC.SPEAR
 msgctxt "STRINGS.RECIPE_DESC.SPEAR"
 msgid "Use the pointy end."
-msgstr "Бити треба гострим кінцем."
+msgstr "Штрикайте гострим кінцем."
 
 #. STRINGS.RECIPE_DESC.SPEAR_WATHGRITHR
 msgctxt "STRINGS.RECIPE_DESC.SPEAR_WATHGRITHR"
