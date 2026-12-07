@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-07 20:53\n"
+"PO-Revision-Date: 2026-12-07 23:12\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -276271,7 +276271,7 @@ msgstr "Втілення слизькості."
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.BUTTERFLY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.BUTTERFLY.GENERIC"
 msgid "Flutter, flutter, dearest butter!"
-msgstr "Щось навколо шурхає — це метелик пурхає!"
+msgstr "Щось довкола шурхає — це метелик пурхає!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.BUTTERFLY.HELD
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.BUTTERFLY.HELD"
@@ -278826,7 +278826,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.FIREFLIES.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.FIREFLIES.GENERIC"
 msgid "Some natural light to grant me sight."
-msgstr ""
+msgstr "Щоб бачили очі навіть посеред ночі."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.FIREFLIES.HELD
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.FIREFLIES.HELD"
@@ -278996,7 +278996,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.FLOWER.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.FLOWER.GENERIC"
 msgid "Perfumed petals to pick and pluck."
-msgstr "Запашні пелюстки — позривати б залюбки!"
+msgstr "Запашні пелюстки — позривав би залюбки!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.FLOWER.ROSE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.FLOWER.ROSE"
@@ -283846,7 +283846,7 @@ msgstr "Ху-ху, клюємо носиком?"
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.PUMPKIN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.PUMPKIN"
 msgid "How nice and how spooky!"
-msgstr ""
+msgstr "Страх який гарний гарбуз!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.PUMPKINCARVER
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.PUMPKINCARVER"
@@ -287706,7 +287706,7 @@ msgstr "Лихо-лихо, ну біда — деревце дуже шкода!
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.TWIGGYTREE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.TWIGGYTREE.GENERIC"
 msgid "A slender tree of twigs and sticks."
-msgstr "Струнке деревце, повне палок та гілок."
+msgstr "Струнке деревце з паличок та гілочок."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.TWIGGY_NUT
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.TWIGGY_NUT"
@@ -359606,7 +359606,7 @@ msgstr "ДЕРЕВ'ЯНЕ"
 #. STRINGS.SCRAPBOOK.NEW_SCRAPBOOK_ENTRY
 msgctxt "STRINGS.SCRAPBOOK.NEW_SCRAPBOOK_ENTRY"
 msgid "Scrapbook\nUpdated"
-msgstr "Нотатник\nоновлено"
+msgstr "Нотатник оновлено"
 
 #. STRINGS.SCRAPBOOK.NOTE_LUNAR_ALIGNED
 msgctxt "STRINGS.SCRAPBOOK.NOTE_LUNAR_ALIGNED"
@@ -362751,7 +362751,7 @@ msgstr "Вершництво"
 #. STRINGS.SCRAPBOOK.SUBCATS.SEAFARING
 msgctxt "STRINGS.SCRAPBOOK.SUBCATS.SEAFARING"
 msgid "Seafaring"
-msgstr "Мореплавання"
+msgstr "Мореплавство"
 
 #. STRINGS.SCRAPBOOK.SUBCATS.SHADOW
 msgctxt "STRINGS.SCRAPBOOK.SUBCATS.SHADOW"
@@ -418531,7 +418531,7 @@ msgstr "Їжа"
 #. STRINGS.TABS.FISHING
 msgctxt "STRINGS.TABS.FISHING"
 msgid "Fishing"
-msgstr "Риболовля"
+msgstr "Рибальство"
 
 #. STRINGS.TABS.FOODPROCESSING
 msgctxt "STRINGS.TABS.FOODPROCESSING"
@@ -418646,7 +418646,7 @@ msgstr "Скульптури"
 #. STRINGS.TABS.SEAFARING
 msgctxt "STRINGS.TABS.SEAFARING"
 msgid "Seafaring"
-msgstr "Мореплавання"
+msgstr "Мореплавство"
 
 #. STRINGS.TABS.SHADOW
 msgctxt "STRINGS.TABS.SHADOW"
@@ -424171,12 +424171,12 @@ msgstr "Заробіть монети, щоб торгувати!"
 #. STRINGS.UI.CRAFTING_FILTERS.ARMOUR
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.ARMOUR"
 msgid "Armor"
-msgstr "Обладунок"
+msgstr "Обладунки"
 
 #. STRINGS.UI.CRAFTING_FILTERS.CHARACTER
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.CHARACTER"
 msgid "Survivor Items"
-msgstr "Предмети вцілілого"
+msgstr "Речі вцілілого"
 
 #. STRINGS.UI.CRAFTING_FILTERS.CLOTHING
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.CLOTHING"
@@ -424201,22 +424201,22 @@ msgstr "Усі станції майстрування"
 #. STRINGS.UI.CRAFTING_FILTERS.DECOR
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.DECOR"
 msgid "Decorations"
-msgstr "Декорації"
+msgstr "Декор"
 
 #. STRINGS.UI.CRAFTING_FILTERS.EVERYTHING
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.EVERYTHING"
 msgid "Everything"
-msgstr "Все"
+msgstr "Усе"
 
 #. STRINGS.UI.CRAFTING_FILTERS.FAVORITES
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.FAVORITES"
 msgid "Favorites"
-msgstr "Улюблені"
+msgstr "Обране"
 
 #. STRINGS.UI.CRAFTING_FILTERS.FISHING
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.FISHING"
 msgid "Fishing"
-msgstr "Риболовля"
+msgstr "Рибальство"
 
 #. STRINGS.UI.CRAFTING_FILTERS.GARDENING
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.GARDENING"
@@ -424246,7 +424246,7 @@ msgstr "Станції й прототипи"
 #. STRINGS.UI.CRAFTING_FILTERS.RAIN
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.RAIN"
 msgid "Rain Gear"
-msgstr "Захист від дощу"
+msgstr "Захист від негоди"
 
 #. STRINGS.UI.CRAFTING_FILTERS.REFINE
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.REFINE"
@@ -424266,7 +424266,7 @@ msgstr "Вершництво"
 #. STRINGS.UI.CRAFTING_FILTERS.SEAFARING
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.SEAFARING"
 msgid "Seafaring"
-msgstr "Мореплавання"
+msgstr "Мореплавство"
 
 #. STRINGS.UI.CRAFTING_FILTERS.SPECIAL_EVENT
 msgctxt "STRINGS.UI.CRAFTING_FILTERS.SPECIAL_EVENT"
@@ -424351,12 +424351,12 @@ msgstr "Можна змайструвати"
 #. STRINGS.UI.CRAFTING_MENU.SORTING.DEFAULT
 msgctxt "STRINGS.UI.CRAFTING_MENU.SORTING.DEFAULT"
 msgid "Default"
-msgstr "Звичайні"
+msgstr "Стандартне"
 
 #. STRINGS.UI.CRAFTING_MENU.SORTING.FAVORITE
 msgctxt "STRINGS.UI.CRAFTING_MENU.SORTING.FAVORITE"
 msgid "Favorite"
-msgstr "Улюблені"
+msgstr "Обране"
 
 #. STRINGS.UI.CRAFTING_MENU.SORTING.NAME
 msgctxt "STRINGS.UI.CRAFTING_MENU.SORTING.NAME"
@@ -428886,7 +428886,7 @@ msgstr "Назад"
 #. STRINGS.UI.ITEM_SCREEN.DISABLED_TOAST_TOOLTIP
 msgctxt "STRINGS.UI.ITEM_SCREEN.DISABLED_TOAST_TOOLTIP"
 msgid "This requires more science!"
-msgstr "Необхідно більше знань!"
+msgstr "Треба більше науки!"
 
 #. STRINGS.UI.ITEM_SCREEN.DISABLED_YOTB_TOOLTIP
 msgctxt "STRINGS.UI.ITEM_SCREEN.DISABLED_YOTB_TOOLTIP"
@@ -428951,7 +428951,7 @@ msgstr "Відкласти"
 #. STRINGS.UI.ITEM_SCREEN.USE_NOW
 msgctxt "STRINGS.UI.ITEM_SCREEN.USE_NOW"
 msgid "Use Now"
-msgstr "Використати"
+msgstr "Вдягнути"
 
 #. STRINGS.UI.ITEM_SERVER.CONNECT
 msgctxt "STRINGS.UI.ITEM_SERVER.CONNECT"
