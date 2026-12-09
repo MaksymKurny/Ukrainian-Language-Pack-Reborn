@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-08 23:13\n"
+"PO-Revision-Date: 2026-12-09 23:08\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -911,7 +911,7 @@ msgstr "Від'єднати прив'язки"
 #. STRINGS.ACTIONS.ENTER_GYM
 msgctxt "STRINGS.ACTIONS.ENTER_GYM"
 msgid "Enter"
-msgstr "Увійти"
+msgstr "Скористатися"
 
 #. STRINGS.ACTIONS.EQUIP
 msgctxt "STRINGS.ACTIONS.EQUIP"
@@ -1116,7 +1116,7 @@ msgstr "Розтрощити"
 #. STRINGS.ACTIONS.HARVEST
 msgctxt "STRINGS.ACTIONS.HARVEST"
 msgid "Harvest"
-msgstr "Зібрати"
+msgstr "Дістати з"
 
 #. STRINGS.ACTIONS.HARVEST_TREE
 msgctxt "STRINGS.ACTIONS.HARVEST_TREE"
@@ -1126,7 +1126,7 @@ msgstr "Зібрати"
 #. STRINGS.ACTIONS.HAUNT
 msgctxt "STRINGS.ACTIONS.HAUNT"
 msgid "Haunt"
-msgstr "Вселитися"
+msgstr "Вселитися в"
 
 #. STRINGS.ACTIONS.HEAL.GENERIC
 msgctxt "STRINGS.ACTIONS.HEAL.GENERIC"
@@ -1431,12 +1431,12 @@ msgstr "Готувати на"
 #. STRINGS.ACTIONS.OPEN_CRAFTING.CRITTERS
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.CRITTERS"
 msgid "Look in"
-msgstr "Зазирнути"
+msgstr "Зазирнути в"
 
 #. STRINGS.ACTIONS.OPEN_CRAFTING.EXPERIEMENT
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.EXPERIEMENT"
 msgid "Brew with"
-msgstr "Експериментувати"
+msgstr "Експериментувати в"
 
 #. STRINGS.ACTIONS.OPEN_CRAFTING.FORGE
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.FORGE"
@@ -1446,7 +1446,7 @@ msgstr "Кувати на"
 #. STRINGS.ACTIONS.OPEN_CRAFTING.GENERIC
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.GENERIC"
 msgid "Research at"
-msgstr "Використати"
+msgstr "Досліджувати біля"
 
 #. STRINGS.ACTIONS.OPEN_CRAFTING.GOLFPROPS
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.GOLFPROPS"
@@ -1456,7 +1456,7 @@ msgstr ""
 #. STRINGS.ACTIONS.OPEN_CRAFTING.OFFERING
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.OFFERING"
 msgid "Make offering at"
-msgstr "Піднести на"
+msgstr "Зробити підношення на"
 
 #. STRINGS.ACTIONS.OPEN_CRAFTING.OPERATE
 msgctxt "STRINGS.ACTIONS.OPEN_CRAFTING.OPERATE"
@@ -1821,7 +1821,7 @@ msgstr "Співати"
 #. STRINGS.ACTIONS.SITON
 msgctxt "STRINGS.ACTIONS.SITON"
 msgid "Sit On"
-msgstr "Сісти"
+msgstr "Сісти на"
 
 #. STRINGS.ACTIONS.SLAUGHTER.BUTCHER
 msgctxt "STRINGS.ACTIONS.SLAUGHTER.BUTCHER"
@@ -1856,7 +1856,7 @@ msgstr "Делікатно забити"
 #. STRINGS.ACTIONS.SLEEPIN
 msgctxt "STRINGS.ACTIONS.SLEEPIN"
 msgid "Sleep"
-msgstr "Спати"
+msgstr "Спати в"
 
 #. STRINGS.ACTIONS.SMOTHER
 msgctxt "STRINGS.ACTIONS.SMOTHER"
