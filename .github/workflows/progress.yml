@@ -1,0 +1,41 @@
+name: Прогрес перекладу
+
+# Запускається після мерджу, а не на PR: Crowdin додає до своїх комітів [ci skip],
+# тож на pull_request GitHub цей екшн не запустив би.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ukrainian.po
+      - .github/workflows/progress.yml
+      - .github/scripts/progress.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: progress
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Порахувати слова
+        run: python3 .github/scripts/progress.py ukrainian.po progress.txt
+
+      - name: Зберегти progress.txt
+        run: |
+          git add progress.txt
+          if git diff --cached --quiet; then
+            echo "Прогрес не змінився"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Оновлено прогрес перекладу"
+          git pull --rebase origin main
+          git push origin HEAD:main
