@@ -1,0 +1,2 @@
+total=501417
+translated=459672
