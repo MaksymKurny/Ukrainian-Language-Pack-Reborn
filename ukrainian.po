@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-09 23:08\n"
+"PO-Revision-Date: 2026-12-10 23:29\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -221,7 +221,7 @@ msgstr "Оцінити щастя"
 #. STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC_FMT
 msgctxt "STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC_FMT"
 msgid "Assess {plant}'s Happiness"
-msgstr "Перевірити радість {plant}"
+msgstr "Оцінити настрій {plant}"
 
 #. STRINGS.ACTIONS.ATTACK.GENERIC
 msgctxt "STRINGS.ACTIONS.ATTACK.GENERIC"
@@ -311,7 +311,7 @@ msgstr "Вистрілити"
 #. STRINGS.ACTIONS.BOAT_CANNON_START_AIMING
 msgctxt "STRINGS.ACTIONS.BOAT_CANNON_START_AIMING"
 msgid "Aim"
-msgstr "Прицілитися"
+msgstr "Навести"
 
 #. STRINGS.ACTIONS.BOAT_CANNON_STOP_AIMING
 msgctxt "STRINGS.ACTIONS.BOAT_CANNON_STOP_AIMING"
@@ -751,7 +751,7 @@ msgstr "Збудувати хвіртку"
 #. STRINGS.ACTIONS.DEPLOY.GENERIC
 msgctxt "STRINGS.ACTIONS.DEPLOY.GENERIC"
 msgid "Plant"
-msgstr "Посадити"
+msgstr "Розмістити"
 
 #. STRINGS.ACTIONS.DEPLOY.GRAVEPLANT
 msgctxt "STRINGS.ACTIONS.DEPLOY.GRAVEPLANT"
@@ -906,7 +906,7 @@ msgstr "Спустошити"
 #. STRINGS.ACTIONS.ENDELECTRICLINK
 msgctxt "STRINGS.ACTIONS.ENDELECTRICLINK"
 msgid "Disconnect Links"
-msgstr "Від'єднати прив'язки"
+msgstr "Від'єднати"
 
 #. STRINGS.ACTIONS.ENTER_GYM
 msgctxt "STRINGS.ACTIONS.ENTER_GYM"
@@ -1161,7 +1161,7 @@ msgstr "Шукати"
 #. STRINGS.ACTIONS.HITCHUP
 msgctxt "STRINGS.ACTIONS.HITCHUP"
 msgid "Hitch to"
-msgstr "Прив'язати"
+msgstr "Прив'язати до"
 
 #. STRINGS.ACTIONS.INCINERATE
 msgctxt "STRINGS.ACTIONS.INCINERATE"
@@ -1176,7 +1176,7 @@ msgstr "Встановити"
 #. STRINGS.ACTIONS.INTERACT_WITH.FARM_PLANT
 msgctxt "STRINGS.ACTIONS.INTERACT_WITH.FARM_PLANT"
 msgid "Talk To"
-msgstr "Поговорити"
+msgstr "Побалакати з"
 
 #. STRINGS.ACTIONS.INTERACT_WITH.GENERIC
 msgctxt "STRINGS.ACTIONS.INTERACT_WITH.GENERIC"
@@ -1341,7 +1341,7 @@ msgstr "Осідлати"
 #. STRINGS.ACTIONS.MOUNT_PLANK
 msgctxt "STRINGS.ACTIONS.MOUNT_PLANK"
 msgid "Mount"
-msgstr "Залізти"
+msgstr "Стати на"
 
 #. STRINGS.ACTIONS.MURDER
 msgctxt "STRINGS.ACTIONS.MURDER"
@@ -1526,7 +1526,7 @@ msgstr "Шукати"
 #. STRINGS.ACTIONS.PICK.UNSOCKET
 msgctxt "STRINGS.ACTIONS.PICK.UNSOCKET"
 msgid "Unsocket"
-msgstr ""
+msgstr "Вийняти з"
 
 #. STRINGS.ACTIONS.PICKUP.GENERIC
 msgctxt "STRINGS.ACTIONS.PICKUP.GENERIC"
@@ -1716,7 +1716,7 @@ msgstr "Звести"
 #. STRINGS.ACTIONS.RETRACT_PLANK
 msgctxt "STRINGS.ACTIONS.RETRACT_PLANK"
 msgid "Retract"
-msgstr "Підтягнути дошку"
+msgstr "Засунути"
 
 #. STRINGS.ACTIONS.RETURN_FOLLOWER
 msgctxt "STRINGS.ACTIONS.RETURN_FOLLOWER"
@@ -1791,7 +1791,7 @@ msgstr "Жати"
 #. STRINGS.ACTIONS.SET_HEADING
 msgctxt "STRINGS.ACTIONS.SET_HEADING"
 msgid "Set Heading"
-msgstr "Задати напрямок"
+msgstr "Задати курс"
 
 #. STRINGS.ACTIONS.SEW.GENERIC
 msgctxt "STRINGS.ACTIONS.SEW.GENERIC"
@@ -1866,7 +1866,7 @@ msgstr "Загасити"
 #. STRINGS.ACTIONS.SOAKIN
 msgctxt "STRINGS.ACTIONS.SOAKIN"
 msgid "Soak In"
-msgstr "Зануритися"
+msgstr "Зануритися в"
 
 #. STRINGS.ACTIONS.SPICE
 msgctxt "STRINGS.ACTIONS.SPICE"
@@ -1886,7 +1886,7 @@ msgstr "Качати"
 #. STRINGS.ACTIONS.STARTELECTRICLINK
 msgctxt "STRINGS.ACTIONS.STARTELECTRICLINK"
 msgid "Toggle Linking"
-msgstr "Перемкнути прив'язку"
+msgstr "Встановити з'єднання"
 
 #. STRINGS.ACTIONS.STARTMAPDELIVER
 msgctxt "STRINGS.ACTIONS.STARTMAPDELIVER"
@@ -2046,7 +2046,7 @@ msgstr "Прикрасити"
 #. STRINGS.ACTIONS.STORE.GENERIC
 msgctxt "STRINGS.ACTIONS.STORE.GENERIC"
 msgid "Store"
-msgstr "Сховати"
+msgstr "Покласти"
 
 #. STRINGS.ACTIONS.STORE.IMPRISON
 msgctxt "STRINGS.ACTIONS.STORE.IMPRISON"
@@ -2191,7 +2191,7 @@ msgstr "Жбурнути"
 #. STRINGS.ACTIONS.TOGGLE_DEPLOY_MODE.FENCE
 msgctxt "STRINGS.ACTIONS.TOGGLE_DEPLOY_MODE.FENCE"
 msgid "Build Fence"
-msgstr "Збудувати паркан"
+msgstr "Розмістити паркан"
 
 #. STRINGS.ACTIONS.TOGGLE_DEPLOY_MODE.FERTILIZE_GROUND
 msgctxt "STRINGS.ACTIONS.TOGGLE_DEPLOY_MODE.FERTILIZE_GROUND"
@@ -2281,7 +2281,7 @@ msgstr "Викинути"
 #. STRINGS.ACTIONS.UNHITCH
 msgctxt "STRINGS.ACTIONS.UNHITCH"
 msgid "Unhitch from"
-msgstr "Відчепити"
+msgstr "Відв'язати від"
 
 #. STRINGS.ACTIONS.UNLOAD_GYM
 msgctxt "STRINGS.ACTIONS.UNLOAD_GYM"
@@ -2536,7 +2536,7 @@ msgstr "Шити"
 #. STRINGS.ACTIONS.YOTB_STARTCONTEST
 msgctxt "STRINGS.ACTIONS.YOTB_STARTCONTEST"
 msgid "Start the Contest"
-msgstr "Почати конкурс"
+msgstr "Розпочати конкурс біля"
 
 #. STRINGS.ACTIONS.YOTB_UNLOCKSKIN
 msgctxt "STRINGS.ACTIONS.YOTB_UNLOCKSKIN"
@@ -78516,7 +78516,7 @@ msgstr "Лишенько, він гниє."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "It must be strange seeing your old self."
-msgstr "Це, мабуть, дивно бачити себе минулого."
+msgstr "Це, мабуть, дивно бачити себе колишнього."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_STATUE.LORE2"
@@ -86221,22 +86221,22 @@ msgstr "Зараз я вершитиму долю м'яча!"
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC"
 msgid "It demandeth a tribute!"
-msgstr ""
+msgstr "Він жадає данини!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
 msgid "This arena awaiteth its completion!"
-msgstr ""
+msgstr "Арена очікує свого довершення!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
 msgid "The toll is paid, let the proving begin!"
-msgstr ""
+msgstr "Данину сплачено, нехай же почнеться випробування!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT"
 msgid "To mark the place of the ball's departure."
-msgstr ""
+msgstr "Він позначить місце, де почнеться шлях м'яча."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_HERDING_CHICK
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CARNIVALGAME_HERDING_CHICK"
@@ -86676,12 +86676,12 @@ msgstr "Трофей од Лоґе, напівбога."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIEARENA_SPIKE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIEARENA_SPIKE"
 msgid "'Tis surely a sign of Ragnarok!"
-msgstr ""
+msgstr "Се є далебі знаменням Раґнароку!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIEARENA_TELEPORTER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIEARENA_TELEPORTER"
 msgid "No plunder shall be left behind!"
-msgstr ""
+msgstr "Жодна здобич не залишиться позаду!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIERESIDUE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIERESIDUE"
@@ -86696,7 +86696,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_BOSS"
 msgid "So it hath come to this, Lady of Shadows. Very well... let us clash!"
-msgstr ""
+msgstr "Ось до чого все дійшло, Володарко Тіней. Що ж... зійдімося в бою!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_HAND
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_HAND"
@@ -86716,17 +86716,17 @@ msgstr "Цій виставі не вистачає акторів."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.GENERIC"
 msgid "At last, you reveal yourself!"
-msgstr ""
+msgstr "Нарешті ти викрила себе!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.SCENE2
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.SCENE2"
 msgid "What dost thou scheme, Lady of Shadows?"
-msgstr ""
+msgstr "Що ти затіваєш, Володарко Тіней?"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.SCENE3
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_NPC.SCENE3"
 msgid "What dost thou scheme, Lady of Shadows?"
-msgstr ""
+msgstr "Що ти затіваєш, Володарко Тіней?"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_STAGE_POST
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHARLIE_STAGE_POST"
@@ -86761,7 +86761,7 @@ msgstr "Скульптор бездоганно зобразив його шля
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW"
 msgid "The winged beast of the night was naught but a nuisance to be swatted!"
-msgstr ""
+msgstr "Крилата бестія ночі була лише надокучливою завадою, яку треба було розтовкти!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_BEARGER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_BEARGER"
@@ -86811,7 +86811,7 @@ msgstr "Я поважаю тебе, друже-мисливцю."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_CHARLIE_BOSS"
 msgid "Never shall I forget thee, Lady of Shadows."
-msgstr ""
+msgstr "Пам'ять про тебе лишиться зо мною навіки, Володарко Тіней."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_CLAYHOUND
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_CLAYHOUND"
@@ -86941,7 +86941,7 @@ msgstr "Се просто жарт."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW"
 msgid "The cursed brute was broken by mine hand and steel!"
-msgstr ""
+msgstr "Прокляте чудисько полягло од руки моєї та сталі!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_ROOK.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_ROOK.GENERIC"
@@ -86961,7 +86961,7 @@ msgstr "Ще колись зустрінемося, воїне-рибожере.
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_SHROUDEN"
 msgid "The accursed one deserverth no tribute!"
-msgstr ""
+msgstr "Осоружний демон не гідний жодної шани!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_STALKER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_STALKER"
@@ -87006,7 +87006,7 @@ msgstr "Я ніколи не забуду цього голодного пече
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW"
 msgid "I relished slaying this dark behemoth!"
-msgstr ""
+msgstr "Убивство цього темного велета принесло мені неабияку втіху!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_YOTD
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.CHESSPIECE_YOTD"
@@ -90071,12 +90071,12 @@ msgstr "Підкорений супротивник."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KING_CANE.EMPTY
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KING_CANE.EMPTY"
 msgid "'Tis bereft of its power source."
-msgstr ""
+msgstr "Сьому бракує джерела сили."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KING_CANE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KING_CANE.GENERIC"
 msgid "A staff fit for Odin himself."
-msgstr ""
+msgstr "Жезл, що пасує самому Одіну."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KITCOONDECOR1.BURNT
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.KITCOONDECOR1.BURNT"
@@ -90926,7 +90926,7 @@ msgstr "Ховати обличчя за маскою — се боягузст�
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.MASK_CHARLIE_BOSSHAT
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.MASK_CHARLIE_BOSSHAT"
 msgid "T'was an honor to battle thee, Lady of Shadows."
-msgstr ""
+msgstr "Се була честь битися з тобою, Володарко Тіней."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.MASK_DOLLBROKENHAT
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.MASK_DOLLBROKENHAT"
@@ -94206,7 +94206,7 @@ msgstr "Се жменя насіння, для нем'яса."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.QUEEN_TORCH
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.QUEEN_TORCH"
 msgid "This flame must have burned since the days of Surtr's sword!"
-msgstr ""
+msgstr "Це полум'я, допевне, палає ще од часів меча Суртра!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RABBIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.RABBIT.GENERIC"
@@ -94561,37 +94561,37 @@ msgstr "Кілька цілком нормальних каменюк."
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.ACID
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.ACID"
 msgid "No glory is won by felling so diminished a foe."
-msgstr ""
+msgstr "Жодної слави не здобудеш, здолавши такого миршавого супротивника."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.BOULDER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.BOULDER"
 msgid "Smash!"
-msgstr ""
+msgstr "Розтрощу!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY.GENERIC"
 msgid "He may be a worthy combat comrade."
-msgstr ""
+msgstr "Він може стати гідним побратимом."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.ACID"
 msgid "Doth the cursed rain corrode its armor?"
-msgstr ""
+msgstr "Невже клятий дощ роз'їв його лати?"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.BOULDER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.BOULDER"
 msgid "'Tis a strange boulder... Smash!"
-msgstr ""
+msgstr "Се дивна брила... Розтрощу!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS.GENERIC"
 msgid "A worthy foe! One snap of that dreadful claw could end a saga!"
-msgstr ""
+msgstr "Гідний супротивник! Один лиш рух його жасної клешні — і край сазі!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCKY_BOSS_SHADOW"
 msgid "It maketh shadows its armor!"
-msgstr ""
+msgstr "Тіні — се його обладунок!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN"
@@ -95246,12 +95246,12 @@ msgstr "Трофей з наших битв!"
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SHROUDEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SHROUDEN.GENERIC"
 msgid "At last we meet, accursed one! My destiny awaits!"
-msgstr ""
+msgstr "Нарешті ми зустрілись, осоружний демоне! Моя доля чекає на мене!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SHROUDEN.PUDDLE
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SHROUDEN.PUDDLE"
 msgid "To heap further insult upon mine sworn enemy, I shall crush thee beneath mine feet!"
-msgstr ""
+msgstr "Аби ще більше зганьбити мого заклятого ворога, я розчавлю тебе своїми ногами!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SIESTAHUT.BURNT
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.SIESTAHUT.BURNT"
@@ -97511,7 +97511,7 @@ msgstr "Допевне, владар комах уклав згубну угод
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "The cruelest fate is a mournful ghost forced to gaze upon its former self."
-msgstr ""
+msgstr "Найжорстокіша доля — стати скорботним привидом, приреченим споглядати себе минулого."
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.VAULT_STATUE.LORE2"
@@ -99241,7 +99241,7 @@ msgstr "Змій-велет, гідний мого списа!"
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.WORM_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.WORM_BOSS_SHADOW"
 msgid "Foul snake beast has a skin of shadow!"
-msgstr ""
+msgstr "Мерзенне зміїне чудовисько має шкуру з тіні!"
 
 #. STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.WORTOX.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WATHGRITHR.DESCRIBE.WORTOX.ATTACKER"
@@ -334771,7 +334771,7 @@ msgstr "Жбурни мене!"
 #. STRINGS.LAVALUCY.equipped.3
 msgctxt "STRINGS.LAVALUCY.equipped.3"
 msgid "I think we're winning!"
-msgstr ""
+msgstr "Здається, ми перемагаємо!"
 
 #. STRINGS.LAVALUCY.equipped.4
 msgctxt "STRINGS.LAVALUCY.equipped.4"
@@ -334791,7 +334791,7 @@ msgstr "Най буде бій!"
 #. STRINGS.LAVALUCY.equipped.7
 msgctxt "STRINGS.LAVALUCY.equipped.7"
 msgid "Get'em!"
-msgstr ""
+msgstr "Вали їх!"
 
 #. STRINGS.LAVALUCY.equipped.8
 msgctxt "STRINGS.LAVALUCY.equipped.8"
@@ -334836,57 +334836,57 @@ msgstr "Ти мені не до вподоби."
 #. STRINGS.LAVALUCY.other_owner.2
 msgctxt "STRINGS.LAVALUCY.other_owner.2"
 msgid "You're not holding me right!"
-msgstr ""
+msgstr "Ей, обережніше! Тримай мене правильно!"
 
 #. STRINGS.LAVALUCY.other_owner.3
 msgctxt "STRINGS.LAVALUCY.other_owner.3"
 msgid "Your hands are clammy."
-msgstr ""
+msgstr "Твої руки спітніли."
 
 #. STRINGS.LAVALUCY.other_owner.4
 msgctxt "STRINGS.LAVALUCY.other_owner.4"
 msgid "Just throw me already!"
-msgstr ""
+msgstr "Та кинь уже мене!"
 
 #. STRINGS.LAVALUCY.other_owner.5
 msgctxt "STRINGS.LAVALUCY.other_owner.5"
 msgid "This won't be a regular thing."
-msgstr ""
+msgstr "Це не звично."
 
 #. STRINGS.LAVALUCY.other_owner.6
 msgctxt "STRINGS.LAVALUCY.other_owner.6"
 msgid "Don't read too much into this."
-msgstr ""
+msgstr "Не задавайся."
 
 #. STRINGS.LAVALUCY.struckenemy.1
 msgctxt "STRINGS.LAVALUCY.struckenemy.1"
 msgid "Gotcha!"
-msgstr ""
+msgstr "Попавсь!"
 
 #. STRINGS.LAVALUCY.struckenemy.2
 msgctxt "STRINGS.LAVALUCY.struckenemy.2"
 msgid "Take that!"
-msgstr ""
+msgstr "Он тобі!"
 
 #. STRINGS.LAVALUCY.struckenemy.3
 msgctxt "STRINGS.LAVALUCY.struckenemy.3"
 msgid "Take this!"
-msgstr ""
+msgstr "Он тобі!"
 
 #. STRINGS.LAVALUCY.struckenemy.4
 msgctxt "STRINGS.LAVALUCY.struckenemy.4"
 msgid "Bull's eye!"
-msgstr ""
+msgstr "У яблучко!"
 
 #. STRINGS.LAVALUCY.struckenemy.5
 msgctxt "STRINGS.LAVALUCY.struckenemy.5"
 msgid "Ha!"
-msgstr ""
+msgstr "Га!"
 
 #. STRINGS.LAVALUCY.struckenemy.6
 msgctxt "STRINGS.LAVALUCY.struckenemy.6"
 msgid "Thwack!"
-msgstr ""
+msgstr "Хлясь!"
 
 #. STRINGS.LUCY.beaver_down_early.1
 msgctxt "STRINGS.LUCY.beaver_down_early.1"
@@ -334926,7 +334926,7 @@ msgstr "Звідки таке обличчя?"
 #. STRINGS.LUCY.beaver_down_early.8
 msgctxt "STRINGS.LUCY.beaver_down_early.8"
 msgid "Try to take deep breaths, okay?"
-msgstr "Просто глибоко вдихни, добре?"
+msgstr "Просто глибоко вдихни, гаразд?"
 
 #. STRINGS.LUCY.beaver_down_late.1
 msgctxt "STRINGS.LUCY.beaver_down_late.1"
@@ -334941,7 +334941,7 @@ msgstr "Ти себе не контролюєш!"
 #. STRINGS.LUCY.beaver_down_late.3
 msgctxt "STRINGS.LUCY.beaver_down_late.3"
 msgid "You're about to change!"
-msgstr "Ти зараз змінишся!"
+msgstr "Ти зараз перетворишся!"
 
 #. STRINGS.LUCY.beaver_down_late.4
 msgctxt "STRINGS.LUCY.beaver_down_late.4"
@@ -334971,7 +334971,7 @@ msgstr "Агов? Ти мене чуєш?"
 #. STRINGS.LUCY.beaver_down_mid.2
 msgctxt "STRINGS.LUCY.beaver_down_mid.2"
 msgid "Isn't it about time for a nice wood snack?"
-msgstr ""
+msgstr "Хіба не час трохи перекусити деревиною?"
 
 #. STRINGS.LUCY.beaver_down_mid.3
 msgctxt "STRINGS.LUCY.beaver_down_mid.3"
@@ -334991,7 +334991,7 @@ msgstr "М-м-м, кора... хіба не гарно звучить? Гм?"
 #. STRINGS.LUCY.beaver_down_mid.6
 msgctxt "STRINGS.LUCY.beaver_down_mid.6"
 msgid "Have you been putting off your wood meals again?"
-msgstr "Ти що, знову не дотримуєшся деревинного раціону?"
+msgstr "Невже знову пропускаєш обід із деревини?"
 
 #. STRINGS.LUCY.beaver_down_mid.7
 msgctxt "STRINGS.LUCY.beaver_down_mid.7"
@@ -335016,7 +335016,7 @@ msgstr "Думаю, усе буде гаразд."
 #. STRINGS.LUCY.beaver_up_waslow.3
 msgctxt "STRINGS.LUCY.beaver_up_waslow.3"
 msgid "You're looking much better now."
-msgstr "Ти зараз виглядаєш значно краще."
+msgstr "Ти зараз виглядаєш значно ліпше."
 
 #. STRINGS.LUCY.beaver_up_waslow.4
 msgctxt "STRINGS.LUCY.beaver_up_waslow.4"
@@ -335071,7 +335071,7 @@ msgstr "Не злапай скалку!"
 #. STRINGS.LUCY.carve_woodie_boards.2
 msgctxt "STRINGS.LUCY.carve_woodie_boards.2"
 msgid "You want boards? I'll show you boards! Hee-YAH!"
-msgstr "Хочеш дощок? Я покажу тобі дошки! Гі-я!"
+msgstr "Хочеш дошок? Я покажу тобі дошки! Гі-я!"
 
 #. STRINGS.LUCY.equipped.1
 msgctxt "STRINGS.LUCY.equipped.1"
@@ -335096,7 +335096,7 @@ msgstr "Тож, кам'яні дерева... Що з ними сталося?"
 #. STRINGS.LUCY.equipped.13
 msgctxt "STRINGS.LUCY.equipped.13"
 msgid "Let's find a small grove and just go nuts!"
-msgstr "Знайдімо якийсь гай і даймо собі волю!"
+msgstr "Знайдімо собі гайок і погуляймо на славу!"
 
 #. STRINGS.LUCY.equipped.2
 msgctxt "STRINGS.LUCY.equipped.2"
@@ -335116,7 +335116,7 @@ msgstr "Десь тут неподалік мають бути дерева."
 #. STRINGS.LUCY.equipped.5
 msgctxt "STRINGS.LUCY.equipped.5"
 msgid "This is perfect chopping weather."
-msgstr "Ідеальна погода для рубання."
+msgstr "Нині ідеальна погода для рубання."
 
 #. STRINGS.LUCY.equipped.6
 msgctxt "STRINGS.LUCY.equipped.6"
@@ -335196,12 +335196,12 @@ msgstr "Я маю клавстрофобію!"
 #. STRINGS.LUCY.in_container.8
 msgctxt "STRINGS.LUCY.in_container.8"
 msgid "I have a fear of tight spaces!"
-msgstr "Я боюся тісного простору!"
+msgstr "Я боюся замкнених просторів!"
 
 #. STRINGS.LUCY.in_container.9
 msgctxt "STRINGS.LUCY.in_container.9"
 msgid "I can't breathe! Wait."
-msgstr "Я не можу дихати! Чекай."
+msgstr "Та стій же! Я не маю чим дихати!"
 
 #. STRINGS.LUCY.on_chopped.1
 msgctxt "STRINGS.LUCY.on_chopped.1"
@@ -335256,7 +335256,7 @@ msgstr "Наступне! Рубаймо наступне!"
 #. STRINGS.LUCY.on_chopped.19
 msgctxt "STRINGS.LUCY.on_chopped.19"
 msgid "Nice swing!"
-msgstr "Добре рубаєш!"
+msgstr "Оце так удар!"
 
 #. STRINGS.LUCY.on_chopped.2
 msgctxt "STRINGS.LUCY.on_chopped.2"
@@ -335341,7 +335341,7 @@ msgstr "Пхух!"
 #. STRINGS.LUCY.on_dropped.16
 msgctxt "STRINGS.LUCY.on_dropped.16"
 msgid "I don't like where this is going."
-msgstr "Мені не подобається, до чого це йде."
+msgstr "Мені це не віщує нічого доброго."
 
 #. STRINGS.LUCY.on_dropped.17
 msgctxt "STRINGS.LUCY.on_dropped.17"
@@ -335366,7 +335366,7 @@ msgstr "Це ницо."
 #. STRINGS.LUCY.on_dropped.4
 msgctxt "STRINGS.LUCY.on_dropped.4"
 msgid "Don't leave! I... I think I smell roses!"
-msgstr "Не йди! Я... Здається, я відчуваю запах троянд!"
+msgstr "Не кидай мене! Я... я ще можу зберегти обличчя!"
 
 #. STRINGS.LUCY.on_dropped.5
 msgctxt "STRINGS.LUCY.on_dropped.5"
@@ -335561,12 +335561,12 @@ msgstr "Відтепер я — ОДЕРЖИМА сокира."
 #. STRINGS.LUCY.on_haunt.4
 msgctxt "STRINGS.LUCY.on_haunt.4"
 msgid "I'm not scared of you, ghost!"
-msgstr "Я не боюся тебе, привиде!"
+msgstr "Я не боюся тебе, примаро!"
 
 #. STRINGS.LUCY.on_haunt.5
 msgctxt "STRINGS.LUCY.on_haunt.5"
 msgid "Boo who?"
-msgstr "Кого б налякати?!"
+msgstr "Бу-у кого?"
 
 #. STRINGS.LUCY.on_haunt.6
 msgctxt "STRINGS.LUCY.on_haunt.6"
@@ -335581,7 +335581,7 @@ msgstr "Гадаєш, я тебе боюся?"
 #. STRINGS.LUCY.on_haunt.8
 msgctxt "STRINGS.LUCY.on_haunt.8"
 msgid "Do you worst, ghost."
-msgstr "Спробуй налякати, привиде."
+msgstr "Спробуй налякати, примаро."
 
 #. STRINGS.LUCY.on_haunt.9
 msgctxt "STRINGS.LUCY.on_haunt.9"
@@ -335666,7 +335666,7 @@ msgstr "Позбудься її! Вона мене дратує."
 #. STRINGS.LUCY.on_woodie_pickedup_other.13
 msgctxt "STRINGS.LUCY.on_woodie_pickedup_other.13"
 msgid "I'm having an identity crisis over here."
-msgstr "Я тут, між іншим, маю кризу особистости."
+msgstr "Я тут, між іншим, маю екзистенційну кризу."
 
 #. STRINGS.LUCY.on_woodie_pickedup_other.14
 msgctxt "STRINGS.LUCY.on_woodie_pickedup_other.14"
@@ -335711,7 +335711,7 @@ msgstr "Це не я!"
 #. STRINGS.LUCY.on_woodie_pickedup_other.7
 msgctxt "STRINGS.LUCY.on_woodie_pickedup_other.7"
 msgid "Betrayal!"
-msgstr "Зрадник!"
+msgstr "Перекинчик!"
 
 #. STRINGS.LUCY.on_woodie_pickedup_other.8
 msgctxt "STRINGS.LUCY.on_woodie_pickedup_other.8"
@@ -335746,7 +335746,7 @@ msgstr "Як ти смієш мене підіймати?!"
 #. STRINGS.LUCY.other_owner.13
 msgctxt "STRINGS.LUCY.other_owner.13"
 msgid "Yuck, your hands are greasy!"
-msgstr "Бе! Забери свої брудні лапи!"
+msgstr "Бе! Забери свої брудні руки!"
 
 #. STRINGS.LUCY.other_owner.14
 msgctxt "STRINGS.LUCY.other_owner.14"
@@ -335771,7 +335771,7 @@ msgstr "Поклади мене!"
 #. STRINGS.LUCY.other_owner.3
 msgctxt "STRINGS.LUCY.other_owner.3"
 msgid "Hey! Fresh!"
-msgstr "Гей! Новачку!"
+msgstr "Агов! Нахаба!"
 
 #. STRINGS.LUCY.other_owner.4
 msgctxt "STRINGS.LUCY.other_owner.4"
@@ -335791,7 +335791,7 @@ msgstr "Е-м-м-м, ПЕРЕПРОШУЮ??"
 #. STRINGS.LUCY.other_owner.7
 msgctxt "STRINGS.LUCY.other_owner.7"
 msgid "Leave me alone, you brute!"
-msgstr "Дай мені спокій, негіднику!"
+msgstr "Облиш мене, грубіяне!"
 
 #. STRINGS.LUCY.other_owner.8
 msgctxt "STRINGS.LUCY.other_owner.8"
@@ -363831,7 +363831,7 @@ msgstr "Дикий Катран"
 #. STRINGS.SHARKBOINAMES.26
 msgctxt "STRINGS.SHARKBOINAMES.26"
 msgid "Tony Shortfin"
-msgstr "Тоні Короткий Плавець"
+msgstr "Тоні Куцоплав"
 
 #. STRINGS.SHARKBOINAMES.27
 msgctxt "STRINGS.SHARKBOINAMES.27"
@@ -417368,6 +417368,1311 @@ msgctxt "STRINGS.STALKER_BATTLECRY.7"
 msgid "...gruh..."
 msgstr "...г-р-р-р..."
 
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.ARCHIVES.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.ARCHIVES.1"
+msgid "It pains me to remember what we once were."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.ATRIUM.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.ATRIUM.1"
+msgid "Gone... all gone."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.LUNAR_GROTTO.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.LUNAR_GROTTO.1"
+msgid "Alter's power is strong here."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_LABYRINTH.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_LABYRINTH.1"
+msgid "Does my old friend still roam these parts?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_MILITARY.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_MILITARY.1"
+msgid "I was our enemy."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_RESIDENTIAL.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_RESIDENTIAL.1"
+msgid "They trusted me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_RESIDENTIAL.2
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_RESIDENTIAL.2"
+msgid "I failed them."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_SACRED.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.RUINS_SACRED.1"
+msgid "All that was once sacred now stand defiled."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_BIOMES_IDLE.VAULT.1
+msgctxt "STRINGS.STALKER_NPC_BIOMES_IDLE.VAULT.1"
+msgid "You should have never come here."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_DESTROY_STRUCTURE.1
+msgctxt "STRINGS.STALKER_NPC_DESTROY_STRUCTURE.1"
+msgid "All I touch is laid to ruin!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_DESTROY_STRUCTURE.2
+msgctxt "STRINGS.STALKER_NPC_DESTROY_STRUCTURE.2"
+msgid "My way is ever cursed!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_DESTROY_STRUCTURE.3
+msgctxt "STRINGS.STALKER_NPC_DESTROY_STRUCTURE.3"
+msgid "Like my world, broken forever."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.1
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.1"
+msgid "Where am I?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.2
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.2"
+msgid "The battle... I lost..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.3
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.3"
+msgid "You...!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.4
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.4"
+msgid "What have you done?!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.5
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.5"
+msgid "The Gateway... I can feel it..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FIRST_SPAWN.6
+msgctxt "STRINGS.STALKER_NPC_FIRST_SPAWN.6"
+msgid "They are waiting..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.1
+msgctxt "STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.1"
+msgid "Where you lead, I wish not follow."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.2
+msgctxt "STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.2"
+msgid "I shall follow you to your doom."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.3
+msgctxt "STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.3"
+msgid "You may prove a greater fool than I."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.4
+msgctxt "STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.4"
+msgid "Are you lost? For I am... evermore."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.5
+msgctxt "STRINGS.STALKER_NPC_FOLLOWING_THURIBLE.5"
+msgid "If not for that infernal trinket, you'd not have power over me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOW_THURIBLE.1
+msgctxt "STRINGS.STALKER_NPC_FOLLOW_THURIBLE.1"
+msgid "Will you not let this old king rest his weary bones?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOW_THURIBLE.2
+msgctxt "STRINGS.STALKER_NPC_FOLLOW_THURIBLE.2"
+msgid "Who are you to lead a king like a thrall?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOW_THURIBLE.3
+msgctxt "STRINGS.STALKER_NPC_FOLLOW_THURIBLE.3"
+msgid "I shall follow... every forced step steeped in shame... and loathing."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOW_THURIBLE.4
+msgctxt "STRINGS.STALKER_NPC_FOLLOW_THURIBLE.4"
+msgid "By yon accursed bauble, I am compelled to follow."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_FOLLOW_THURIBLE.5
+msgctxt "STRINGS.STALKER_NPC_FOLLOW_THURIBLE.5"
+msgid "Curse you and that infernal trinket!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_GREETING.1
+msgctxt "STRINGS.STALKER_NPC_GREETING.1"
+msgid "Who are you?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_GREETING.2
+msgctxt "STRINGS.STALKER_NPC_GREETING.2"
+msgid "Have you seen her?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_GREETING.3
+msgctxt "STRINGS.STALKER_NPC_GREETING.3"
+msgid "Why do you torment me?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_GREETING.4
+msgctxt "STRINGS.STALKER_NPC_GREETING.4"
+msgid "Do you know who I am?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_GREETING.5
+msgctxt "STRINGS.STALKER_NPC_GREETING.5"
+msgid "Know that I would extinguish you, given a thrall's chance."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_IDLE.1
+msgctxt "STRINGS.STALKER_NPC_IDLE.1"
+msgid "Where is she?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_IDLE.2
+msgctxt "STRINGS.STALKER_NPC_IDLE.2"
+msgid "My love..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_IDLE.3
+msgctxt "STRINGS.STALKER_NPC_IDLE.3"
+msgid "It is a nightmare eternal."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_IDLE.4
+msgctxt "STRINGS.STALKER_NPC_IDLE.4"
+msgid "Come back to me..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.1"
+msgid "We thought we mastered the dark."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.2"
+msgid "The dark cannot be harnessed... or controlled."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_ALTAR.3"
+msgid "We paid the price for our arrogance."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.1"
+msgid "Visionist! What filled this chalice from which you took your final sip?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.2"
+msgid "Poison? Did you know what it held?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.3"
+msgid "Did you choose it? Or was it served to you in a toast to your work?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.4"
+msgid "Why was death itself poured as your reward?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.5"
+msgid "May your vision be restored, clear and made whole beyond the shroud."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.6
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_ARCHITECT.6"
+msgid "For this world is no longer our own."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.1"
+msgid "What have you done, Shieldbearer?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.2"
+msgid "Was it by my Queen's command that you came here?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.3"
+msgid "This place... built beyond my sight. Was I not worthy of your trust?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.4"
+msgid "What secret did you guard until your last breath?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.5"
+msgid "What burden drove you to turn against your own brethren, Elytra?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.6
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_HANDMAID.6"
+msgid "How unbearable that weight must have been upon your soul... if it is still yours."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.1"
+msgid "So this is the cruel fate that befell my dear friend."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.2"
+msgid "What tragedy left your carapace so grievously pierced?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.3"
+msgid "I recognize the mark of your tarsi in all that was wrought here."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.4"
+msgid "Knowing you, your labor born of duty to a noble cause."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.5"
+msgid "I was blinded by the suffering of our kind, unable to see what truly had to be done."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.6
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ANCIENT_HUSK_MASON.6"
+msgid "You deserved a far better end than this, Artificer."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_LOCKBOX_DISPENCER.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_LOCKBOX_DISPENCER.1"
+msgid "We thought our knowledge gave us power over the forces we tampered with."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_LOCKBOX_DISPENCER.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_LOCKBOX_DISPENCER.2"
+msgid "We were wrong."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.1"
+msgid "All we had left..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.2"
+msgid "Just pieces of you."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.3"
+msgid "Did you know we waited?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_MOON_STATUE.4"
+msgid "Were we nothing to you?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.1"
+msgid "It's been an eternity."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.2"
+msgid "My memory fails me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_PORTAL.3"
+msgid "I don't remember this."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.1"
+msgid "How long did you expect us to wait?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.2"
+msgid "We needed you, Alter."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.3"
+msgid "You left us."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ARCHIVE_RUNE_STATUE.4"
+msgid "Faith alone could not sustain."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.1"
+msgid "I chose our path."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.2"
+msgid "I bowed before the Other."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.3"
+msgid "They followed me... into damnation."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_OVERGROWTH.4"
+msgid "Curse the name... Shrouden."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.1"
+msgid "You were deaf to our suffering, Alter."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.2"
+msgid "Do you know what we sacrificed?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.3"
+msgid "The Other gave us what you wouldn't. Am I to blame for accepting the cursed fuel?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.4"
+msgid "We lost our way."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.ATRIUM_RUBBLE.5"
+msgid "It seemed the beginning of a new age..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.DAYWALKER.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.DAYWALKER.1"
+msgid "Corrupted swine..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.DAYWALKER.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.DAYWALKER.2"
+msgid "You know not the forces with which you meddle."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.DAYWALKER.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.DAYWALKER.3"
+msgid "At least I sought to save our world."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.DAYWALKER.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.DAYWALKER.4"
+msgid "But you... your lust for power consumes you."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.DAYWALKER.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.DAYWALKER.5"
+msgid "May you never escape your bondage."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.KING_CANE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.KING_CANE.1"
+msgid "The staff..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.KING_CANE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.KING_CANE.2"
+msgid "Of a fool king who believed he could command the accursed fuel."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.KING_CANE.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.KING_CANE.3"
+msgid "I look upon it now and see only the rod that led those who trusted me to ruin."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.1"
+msgid "That visage... I've not... It cannot be..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.2"
+msgid "Where did this come from?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.3"
+msgid "Dear Visionist..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.4"
+msgid "My heart aches at the fate of your glorious design."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_ARCHITECTHAT.5"
+msgid "It is a mercy that your eyes shall never behold its ruin."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.1"
+msgid "That visage... I've not... It cannot be..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.2"
+msgid "Where did this come from?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.3"
+msgid "Elytra! Shieldbearer of my beloved Metheus!"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.4"
+msgid "What words did she impart to you in those darkest of days?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_HANDMAIDHAT.5"
+msgid "Your devotion to my beloved shall never be forgotten. Rest well, faithful Shieldbearer."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.1"
+msgid "That visage... I've not... It cannot be..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.2"
+msgid "Where did this come from?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.3"
+msgid "My Artificer..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.4"
+msgid "How I have missed you, old friend."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.MASK_ANCIENT_MASONHAT.5"
+msgid "Never one to temper the truth, nor spare a wounded heart. May you finally know rest."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.1"
+msgid "You left us little choice."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.2"
+msgid "Why did you leave us in the cold?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.3"
+msgid "Was our devotion so lacking?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMAREGROWTH.4"
+msgid "We were your children."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.1"
+msgid "So afraid of the dark..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.2"
+msgid "I put faith in this cursed light."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.3"
+msgid "But all who bathed in the glow..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.NIGHTMARELIGHT.4"
+msgid "lost themselves to madness."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.QUEEN_TORCH.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.QUEEN_TORCH.1"
+msgid "The torch of my beloved..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.QUEEN_TORCH.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.QUEEN_TORCH.2"
+msgid "How bravely you stood against the darkness while I was blinded by it, lost to it."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.RUINS_SHADELING.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.RUINS_SHADELING.1"
+msgid "Cursed shade."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.RUINS_SHADELING.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.RUINS_SHADELING.2"
+msgid "Inevitable that it should inherit this world."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_HEAD.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_HEAD.1"
+msgid "A blessing you can't see our world in ruin."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_MAGE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_MAGE.1"
+msgid "We should have known better..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_MAGE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.RUINS_STATUE_MAGE.2"
+msgid "I should have known better."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.1"
+msgid "A tear in the fabric..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.2"
+msgid "From the cursed realm of the Other, shadow seeps forth."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.SHADOWRIFT_PORTAL.3"
+msgid "Your world is infected."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.1"
+msgid "The Keystone..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.2"
+msgid "Kept hidden by the faithful few... by my beloved."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.3"
+msgid "Now you've unearthed it..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_KEY.4"
+msgid "Damning one and all."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LOBBY.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LOBBY.1"
+msgid "Yet you escaped... damning yourself."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE1.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE1.1"
+msgid "It truly does."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE2.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE2.1"
+msgid "Indeed."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE3.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_LORE3.1"
+msgid "It's too late."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_PUZZLE1.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_PUZZLE1.1"
+msgid "Better one should fall than all."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_PUZZLE2.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_PUZZLE2.1"
+msgid "I've seen the way and it is cursed."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_TELEPORT1.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_RUNE_TELEPORT1.1"
+msgid "A fool in your wisdom..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.1"
+msgid "It is... me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.2"
+msgid "How long it has been..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE1.3"
+msgid "What have I become?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.1"
+msgid "All lost..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.2"
+msgid "because of me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.3"
+msgid "It promised..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.4"
+msgid "All lies..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.5"
+msgid "I was blind..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.6
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE2.6"
+msgid "A fool."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.1"
+msgid "They stand guard over a doomed world."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.2"
+msgid "Against fools fated to repeat the same mistakes."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.3"
+msgid "Futile is their vigil."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.VAULT_STATUE_LORE3.4"
+msgid "Watching the dark return, time and again."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WALTER.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WALTER.1"
+msgid "Brave Boy..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WALTER.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WALTER.2"
+msgid "Tell my tale, so others may avoid the path of a faithless old king."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WALTER.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WALTER.3"
+msgid "And lifetimes from now, I hope they tell yours..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WALTER.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WALTER.4"
+msgid "So more will know the way of a steadfast young scout."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WANDA.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WANDA.1"
+msgid "Traveller..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WANDA.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WANDA.2"
+msgid "Have you seen what becomes?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WANDA.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WANDA.3"
+msgid "Will I rest?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WANDA.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WANDA.4"
+msgid "Or am I cursed to awaken to this nightmare evermore?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WARLY.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WARLY.1"
+msgid "Nourisher..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WARLY.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WARLY.2"
+msgid "You give much of yourself to feed others."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WARLY.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WARLY.3"
+msgid "The one you serve in your heart..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WARLY.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WARLY.4"
+msgid "Beyond this world and hers, rests well."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.1"
+msgid "Shieldmaiden..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.2"
+msgid "You have forged yourself in battle."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.3"
+msgid "But what were you before iron was cast?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WATHGRITHR.4"
+msgid "And who remains when armor falls away?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WAXWELL.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WAXWELL.1"
+msgid "Maxwell... the king deposed."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WAXWELL.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WAXWELL.2"
+msgid "Unimaginable power, once at your fingertips."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WAXWELL.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WAXWELL.3"
+msgid "And now... you are nothing."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WAXWELL.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WAXWELL.4"
+msgid "Still, you fare better than I..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WAXWELL.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WAXWELL.5"
+msgid "A husk filled with naught but echoes of regret."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WEBBER.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WEBBER.1"
+msgid "Entangled Ones..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WEBBER.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WEBBER.2"
+msgid "Though some may recoil at the sight of you..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WEBBER.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WEBBER.3"
+msgid "There is a child within who still longs for home."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WEBBER.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WEBBER.4"
+msgid "A longing not even kings are spared."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WENDY.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WENDY.1"
+msgid "Child of Grief..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WENDY.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WENDY.2"
+msgid "I would bid you live for your other half..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WENDY.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WENDY.3"
+msgid "But I failed to do so for mine."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WENDY.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WENDY.4"
+msgid "Perhaps two little ghosts makes better company..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WENDY.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WENDY.5"
+msgid "One on either side of the grave."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WES.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WES.1"
+msgid "Wordless One..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WES.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WES.2"
+msgid "The world frays, yet yours, unseen, remains."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WES.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WES.3"
+msgid "They laugh with you or at you, so long as they laugh."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WES.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WES.4"
+msgid "For a fool you are, though I do not believe you foolish."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.1"
+msgid "Sage..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.2"
+msgid "Like me, you will learn..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.3"
+msgid "Wisdom is folly."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.4"
+msgid "What you seek is unfathomable."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WICKERBOTTOM.5"
+msgid "To know it is to damn yourself."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILLOW.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILLOW.1"
+msgid "Firebrand..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILLOW.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILLOW.2"
+msgid "You feed the flames, but the void within you hungers still."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILLOW.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILLOW.3"
+msgid "Yet know this: The fires you kindle to destroy..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILLOW.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILLOW.4"
+msgid "Are the same fires that warm your friends..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILLOW.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILLOW.5"
+msgid "And hold the darkness at bay."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILSON.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILSON.1"
+msgid "Seeker..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILSON.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILSON.2"
+msgid "I sought knowledge, grew wise..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILSON.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILSON.3"
+msgid "Yet learned nothing."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILSON.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILSON.4"
+msgid "Your science will not save you."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WILSON.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WILSON.5"
+msgid "Some answers cannot be found by those who search alone."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.1"
+msgid "Sister..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.2"
+msgid "She is lost to you..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.3"
+msgid "Like Metheus to me..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.4"
+msgid "Abandon hope..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.5
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.5"
+msgid "Or join her..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.6
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.6"
+msgid "Cursed to wander..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WINONA.7
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WINONA.7"
+msgid "Forever."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOLFGANG.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOLFGANG.1"
+msgid "Strongman..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOLFGANG.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOLFGANG.2"
+msgid "The others see your might."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOLFGANG.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOLFGANG.3"
+msgid "I see why you need it."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOODIE.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOODIE.1"
+msgid "Woodsman..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOODIE.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOODIE.2"
+msgid "You have long wondered where the beast came from."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WOODIE.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WOODIE.3"
+msgid "Perhaps you should ask what it came for."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORMWOOD.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORMWOOD.1"
+msgid "Moonchild..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORMWOOD.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORMWOOD.2"
+msgid "Your shard shines true."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORMWOOD.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORMWOOD.3"
+msgid "Thank you for allowing me to bask Alter's pure light once more."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORTOX.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORTOX.1"
+msgid "Imp..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORTOX.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORTOX.2"
+msgid "Mock me not, mischief-maker."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WORTOX.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WORTOX.3"
+msgid "Soon enough, your glee shall turn to tears."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WURT.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WURT.1"
+msgid "Foundling..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WURT.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WURT.2"
+msgid "Blood may bind folk..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WURT.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WURT.3"
+msgid "But love may bind a family."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WURT.4
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WURT.4"
+msgid "May both hold you dear, little one."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WX78.1
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WX78.1"
+msgid "Construct..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WX78.2
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WX78.2"
+msgid "Your shell protects you from threats without..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_INSPECT.WX78.3
+msgctxt "STRINGS.STALKER_NPC_INSPECT.WX78.3"
+msgid "Yet what you fear most lies within."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_CORRUPT.1
+msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.1"
+msgid "Awaken to your new life... horrific and fleeting as it may be."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_CORRUPT.2
+msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.2"
+msgid "We are all pawns."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_CORRUPT.3
+msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.3"
+msgid "You are woven."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_CORRUPT.4
+msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.4"
+msgid "Your sacrifice will not be forgotten."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_CORRUPT.5
+msgctxt "STRINGS.STALKER_NPC_PERFORM_CORRUPT.5"
+msgid "Against my will, I was made to rise... so too shall you."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.1
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.1"
+msgid "By your choice, however cruel,"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.2
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.2"
+msgid "This innocent creature..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.3
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.3"
+msgid "Be woven..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.4
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.4"
+msgid "And made an offering..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.5
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.5"
+msgid "To Them."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.6
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.6"
+msgid "As you command..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.7
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.7"
+msgid "It is done."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.8
+msgctxt "STRINGS.STALKER_NPC_PERFORM_FIRST_CORRUPT.8"
+msgid "Rise now, child."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.1"
+msgid "We lived in the light once."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.2"
+msgid "An age of brilliance."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ARCHIVES.3"
+msgid "This is all that remains."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.1"
+msgid "My once glorious kingdom is now a tomb."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.2"
+msgid "What have I done?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.ATRIUM.3"
+msgid "I was a damned fool."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.1"
+msgid "Alter... I feel your presence."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.2"
+msgid "Have you returned?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.LUNAR_GROTTO.3"
+msgid "Alas... not soon enough."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.1"
+msgid "Better to be lost here."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.2"
+msgid "Wandering for an eternity..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_LABYRINTH.3"
+msgid "than find that cursed key."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_MILITARY.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_MILITARY.1"
+msgid "How do you fight an enemy that has taken root in your very being?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.1"
+msgid "How many lives were lost to the darkness?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.2"
+msgid "You all put your trust in me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_RESIDENTIAL.3"
+msgid "I'm sorry."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.1"
+msgid "I have desecrated these sacred grounds."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.2"
+msgid "The cursed fuel has defiled all."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.RUINS_SACRED.3"
+msgid "I can't bear the sight of it."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.1
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.1"
+msgid "This place..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.2
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.2"
+msgid "It was built in secret..."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.3
+msgctxt "STRINGS.STALKER_NPC_SEE_BIOMES.VAULT.3"
+msgid "They trusted no one... especially me."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.1
+msgctxt "STRINGS.STALKER_NPC_SPAWN.1"
+msgid "I arise yet again."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.2
+msgctxt "STRINGS.STALKER_NPC_SPAWN.2"
+msgid "Ripped from my slumber."
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.3
+msgctxt "STRINGS.STALKER_NPC_SPAWN.3"
+msgid "Why do you disturb my rest?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.4
+msgctxt "STRINGS.STALKER_NPC_SPAWN.4"
+msgid "Is this my curse?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.5
+msgctxt "STRINGS.STALKER_NPC_SPAWN.5"
+msgid "Must I see the ruins of my world again?"
+msgstr ""
+
+#. STRINGS.STALKER_NPC_SPAWN.6
+msgctxt "STRINGS.STALKER_NPC_SPAWN.6"
+msgid "No more... I beg of you."
+msgstr ""
+
 #. STRINGS.STALKER_PLAYER_BATTLECRY.1
 msgctxt "STRINGS.STALKER_PLAYER_BATTLECRY.1"
 msgid "Huurgh..."
@@ -428891,7 +430196,7 @@ msgstr "Треба більше науки!"
 #. STRINGS.UI.ITEM_SCREEN.DISABLED_YOTB_TOOLTIP
 msgctxt "STRINGS.UI.ITEM_SCREEN.DISABLED_YOTB_TOOLTIP"
 msgid "New beefalo grooming option!"
-msgstr "Нова стрижка для біфало!"
+msgstr "Новий вигляд для біфало!"
 
 #. STRINGS.UI.ITEM_SCREEN.ENABLED_TOAST_TOOLTIP
 msgctxt "STRINGS.UI.ITEM_SCREEN.ENABLED_TOAST_TOOLTIP"
@@ -435286,7 +436591,7 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC"
 msgid "Includes {total_sets} skin sets! {total_items} total skins!"
-msgstr "Сукупно наборів: {total_sets}! Загалом предметів: {total_items}!"
+msgstr "Сукупно наборів: {total_sets}! Предметів: {total_items}!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.NOT_ENOUGH_BODY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.NOT_ENOUGH_BODY"
@@ -435326,7 +436631,7 @@ msgstr "Сукупно елементів гардеробу: {total_items}!"
 #. STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_ITEMS
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_ITEMS"
 msgid "Includes {total_items} Belongings skins!"
-msgstr "Сукупно надбань: {total_items}!"
+msgstr "Сукупно виглядів предметів: {total_items}!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_BTN
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_BTN"
@@ -438616,12 +439921,12 @@ msgstr "Усе"
 #. STRINGS.UI.SKINSSCREEN.ALLOWS_CRAFTING
 msgctxt "STRINGS.UI.SKINSSCREEN.ALLOWS_CRAFTING"
 msgid "Enables Crafting of {item}"
-msgstr ""
+msgstr "Дозволяє створити {item}"
 
 #. STRINGS.UI.SKINSSCREEN.ALLOWS_CRAFTING_POPUP
 msgctxt "STRINGS.UI.SKINSSCREEN.ALLOWS_CRAFTING_POPUP"
 msgid "Allows you to craft {item} in the game."
-msgstr ""
+msgstr "Дозволяє створити {item} у грі."
 
 #. STRINGS.UI.SKINSSCREEN.BACK
 msgctxt "STRINGS.UI.SKINSSCREEN.BACK"
