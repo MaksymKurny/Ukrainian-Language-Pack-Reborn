@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-12 00:15\n"
+"PO-Revision-Date: 2026-12-12 14:55\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -380796,7 +380796,7 @@ msgstr "Ця скриня містить наступні надбання: му
 #. STRINGS.SKIN_DESCRIPTIONS.pack_shadowchesspiratewanda
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_shadowchesspiratewanda"
 msgid "This Motley Style Chest contains the Cursed Chest, Chess Chest, Swashbuckler Trio III Chest, and the Wanda Fashionably Late Wardrobe."
-msgstr "Ця скриня містить: прокляту скриню, шахову скриню, скриню «Тріо паливод III» та гардероб Ванди, що вийшов із моди."
+msgstr "Ця скриня містить: прокляту скриню, шахову скриню, скриню «Тріо паливод III» та гардероб Ванди «Запізніла мода»."
 
 #. STRINGS.SKIN_DESCRIPTIONS.pack_shadow_all
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_shadow_all"
@@ -381081,7 +381081,7 @@ msgstr "Ця скриня містить повний набір елемент�
 #. STRINGS.SKIN_DESCRIPTIONS.pack_wandapluspirates
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_wandapluspirates"
 msgid "This Stylish Pirates Chest contains the Swashbuckler Trio III chest and the Wanda Fashionably Late Wardrobe."
-msgstr "Ця скриня містить: скриню «Тріо паливод III» та гардероб Ванди, що вийшов із моди."
+msgstr "Ця скриня містить: скриню «Тріо паливод III» та гардероб Ванди «Запізніла мода»."
 
 #. STRINGS.SKIN_DESCRIPTIONS.pack_wanda_deluxe
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_wanda_deluxe"
@@ -401746,7 +401746,7 @@ msgstr "Розширена скриня «Ванда»"
 #. STRINGS.SKIN_NAMES.pack_wanda_deluxe2
 msgctxt "STRINGS.SKIN_NAMES.pack_wanda_deluxe2"
 msgid "Wanda Fashionably Late Wardrobe"
-msgstr "Гардероб Ванди, що вийшов із моди"
+msgstr "Гардероб Ванди «Запізніла мода»"
 
 #. STRINGS.SKIN_NAMES.pack_wanda_deluxealt
 msgctxt "STRINGS.SKIN_NAMES.pack_wanda_deluxealt"
