@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-12 14:55\n"
+"PO-Revision-Date: 2026-12-12 15:25\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -436591,7 +436591,7 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC"
 msgid "Includes {total_sets} skin sets! {total_items} total skins!"
-msgstr "Сукупно наборів: {total_sets}! Предметів: {total_items}!"
+msgstr "Містить {total_sets} наборів! Усього {total_items} цікавинок!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.NOT_ENOUGH_BODY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.NOT_ENOUGH_BODY"
@@ -436621,17 +436621,17 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC"
 msgid "Includes {total_items} skins!"
-msgstr "Сукупно предметів: {total_items}!"
+msgstr "Містить {total_items} цікавинок!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_CHAR
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_CHAR"
 msgid "Includes {total_items} Wardrobe skins!"
-msgstr "Сукупно елементів гардеробу: {total_items}!"
+msgstr "Містить {total_items} елементів гардеробу!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_ITEMS
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PACK_SHORT_DESC_ITEMS"
 msgid "Includes {total_items} Belongings skins!"
-msgstr "Сукупно виглядів предметів: {total_items}!"
+msgstr "Містить {total_items} надбань!"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_BTN
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_BTN"
