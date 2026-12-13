@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-12 15:25\n"
+"PO-Revision-Date: 2026-12-13 15:25\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -276941,22 +276941,22 @@ msgstr "Допекли бідолагу."
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_BANANA_TREE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_BANANA_TREE"
 msgid "What do I see? An underground tree!"
-msgstr ""
+msgstr "Тут сонця зроду не було, а дерево он як зросло!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE"
 msgid "Clear the way I say!"
-msgstr ""
+msgstr "Гей, каміння, геть з дороги! Не ставай мені під ноги!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.FULL
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.FULL"
 msgid "A party rages down below!"
-msgstr ""
+msgstr "Під землею так гуляють, що й біса не пускають!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.GENERIC"
 msgid "No spelunking for this little imp!"
-msgstr ""
+msgstr "Не світить бісеняті мандрівка в печери!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.OPEN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_OPEN.OPEN"
@@ -276966,17 +276966,17 @@ msgstr "Даємо драла, ху-ху!"
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_RUINS
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_ENTRANCE_RUINS"
 msgid "Let me have a peek inside!"
-msgstr ""
+msgstr "Дайте хоч оком зазирнути!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.FULL
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.FULL"
 msgid "A party rages up above!"
-msgstr ""
+msgstr "Нагорі так гуляють, що й біса не пускають!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.GENERIC"
 msgid "I like it here in the deep dark."
-msgstr ""
+msgstr "Мені до душі ці темні глибини."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.OPEN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_EXIT.OPEN"
@@ -276986,7 +276986,7 @@ msgstr "Даємо драла, ху-ху!"
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_FERN
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_FERN"
 msgid "It prefers the dark."
-msgstr ""
+msgstr "Їй миліша пітьма."
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_FERN_WITHERED
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.CAVE_FERN_WITHERED"
@@ -431626,7 +431626,7 @@ msgstr "Завантаження зображення"
 #. STRINGS.UI.MAINSCREEN.MOTD_NEW_ANNOUNCEMENT
 msgctxt "STRINGS.UI.MAINSCREEN.MOTD_NEW_ANNOUNCEMENT"
 msgid "New!"
-msgstr "Новина!"
+msgstr "Нове!"
 
 #. STRINGS.UI.MAINSCREEN.MOTD_NEW_UPDATE
 msgctxt "STRINGS.UI.MAINSCREEN.MOTD_NEW_UPDATE"
@@ -434246,7 +434246,7 @@ msgstr "Морська камера:"
 #. STRINGS.UI.OPTIONS.BOATHOPDELAY
 msgctxt "STRINGS.UI.OPTIONS.BOATHOPDELAY"
 msgid "Boat Hop Delay:"
-msgstr "Затримка стрибка з човна:"
+msgstr "Затримка стрибка:"
 
 #. STRINGS.UI.OPTIONS.BUGREPORT
 msgctxt "STRINGS.UI.OPTIONS.BUGREPORT"
@@ -434521,7 +434521,7 @@ msgstr "Вступна заставка"
 #. STRINGS.UI.OPTIONS.INVENTORYSENSITIVITY
 msgctxt "STRINGS.UI.OPTIONS.INVENTORYSENSITIVITY"
 msgid "Inventory Sensitivity:"
-msgstr "Швидкість вибору речей:"
+msgstr "Чутливість комірок:"
 
 #. STRINGS.UI.OPTIONS.INVERT
 msgctxt "STRINGS.UI.OPTIONS.INVERT"
@@ -434891,7 +434891,7 @@ msgstr "Фокусування камери на човні під час пла
 #. STRINGS.UI.OPTIONS.TOOLTIPS.BOATHOPDELAY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.BOATHOPDELAY"
 msgid "Adjust how much time is needed to start hopping onto and off of a boat."
-msgstr "Налаштування затримки перед початком стрибка на та з човна."
+msgstr "Налаштування затримки перед стрибком на човен або з нього."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CINEMATICS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CINEMATICS"
@@ -436606,7 +436606,7 @@ msgstr "Бракує рулонів тканини"
 #. STRINGS.UI.PURCHASEPACKSCREEN.OK
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.OK"
 msgid "OK"
-msgstr ""
+msgstr "Гаразд"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.OWNED_FILTER
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.OWNED_FILTER"
@@ -436651,7 +436651,7 @@ msgstr "Подарувати другові"
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT_INFO_BODY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT_INFO_BODY"
 msgid "To purchase the {pack_name} as a gift for your friend, click on \"Add to Cart\", then \"Purchase as a gift\"."
-msgstr "Щоб придбати {pack_name} як подарунок для друга, клацніть «До кошика», потім «Придбати як дарунок»."
+msgstr "Щоб подарувати другові {pack_name}, клацніть «До кошика» й виберіть «Це дарунок» у розкривному списку."
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT_INFO_TITLE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT_INFO_TITLE"
