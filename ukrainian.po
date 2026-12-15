@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-14 15:28\n"
+"PO-Revision-Date: 2026-12-15 15:36\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -44191,7 +44191,7 @@ msgstr "Я просто повернуся пізніше. Або раніше."
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY"
 msgid "Oh botheration, I've forgotten the flaghole, haven't I?"
-msgstr ""
+msgstr "Хай йому грець, я що, забула про лунку?"
 
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM"
@@ -44226,7 +44226,7 @@ msgstr "Ох. Прошу вибачення, я переплутала вас з
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN"
 msgid "Oh botheration, it's stuck!"
-msgstr ""
+msgstr "Хай йому грець, він застрягнув!"
 
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG"
@@ -45226,7 +45226,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING"
 msgid "Almost forgot they react to my enlightenment."
-msgstr ""
+msgstr "Ледве не забула, що вони реагують на моє просвітлення."
 
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_DUSK
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_DUSK"
@@ -45501,12 +45501,12 @@ msgstr "Він відганяє тіні. Чудово."
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_GRUE_NOCHARLIE
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_GRUE_NOCHARLIE"
 msgid "They found me... N-no! Stay away!"
-msgstr ""
+msgstr "Вони знайшли мене... Н-ні! Геть!"
 
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_GRUE_NOCHARLIE_ATTACK
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_GRUE_NOCHARLIE_ATTACK"
 msgid "Leave me alone!"
-msgstr ""
+msgstr "Дай мені спокій!"
 
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
@@ -46211,7 +46211,7 @@ msgstr "Фу! Не треба мені такого!!"
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_STOMP_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_STOMP_SHROUDEN"
 msgid "This is disgusting, yet satisfying."
-msgstr ""
+msgstr "Огидно, проте приємно."
 
 #. STRINGS.CHARACTERS.WANDA.ANNOUNCE_TALK_TO_PLANTS.1
 msgctxt "STRINGS.CHARACTERS.WANDA.ANNOUNCE_TALK_TO_PLANTS.1"
@@ -47101,7 +47101,7 @@ msgstr "Вона вбиває, поки захищає. Напрочуд ефе�
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ARMOR_ROCKY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ARMOR_ROCKY"
 msgid "I wonder if the lobster's memories linger within its shell."
-msgstr ""
+msgstr "Цікаво, чи спогади лобстера лишаються всередині його панцира."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ARMOR_SANITY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ARMOR_SANITY"
@@ -47221,7 +47221,7 @@ msgstr "Вона випромінює дивну енергію, неначе...
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING"
 msgid "I hope this is the last time."
-msgstr ""
+msgstr "Маю надію, що цей раз буде останнім."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_KEY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_KEY"
@@ -47246,32 +47246,32 @@ msgstr "Найімовірніше, там написано: «Тікай, по�
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC"
 msgid "Unfortunately, terrible memories echo long after terrible sounds have faded."
-msgstr ""
+msgstr "На жаль, жахливі спогади відлунюють іще довго після того, як стихають жаскі звуки."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL"
 msgid "The offering is accepted."
-msgstr ""
+msgstr "Підношення прийнято."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC"
 msgid "One snap, and my life flash before my eyes."
-msgstr ""
+msgstr "Один клац — і все моє життя пронеслося перед очима."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL"
 msgid "The offering is accepted."
-msgstr ""
+msgstr "Підношення прийнято."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC"
 msgid "A smell best forgotten."
-msgstr ""
+msgstr "Сморід, який краще забути."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL"
 msgid "The offering is accepted."
-msgstr ""
+msgstr "Підношення прийнято."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RUBBLE.LINE_1
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ATRIUM_RUBBLE.LINE_1"
@@ -47431,12 +47431,12 @@ msgstr "Він занадто міцний, його не роздовбати!"
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT.ACID
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT.ACID"
 msgid "Dreadful ravenous beast!"
-msgstr ""
+msgstr "Жасна ненажерлива тварина!"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT.GENERIC"
 msgid "Stay out of my hair, it's enough of a bat's nest already!"
-msgstr ""
+msgstr "Тримайся подалі від мого волосся, там і без тебе вже кубло!"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBAT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBAT"
@@ -47446,12 +47446,12 @@ msgstr "Кажану воно вже не знадобиться, а от я з�
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBOSSCAVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBOSSCAVE.GENERIC"
 msgid "Something big and nasty in there, if memory serves."
-msgstr ""
+msgstr "Якщо мені не зраджує пам'ять, то там живе щось велике й бридке."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBOSSCAVE.VACANT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BATBOSSCAVE.VACANT"
 msgid "I think it's empty at the moment."
-msgstr ""
+msgstr "Гадаю, нині вона порожня."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BATCAVE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BATCAVE"
@@ -47546,22 +47546,22 @@ msgstr "Не знаю, якого смаку я очікувала, та це н
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS.ACID"
 msgid "Its transformation is... a rather unpleasant turn of events."
-msgstr ""
+msgstr "Його перетворення є... доволі неприємним поворотом подій."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS.GENERIC"
 msgid "That breath! Oof."
-msgstr ""
+msgstr "Ну й сморід із пащі! Ух."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSSCORPSEHAT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSSCORPSEHAT"
 msgid "I'll never get its breath out of my hair."
-msgstr ""
+msgstr "Тепер моє волосся ще довго ним смердітиме."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BAT_BOSS_SHADOW"
 msgid "I suppose it was a matter of time..."
-msgstr ""
+msgstr "Думаю, це було лише питанням часу..."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.BEARDHAIR
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.BEARDHAIR"
@@ -48856,32 +48856,32 @@ msgstr "Що ж... гадаю, я маю вдосталь часу на заба
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFBALL
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFBALL"
 msgid "Always rolling toward its next mistake."
-msgstr ""
+msgstr "Завжди котиться назустріч новим помилкам."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFCLUB
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFCLUB"
 msgid "If only everything required a little adjustment to set it right."
-msgstr ""
+msgstr "От якби ж усе ставало на свої місця після невеличкого коригування."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY"
 msgid "I've designed this course before."
-msgstr ""
+msgstr "Я вже займалася облаштуванням цього поля."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY"
 msgid "A nice refresher course."
-msgstr ""
+msgstr "Чудова нагода пригадати, як треба грати."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD"
 msgid "Seems we are getting a little fancy."
-msgstr ""
+msgstr "Схоже, гра стає все цікавішою."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM"
 msgid "Nothing too fancy."
-msgstr ""
+msgstr "Нічого особливого."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT"
@@ -48936,7 +48936,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
 msgid "Oh botheration, I've forgotten the flaghole, haven't I?"
-msgstr ""
+msgstr "Хай йому грець, я що, забула про лунку?"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
