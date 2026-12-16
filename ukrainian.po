@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-15 15:36\n"
+"PO-Revision-Date: 2026-12-16 16:12\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -48886,52 +48886,52 @@ msgstr "Нічого особливого."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT"
 msgid "They serve no purpose but to slow my progress."
-msgstr ""
+msgstr "Єдине їхнє призначення — заважати мені просуватися вперед."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN"
 msgid "I thought I felt a draft."
-msgstr ""
+msgstr "Мені здалося, ніби я відчула протяг."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE"
 msgid "It keeps things contained."
-msgstr ""
+msgstr "Завдяки їй м'яч не покине поле."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL"
 msgid "It's really a matter of timing."
-msgstr ""
+msgstr "Ось тут уже справді не обійтися без відчуття часу."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER"
 msgid "Always in motion, like the hands of time."
-msgstr ""
+msgstr "Завжди в русі, немов стрілки годинника."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING"
 msgid "It turns careful planning into a single irreversible event."
-msgstr ""
+msgstr "З ним ретельне планування перетворюється на суцільну незворотну подію."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE"
 msgid "I do love a shortcut... even if I'm not sure where it leads."
-msgstr ""
+msgstr "Люблю короткі шляхи... навіть коли не зовсім певна, куди вони ведуть."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_HOLE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_HOLE"
 msgid "Haven't I played this hole already?"
-msgstr ""
+msgstr "Хіба я вже не грала на цій лунці?"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT"
 msgid "I've seen where this game ends."
-msgstr ""
+msgstr "Я вже бачила, як закінчиться ця гра."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC"
 msgid "Now where did I put that token?"
-msgstr ""
+msgstr "Та-а-ак, куди ж я діла той жетон?"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
@@ -48941,12 +48941,12 @@ msgstr "Хай йому грець, я що, забула про лунку?"
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
 msgid "I must have paid the token already."
-msgstr ""
+msgstr "Либонь, я вже кинула туди жетон."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT"
 msgid "The beginning is a good place to start."
-msgstr ""
+msgstr "Початок — це гарне місце для старту."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_HERDING_CHICK
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CARNIVALGAME_HERDING_CHICK"
@@ -49386,12 +49386,12 @@ msgstr "Уже горіло колись, іще горітиме знов."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIEARENA_SPIKE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIEARENA_SPIKE"
 msgid "A terrible obstacle!"
-msgstr ""
+msgstr "Жахлива перепона!"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIEARENA_TELEPORTER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIEARENA_TELEPORTER"
 msgid "I'll not leave anything behind this time."
-msgstr ""
+msgstr "Цього разу я нічого не забуду забрати."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIERESIDUE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIERESIDUE"
@@ -49406,7 +49406,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_BOSS"
 msgid "She gets worse each time."
-msgstr ""
+msgstr "З кожним разом їй усе гірше й гірше."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_HAND
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_HAND"
@@ -49426,17 +49426,17 @@ msgstr "Моє життя і так достатньо драматичне."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.GENERIC"
 msgid "She looks happy... that doesn't bode well."
-msgstr ""
+msgstr "Вона виглядає щасливою... це не передвіщає нічого доброго."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.SCENE2
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.SCENE2"
 msgid "We meet again..."
-msgstr ""
+msgstr "Ми зустрілися знов..."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.SCENE3
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_NPC.SCENE3"
 msgid "We meet again..."
-msgstr ""
+msgstr "Ми зустрілися знов..."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_STAGE_POST
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHARLIE_STAGE_POST"
@@ -49471,7 +49471,7 @@ msgstr "Ага. Того разу мене ледь не пронизало ши
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW"
 msgid "Dreadful, that maw."
-msgstr ""
+msgstr "Від тої пащі в мене мороз поза шкірою."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_BEARGER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_BEARGER"
@@ -49521,7 +49521,7 @@ msgstr "Гадаю, у мене все ж знайшовся б час погр�
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_CHARLIE_BOSS"
 msgid "I couldn't forget her if I tried."
-msgstr ""
+msgstr "Як би я не намагалася, мені її не забути."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_CLAYHOUND
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_CLAYHOUND"
@@ -49651,7 +49651,7 @@ msgstr "Натюрморт. Не відірватися."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW"
 msgid "Too many close calls with this beast."
-msgstr ""
+msgstr "Те чудовисько мене ледь не порішило. Багато разів."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_ROOK.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_ROOK.GENERIC"
@@ -49671,7 +49671,7 @@ msgstr "Як я могла забути цього негідника?"
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_SHROUDEN"
 msgid "The last thing I need is a reminder of that."
-msgstr ""
+msgstr "Мені ще тільки пам'ятки про нього бракувало."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_STALKER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_STALKER"
@@ -49716,7 +49716,7 @@ msgstr "Я б радше не згадувала цього."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW"
 msgid "I preferred the other one."
-msgstr ""
+msgstr "Інший мені більше був до вподоби."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_YOTD
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.CHESSPIECE_YOTD"
@@ -52771,12 +52771,12 @@ msgstr "Я не впевнена, які в мене плани на неї."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.KING_CANE.EMPTY
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.KING_CANE.EMPTY"
 msgid "I recall it requires an energy source."
-msgstr ""
+msgstr "Пригадую, що йому потрібне джерело енергії."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.KING_CANE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.KING_CANE.GENERIC"
 msgid "It's rather fancy for my taste."
-msgstr ""
+msgstr "Він надто вишуканий, як на мій смак."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.KITCOONDECOR1.BURNT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.KITCOONDECOR1.BURNT"
@@ -53626,7 +53626,7 @@ msgstr "Чомусь від неї шкіра береться сиротами.
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.MASK_CHARLIE_BOSSHAT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.MASK_CHARLIE_BOSSHAT"
 msgid "A face I'll not soon forget."
-msgstr ""
+msgstr "Обличчя, яке я ще не скоро забуду."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.MASK_DOLLBROKENHAT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.MASK_DOLLBROKENHAT"
@@ -56941,7 +56941,7 @@ msgstr "Жменька дивного насіння."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.QUEEN_TORCH
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.QUEEN_TORCH"
 msgid "This should help keep the nasties at bay."
-msgstr ""
+msgstr "З ним потвориська не насміляться до мене підступити."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.RABBIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.RABBIT.GENERIC"
@@ -57296,37 +57296,37 @@ msgstr "Жменя каміння, як цікавезно!"
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.ACID
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.ACID"
 msgid "It is not so tough now."
-msgstr ""
+msgstr "Тепер він уже не такий грізний."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.BOULDER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.BOULDER"
 msgid "Ooooh a boulder, how unexpected."
-msgstr ""
+msgstr "О-о-о-о-о, брила, як неочікувано."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY.GENERIC"
 msgid "You keep those claws far away from me!"
-msgstr ""
+msgstr "Тримай свої клешні подалі від мене!"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.ACID"
 msgid "It's getting... rockier."
-msgstr ""
+msgstr "Він стає... більш кам'янистим."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.BOULDER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.BOULDER"
 msgid "I remember this trick."
-msgstr ""
+msgstr "Я пам'ятаю, що тут щось не так."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS.GENERIC"
 msgid "Mind your manners and your claw, brute!"
-msgstr ""
+msgstr "Стеж за своїми манерами й клешнею, потворо!"
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCKY_BOSS_SHADOW"
 msgid "The lobster is cursed."
-msgstr ""
+msgstr "Лобстер проклятий."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN"
@@ -57981,12 +57981,12 @@ msgstr "Те створіння, мабуть, уже було наполови�
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.SHROUDEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.SHROUDEN.GENERIC"
 msgid "Let this be the last time."
-msgstr ""
+msgstr "Нехай цей раз буде останнім."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.SHROUDEN.PUDDLE
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.SHROUDEN.PUDDLE"
 msgid "Something tells me I should crush that lousy eye underfoot."
-msgstr ""
+msgstr "Щось мені підказує, що слід розчавити те паршиве око ногою."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.SIESTAHUT.BURNT
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.SIESTAHUT.BURNT"
@@ -60246,7 +60246,7 @@ msgstr "Не думаю, що він це передбачав."
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "No point dwelling on the past."
-msgstr ""
+msgstr "Немає сенсу зациклюватися на минулому."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.VAULT_STATUE.LORE2"
@@ -61976,7 +61976,7 @@ msgstr "Це ж не перша наша зустріч, правда?"
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.WORM_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.WORM_BOSS_SHADOW"
 msgid "Now that is a monster."
-msgstr ""
+msgstr "Ось це вже справжнє чудовисько."
 
 #. STRINGS.CHARACTERS.WANDA.DESCRIBE.WORTOX.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WANDA.DESCRIBE.WORTOX.ATTACKER"
@@ -196991,12 +196991,12 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WINONA.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
 msgid "Uh oh, better slap on some more Acid Repellent."
-msgstr "Ой-йой, здається, треба знову нанести того протикислотного засобу."
+msgstr "Ой-йой, треба знову нанести того протикислотного засобу."
 
 #. STRINGS.CHARACTERS.WINONA.ANNOUNCE_HEALINGSALVE_FUMAROLEBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WINONA.ANNOUNCE_HEALINGSALVE_FUMAROLEBUFF_DONE"
 msgid "I think the Thermal Balm is wearin' off."
-msgstr ""
+msgstr "Схоже, термобальзам уже перестає діяти."
 
 #. STRINGS.CHARACTERS.WINONA.ANNOUNCE_HERMITCRAB_SHELL_ARRIVE
 msgctxt "STRINGS.CHARACTERS.WINONA.ANNOUNCE_HERMITCRAB_SHELL_ARRIVE"
@@ -198961,7 +198961,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BATTLESONG_CONTAINER
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BATTLESONG_CONTAINER"
 msgid "That is some fancy song holder."
-msgstr "Якийсь елєґанський тримач до пісень."
+msgstr "Ото вже химерний футляр для згортків."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BATTLESONG_DURABILITY
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BATTLESONG_DURABILITY"
@@ -199341,17 +199341,17 @@ msgstr "Він механічний? Можна всередині зазирн�
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_BIG
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_BIG"
 msgid "That girl knows how to put on a show."
-msgstr ""
+msgstr "Ця дівчина вміє влаштувати шоу!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_INACTIVE.BROKEN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_INACTIVE.BROKEN"
 msgid "He's a bit of a fixer-upper."
-msgstr ""
+msgstr "Він у нас під реставрацію."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_INACTIVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BERNIE_INACTIVE.GENERIC"
 msgid "This little guy's been well loved."
-msgstr ""
+msgstr "Видно, його добряче залюбили."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.BERRIES
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.BERRIES"
@@ -202676,7 +202676,7 @@ msgstr "Ямка, камінці, а вогню не видно."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.FIREPIT.HIGH
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.FIREPIT.HIGH"
 msgid "Properly roaring."
-msgstr "Дзвінкий ревіт."
+msgstr "Добре тріщить."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.FIREPIT.LOW
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.FIREPIT.LOW"
@@ -203741,12 +203741,12 @@ msgstr "Пом'якшує біль від малих ран і подряпин.
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSALVE_ACID
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSALVE_ACID"
 msgid "I guess you'd call it an antacid."
-msgstr "Думаю, це щось на кшталт ліків проти печії."
+msgstr "Ну, свого роду ліки проти печії."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSALVE_FUMAROLE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSALVE_FUMAROLE"
 msgid "Slather on a nice, thick layer and you're basically fireproof."
-msgstr ""
+msgstr "Наклади добрячий шар, та хоч у полум'я стрибай."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSTAFF
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.HEALINGSTAFF"
@@ -204721,12 +204721,12 @@ msgstr "Я ніколи в житті не брала лікарняний."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTBULB
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTBULB"
 msgid "Not at all like the lightbulbs I'm used to."
-msgstr ""
+msgstr "Зовсім не схоже на лямпочки, до котрих я звикла."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTCRAB
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTCRAB"
 msgid "I guess crabs can glow now, huh?"
-msgstr ""
+msgstr "Ну й ну, тепер ще й раки світяться, гм?"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTER
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTER"
@@ -204736,22 +204736,22 @@ msgstr "Ладний пристрій, що й казати."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTFLIER
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTFLIER"
 msgid "Doesn't even need a battery!"
-msgstr ""
+msgstr "Він навіть не потребує батерії!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOAT.CHARGED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOAT.CHARGED"
 msgid "Electrifying! Ha!"
-msgstr ""
+msgstr "Ото напруга! Га!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOAT.GENERIC"
 msgid "You and I are gonna get along."
-msgstr ""
+msgstr "Ми з тобою спрацюємося."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOATHORN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNINGGOATHORN"
 msgid "It's even more interesting up close."
-msgstr ""
+msgstr "Зблизька навіть іще цікавіший."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNING_ROD.CHARGED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNING_ROD.CHARGED"
@@ -204761,7 +204761,7 @@ msgstr "Повен енерґії, втім, без виводу."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNING_ROD.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LIGHTNING_ROD.GENERIC"
 msgid "That's one way to get electricity."
-msgstr "Це один зі способів отримати елєктрику."
+msgstr "Ну, елєктрику можна добувати й так."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.LITTLE_WALRUS
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.LITTLE_WALRUS"
@@ -205621,12 +205621,12 @@ msgstr "Світло зайвим не буває, особливо на вод�
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.MINIFAN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.MINIFAN"
 msgid "Swirly."
-msgstr "Крутиться."
+msgstr "Круть-верть."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.MINIFLARE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.MINIFLARE"
 msgid "Safety in numbers, hey?"
-msgstr ""
+msgstr "Гуртом і батька легше бити, гм?"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.MINISIGN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.MINISIGN.GENERIC"
@@ -206276,7 +206276,7 @@ msgstr "Він має якийсь перемикач?"
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.MUSHROOM_LIGHT2.ON
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.MUSHROOM_LIGHT2.ON"
 msgid "It lights up, even without filament."
-msgstr "Він світиться, навіть без нитки розжарювання."
+msgstr "Він світиться... навіть без нитки розжарювання."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.MUSHTREE_MEDIUM.ACIDCOVERED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.MUSHTREE_MEDIUM.ACIDCOVERED"
@@ -207576,7 +207576,7 @@ msgstr "Усередині, мабуть, багацько цікавеньки�
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.PORTABLETENT
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PORTABLETENT"
 msgid "Aw, this reminds me of campin' with Charlie when we were little..."
-msgstr "Ех, пригадую, як ми з Чарлі ходили на кемпінґ у дитинстві..."
+msgstr "Ох, аж згадалося, як ми з Чарлі в дитинстві ходили в кемпінґ..."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.PORTABLETENT_ITEM
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PORTABLETENT_ITEM"
@@ -207701,7 +207701,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.PUMPKIN_LANTERN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PUMPKIN_LANTERN"
 msgid "It's childish, but in a nice way."
-msgstr "По-дитячому, однак у гарному сенсі."
+msgstr "По-дитячому, але у гарному сенсі."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.PUMPKIN_OVERSIZED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.PUMPKIN_OVERSIZED"
@@ -208706,7 +208706,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.REVIVER
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.REVIVER"
 msgid "I got heart to spare."
-msgstr "Маю серце про запас."
+msgstr "Задля доброго діла серця не шкода."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.RHINODRILL
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.RHINODRILL"
@@ -210571,32 +210571,32 @@ msgstr "Руки геть!"
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLESPIKE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLESPIKE"
 msgid "A real good whackin' stick."
-msgstr ""
+msgstr "Саме те, щоби добряче віддухопелити когось."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLESPOTS
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLESPOTS"
 msgid "Looks a bit spotty to me! Ha!"
-msgstr ""
+msgstr "Схоже, репутація в нього не без плям! Га!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_GARDEN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_GARDEN"
 msgid "Is there no end to these things?"
-msgstr ""
+msgstr "Та йому ж кінця-краю нема!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR"
 msgid "Don't even think about touching me."
-msgstr ""
+msgstr "Тільки спробуй мене торкнутися."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR_ARM
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR_ARM"
 msgid "Hands off, buddy."
-msgstr ""
+msgstr "Руки геть, колєґо."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR_HOLE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TENTACLE_PILLAR_HOLE"
 msgid "I've done worse jobs."
-msgstr ""
+msgstr "І не таку роботу виконувала."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TERRARIUM.COOLDOWN
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TERRARIUM.COOLDOWN"
@@ -210716,7 +210716,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TILLWEEDSALVE
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TILLWEEDSALVE"
 msgid "Glad to have found a use for those weeds."
-msgstr ""
+msgstr "Добре, що знайшовся застосунок тим бур'янам."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TILLWEED_DRIED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TILLWEED_DRIED"
@@ -210836,22 +210836,22 @@ msgstr "Маленька хитренька рослинка."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.GENERIC"
 msgid "It's cooled right off."
-msgstr ""
+msgstr "Вистигли."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.HELD
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.HELD"
 msgid "Anybody feel like a barbecue?"
-msgstr ""
+msgstr "Ну що, хто на барбекю?"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.HOT
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.HOT"
 msgid "Watch out, hazardous spill!"
-msgstr ""
+msgstr "Обережно, небезпечний витік!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.WARM
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_FUMAROLE.WARM"
 msgid "And that's why you should always wear thick-soled work boots."
-msgstr ""
+msgstr "Тому й не варто нехтувати міцними робочими ботами."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_STARFISH.CLOSED
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_STARFISH.CLOSED"
@@ -210861,7 +210861,7 @@ msgstr "Ця штука — загроза для працівників."
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_STARFISH.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_STARFISH.GENERIC"
 msgid "Watch yer step."
-msgstr "Варто слідкувати за кроками."
+msgstr "Треба пильнувати, куди ступаєш."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_TEETH
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.TRAP_TEETH"
@@ -211581,17 +211581,17 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.GENERIC"
 msgid "I like havin' clear instructions to work off of."
-msgstr ""
+msgstr "Люблю, коли все чітко вказано."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.KEYROOM
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.KEYROOM"
 msgid "Worked like a charm!"
-msgstr ""
+msgstr "Спрацювало як годинник!"
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.NOTVAULT
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_COMPASS.NOTVAULT"
 msgid "Seems like it only works in one place..."
-msgstr ""
+msgstr "Схоже, він працює лише в одному місці..."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_CRAWLER.GENERIC
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.VAULT_CRAWLER.GENERIC"
@@ -213296,7 +213296,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.WOODIE.REVIVER
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.WOODIE.REVIVER"
 msgid "You're a good, honest guy, %s."
-msgstr ""
+msgstr "На тебе можна покластися, %s."
 
 #. STRINGS.CHARACTERS.WINONA.DESCRIBE.WOOD_CHAIR.BURNT
 msgctxt "STRINGS.CHARACTERS.WINONA.DESCRIBE.WOOD_CHAIR.BURNT"
@@ -235071,12 +235071,12 @@ msgstr ""
 #. STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
 msgid "Looks like I'll be needin' another dose of Acid Repellent."
-msgstr "Здається, мені знадобиться ще трохи протикислотного засобу."
+msgstr "Здається, час знову нанести трохи протикислотного засобу."
 
 #. STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HEALINGSALVE_FUMAROLEBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HEALINGSALVE_FUMAROLEBUFF_DONE"
 msgid "Is it gettin' warm in here? Might be time for another dose of that balm."
-msgstr ""
+msgstr "Шось тут стає спекотно, ге? Час знову нанести бальзам."
 
 #. STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HERMITCRAB_SHELL_ARRIVE
 msgctxt "STRINGS.CHARACTERS.WOODIE.ANNOUNCE_HERMITCRAB_SHELL_ARRIVE"
@@ -236431,7 +236431,7 @@ msgstr "Гадаю, ним уже давненько не користували
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.ARCHIVE_LOCKBOX
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.ARCHIVE_LOCKBOX"
 msgid "Huh. There's something sloshing around in there."
-msgstr "Гм... Тамво всередині щось хлюпає."
+msgstr "Гм... Тамуво всередині щось хлюпає."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.ARCHIVE_LOCKBOX_DISPENCER.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.ARCHIVE_LOCKBOX_DISPENCER.GENERIC"
@@ -236886,7 +236886,7 @@ msgstr "Я волію кленові іриски..."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.BANDAGE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.BANDAGE"
 msgid "At least I didn't have to pay for it."
-msgstr "Принаймні мені не довелося за неї платити."
+msgstr "Ну, хоч платити не довелося."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.BANDAGE_BUTTERFLYWINGS
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.BANDAGE_BUTTERFLYWINGS"
@@ -241751,7 +241751,7 @@ msgstr "Я волію картате."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE"
 msgid "Healthiness in goo form."
-msgstr "Здоров'я в липкій формі."
+msgstr "Здоров'я у вигляді слизу."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE_ACID
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE_ACID"
@@ -241761,7 +241761,7 @@ msgstr "На тобі, який запашок."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE_FUMAROLE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSALVE_FUMAROLE"
 msgid "If you can't stand the heat, put on some weird bug cream, eh?"
-msgstr ""
+msgstr "Як спека не зносиш, намастися якимсь дивним кремом з жука, ге?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSTAFF
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEALINGSTAFF"
@@ -241786,7 +241786,7 @@ msgstr "Удома ми називаємо їх «нічними камінця�
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEATROCK.HOT
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEATROCK.HOT"
 msgid "I could chop all winter with that in my pocket!"
-msgstr "Я міг би рубати цілу зиму з ним у кишені!"
+msgstr "З таким у кишені хоч цілу зиму дрова рубай!"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEATROCK.WARM
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.HEATROCK.WARM"
@@ -242721,7 +242721,7 @@ msgstr "Його ледь-ледь можна назвати їстівним."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIFEINJECTOR
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIFEINJECTOR"
 msgid "This should cure those sniffles."
-msgstr "Вона має допомогти тим шмаркачам."
+msgstr "Має допомогти проти нежитю."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTBULB
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTBULB"
@@ -242731,7 +242731,7 @@ msgstr "Зовні схоже на жуйку."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTCRAB
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTCRAB"
 msgid "The little fella's just minding its own business."
-msgstr "Цей малюк просто займається своїми справами."
+msgstr "Малий собі спокійно порається."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTER
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTER"
@@ -242741,7 +242741,7 @@ msgstr "Тримайте її подалі від дерев!"
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTFLIER
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTFLIER"
 msgid "Keep lighting my way and we'll get along just fine, bud!"
-msgstr "Продовжуй освітлювати мені шлях, і ми будемо в добрих укладах, колєґо!"
+msgstr "Світи мені дорогу, і ми будем у добрих укладах, колєґо!"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTNINGGOAT.CHARGED
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.LIGHTNINGGOAT.CHARGED"
@@ -244061,7 +244061,7 @@ msgstr "Лишилося ще трохи побудувати."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.MOON_DEVICE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.MOON_DEVICE.GENERIC"
 msgid "Huh. Whattaya figure it's for, Luce?"
-msgstr "Гм... Як гадаєш, для чого він, Люс?"
+msgstr "Гм... Як гадаєш, нашо він, Люс?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.MOON_FISSURE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.MOON_FISSURE.GENERIC"
@@ -248586,7 +248586,7 @@ msgstr "Він дриґається, якщо потрусити."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLESPOTS
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLESPOTS"
 msgid "I'm blushing!"
-msgstr "Мені від нього ніяково!"
+msgstr "Як ніяково!"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_GARDEN
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_GARDEN"
@@ -248601,7 +248601,7 @@ msgstr "Який величезний!"
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_PILLAR_ARM
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_PILLAR_ARM"
 msgid "Are those squid babies?"
-msgstr "Дітки кальмарів?"
+msgstr "То шо дітки кальмарів?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_PILLAR_HOLE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TENTACLE_PILLAR_HOLE"
@@ -248841,32 +248841,32 @@ msgstr "«Працюй не важко, а мудро», ге?"
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_BRAMBLE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_BRAMBLE"
 msgid "A trap for the forest, by the forest."
-msgstr "Паста від природи для природи."
+msgstr "Пастка природи і для природи."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.GENERIC"
 msgid "It's pretty much just a plain ol' pile of rocks now, eh?"
-msgstr ""
+msgstr "А тепер то звичайна собі купа каміння, ге?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.HELD
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.HELD"
 msgid "Never know when it might come in handy, eh?"
-msgstr ""
+msgstr "Хтозна, коли воно може стати в пригоді, еге?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.HOT
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.HOT"
 msgid "I wouldn't wanna be the unlucky hoser who steps on that."
-msgstr ""
+msgstr "Не х'тів би я бути тим бевзнем, що на них наступить."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.WARM
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_FUMAROLE.WARM"
 msgid "A bit too toasty for me, thanks."
-msgstr ""
+msgstr "Дякую, мене не пече."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_STARFISH.CLOSED
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_STARFISH.CLOSED"
 msgid "Well, that's just dangerous."
-msgstr "Просто небезпечна морська зірка."
+msgstr "Що ж, небезпечна морська зірочка."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_STARFISH.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.TRAP_STARFISH.GENERIC"
@@ -249591,17 +249591,17 @@ msgstr ""
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.GENERIC"
 msgid "I don't need directions, right Luce? ...What's that face for?"
-msgstr ""
+msgstr "Я й сам дорогу знайду, правда ж, Люс? ...Звідки така міна?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.KEYROOM
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.KEYROOM"
 msgid "Looks like we're already here, eh?"
-msgstr ""
+msgstr "Схоже, ми вже на місці, еге?"
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.NOTVAULT
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_COMPASS.NOTVAULT"
 msgid "Huh. Can't seem to get a read on it here."
-msgstr ""
+msgstr "Гм... Щось ніяк не втямлю, куди він указує."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_CRAWLER.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.VAULT_CRAWLER.GENERIC"
@@ -250016,7 +250016,7 @@ msgstr "Її можна прикрасити, але я ще не готовий
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WALKING_STICK
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WALKING_STICK"
 msgid "A bird, huh? Real funny, Luce."
-msgstr "Птах, гм? Дотепно, Люсі."
+msgstr "Птах, гм?.. Дотепно, Люсі."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WALL_DREADSTONE
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WALL_DREADSTONE"
@@ -251126,7 +251126,7 @@ msgstr "Виглядає затишно."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WOBSTER_MOONGLASS
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WOBSTER_MOONGLASS"
 msgid "Huh. Don't recall them looking like that."
-msgstr "Га? Не пригадую, щоб вони так виглядали."
+msgstr "Гм?.. Не пригадую, щоб вони так виглядали."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WOBSTER_SHELLER
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WOBSTER_SHELLER"
@@ -251421,7 +251421,7 @@ msgstr "Тепер попалася."
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WORMWOOD_MUTANTPROXY_CARRAT.SLEEPING
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WORMWOOD_MUTANTPROXY_CARRAT.SLEEPING"
 msgid "Huh. It's sleeping."
-msgstr "Гм, спить собі."
+msgstr "Гм... спить собі."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WORMWOOD_MUTANTPROXY_FRUITDRAGON.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WORMWOOD_MUTANTPROXY_FRUITDRAGON.GENERIC"
@@ -251556,7 +251556,7 @@ msgstr "Це ж мій металєвий колєґа, %s!"
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WX78.GHOST
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WX78.GHOST"
 msgid "Huh, I guess %s had a soul after all."
-msgstr "Гм, гадаю, %s у все ж таки була душа."
+msgstr "Гм, гадаю, у %s все ж таки була душа."
 
 #. STRINGS.CHARACTERS.WOODIE.DESCRIBE.WX78.MURDERER
 msgctxt "STRINGS.CHARACTERS.WOODIE.DESCRIBE.WX78.MURDERER"
