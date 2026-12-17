@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-16 16:12\n"
+"PO-Revision-Date: 2026-12-17 16:40\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -214841,7 +214841,7 @@ msgstr "Друзі весело проводять час, Вольфґанґ м
 #. STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.CARNIVALGAME_GOLFGAME_NOTREADY"
 msgid "Wolfgang need to finish set up course first."
-msgstr ""
+msgstr "Спершу Вольфґанґові треба облаштувати до кінця поле."
 
 #. STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.CARNIVALGAME_INVALID_ITEM"
@@ -214876,7 +214876,7 @@ msgstr "Ні!"
 #. STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.KINGSTAFF_COOLDOWN"
 msgid "Too stuck for even mighty Wolfgang?!"
-msgstr ""
+msgstr "Навіть могутній Вольфґанґ не зможе витягти?!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG"
@@ -215706,7 +215706,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_CHARLIE_ATTACK
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_CHARLIE_ATTACK"
 msgid "Ow! It got me!"
-msgstr "Ой! Мене зачепило!"
+msgstr "Ой! Мене вкусили!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_COACH.1
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_COACH.1"
@@ -215826,7 +215826,7 @@ msgstr "Ха! Ложка ґрунту все виправить!"
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_DREADSTONE_SPIKE_EXPLODING"
 msgid "Going to explode because Wolfgang too enlightened."
-msgstr ""
+msgstr "Зараз бабахне, бо Вольфґанґ надто просвітлений."
 
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_DUSK
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_DUSK"
@@ -216081,7 +216081,7 @@ msgstr "Покажися!"
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_GRUE_NOCHARLIE_ATTACK
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_GRUE_NOCHARLIE_ATTACK"
 msgid "Ow! It got me!"
-msgstr ""
+msgstr "Ой! Мене вкусили!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_HEALINGSALVE_ACIDBUFF_DONE"
@@ -216766,7 +216766,7 @@ msgstr "Поганий сюрприз!"
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_STOMP_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_STOMP_SHROUDEN"
 msgid "Big red eye is so squishy!"
-msgstr ""
+msgstr "Червоне очисько так приємно чавиться!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_TALK_TO_PLANTS.1
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.ANNOUNCE_TALK_TO_PLANTS.1"
@@ -217636,7 +217636,7 @@ msgstr "Тільки для листочка-дружочка? Все одно �
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ARMOR_ROCKY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ARMOR_ROCKY"
 msgid "Is Wolfgang honor to wear mighty lobster guy shell!"
-msgstr ""
+msgstr "Це честь для Вольфґанґа носити могутній панцир лобстериська!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ARMOR_SANITY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ARMOR_SANITY"
@@ -217756,7 +217756,7 @@ msgstr "Маленькі вогники тепер світяться."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_GATE.RITUAL_SUMMONING"
 msgid "Such big eye! Such rude eye!"
-msgstr ""
+msgstr "Яке здорове око! А яке воно люте!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_KEY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_KEY"
@@ -217781,32 +217781,32 @@ msgstr "Вольфґанґ не вміє читати."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.GENERIC"
 msgid "Giant bat throat?"
-msgstr ""
+msgstr "Горлянка кажаниська?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_BAT.IN_RITUAL"
 msgid "How does yucky thing float by itself?"
-msgstr ""
+msgstr "Як така бридота літає сама собою?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.GENERIC"
 msgid "So much for mighty claw."
-msgstr ""
+msgstr "От і кінець могутній клешні."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_ROCKY.IN_RITUAL"
 msgid "How does yucky thing float by itself?"
-msgstr ""
+msgstr "Як така бридота літає сама собою?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.GENERIC"
 msgid "Is squishy and stinky."
-msgstr ""
+msgstr "М'які та смердючі."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RITUAL_ORGAN_WORM.IN_RITUAL"
 msgid "How does yucky thing float by itself?"
-msgstr ""
+msgstr "Як така бридота літає сама собою?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RUBBLE.LINE_1
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ATRIUM_RUBBLE.LINE_1"
@@ -217966,12 +217966,12 @@ msgstr "Сильніший навіть за мене!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT.ACID
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT.ACID"
 msgid "Why flying mousey eyes glowing like that?!"
-msgstr ""
+msgstr "Чому в летючого мишиська так світяться очі?!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT.GENERIC"
 msgid "Flying mousey!"
-msgstr ""
+msgstr "Летюче мишисько!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBAT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBAT"
@@ -217981,12 +217981,12 @@ msgstr "Через цю битку в мене паморочиться голо
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBOSSCAVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBOSSCAVE.GENERIC"
 msgid "Big eyes staring at Wolfgang."
-msgstr ""
+msgstr "Великі очиська роздивляються Вольфґанґа."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBOSSCAVE.VACANT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATBOSSCAVE.VACANT"
 msgid "Nobody home?"
-msgstr ""
+msgstr "Удома нікого?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATCAVE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BATCAVE"
@@ -218081,22 +218081,22 @@ msgstr "Хрумке!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS.ACID"
 msgid "Big bat have crazy glowing eyes!"
-msgstr ""
+msgstr "Велике кажанисько має скажені сяйнисті очі!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS.GENERIC"
 msgid "Wolfgang punch fangs out!"
-msgstr ""
+msgstr "Вольфґанґ повибиває йому всі ікла!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSSCORPSEHAT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSSCORPSEHAT"
 msgid "Wolfgang not a big bat hat kind of guy."
-msgstr ""
+msgstr "Вольфґанґові не до вподоби великі кажанові капелюхи."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BAT_BOSS_SHADOW"
 msgid "Is hard to see at night!"
-msgstr ""
+msgstr "Його вночі важко розгледіти!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BEARDHAIR
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.BEARDHAIR"
@@ -219391,97 +219391,97 @@ msgstr "Ха-ха! Вольфґанґ нагодує всіх пташечок!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFBALL
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFBALL"
 msgid "Sorry if Wolfgang swing too mighty, little ball."
-msgstr ""
+msgstr "Вибач, якщо Вольфґанґові удари будуть для тебе замогутні, м'ячику."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFCLUB
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFCLUB"
 msgid "Is puny club but Wolfgang make it work."
-msgstr ""
+msgstr "Дрібненька ключка, але Вольфґанґ упорається."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_DIY"
 msgid "Wolfgang make own course!"
-msgstr ""
+msgstr "Вольфґанґ зробить власне поле!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_EASY"
 msgid "Is for little babies!"
-msgstr ""
+msgstr "Це для маленьких дітей!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_HARD"
 msgid "Finally, little bit challenge for Wolfgang!"
-msgstr ""
+msgstr "Нарешті хоч невеличкий виклик для Вольфґанґа!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFGAME_KIT_MEDIUM"
 msgid "For average mini-golfer, but Wolfgang mightier than average."
-msgstr ""
+msgstr "Це для звичайних мінігольфістів, але Вольфґанґ могутніший за звичайних."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_CUTOUT"
 msgid "Get out of Wolfgang way!"
-msgstr ""
+msgstr "Геть з Вольфґанґового шляху!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_FAN"
 msgid "Hey, don't blow away Wolfgang ball!"
-msgstr ""
+msgstr "Агов, не здувай Вольфґанґовий м'яч!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_FENCE"
 msgid "Is strong enough to keep Wolfgang ball in?"
-msgstr ""
+msgstr "А чи достатньо вона сильна, щоб утримати Вольфґанґовий м'яч?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_MOVINGWALL"
 msgid "Little up and down wall is frustrating Wolfgang!"
-msgstr ""
+msgstr "Ця маленька стінка бісить Вольфґанґа! Стій спокійно!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_SPINNER"
 msgid "Make Wolfgang dizzy."
-msgstr ""
+msgstr "У Вольфґанґа паморочиться голова."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_SPRING"
 msgid "Bouncy bouncy little ball!"
-msgstr ""
+msgstr "Скачи, стрибай, м'ячику!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLFPROP_WORMHOLE"
 msgid "Where will it send little ball?"
-msgstr ""
+msgstr "Куди вона перенесе м'ячик?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_HOLE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_HOLE"
 msgid "What was that about bogey-man?"
-msgstr ""
+msgstr "А звідти не вистрибне якесь страховисько?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_HOLE_KIT"
 msgid "Where Wolfgang put flaghole?"
-msgstr ""
+msgstr "Де Вольфґанґ поставить лунку?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.GENERIC"
 msgid "No free game for Wolfgang? Need token!"
-msgstr ""
+msgstr "Для Вольфґанґа не безкоштовно? Треба жетон!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.INACTIVE"
 msgid "Wolfgang need to finish set up course first."
-msgstr ""
+msgstr "Спершу Вольфґанґові треба облаштувати до кінця поле."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE.PLAYING"
 msgid "Paid token! Wolfgang play now!"
-msgstr ""
+msgstr "Заплатив жетон! Тепер Вольфґанґ гратиме!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_GOLF_TEE_KIT"
 msgid "Where Wolfgang begin?"
-msgstr ""
+msgstr "Де Вольфґанґові почати?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_HERDING_CHICK
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CARNIVALGAME_HERDING_CHICK"
@@ -219921,12 +219921,12 @@ msgstr "Неначе тримаю маленьке мертве деревце."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIEARENA_SPIKE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIEARENA_SPIKE"
 msgid "Just what Wolfgang need... more scary spiky rock!"
-msgstr ""
+msgstr "Якраз цього Вольфґанґові не вистачало... більше страшних гострих каменюк!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIEARENA_TELEPORTER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIEARENA_TELEPORTER"
 msgid "Remember to bring all Wolfgang things."
-msgstr ""
+msgstr "Вольфґанґові треба взяти з собою всі речі."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIERESIDUE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIERESIDUE"
@@ -219941,7 +219941,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_BOSS"
 msgid "Remember Wolfgang helped you?"
-msgstr ""
+msgstr "Пам'ятаєш, як Вольфґанґ тобі допомагав?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_HAND
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_HAND"
@@ -219961,17 +219961,17 @@ msgstr "Чи є там роль силача?"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.GENERIC"
 msgid "Wolfgang has seen that face in the dark..."
-msgstr ""
+msgstr "Вольфґанґ бачив це обличчя в темряві..."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.SCENE2
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.SCENE2"
 msgid "Scary night lady need Wolfgang help."
-msgstr ""
+msgstr "Страшній нічній панянці потрібна Вольфґанґова допомога."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.SCENE3
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_NPC.SCENE3"
 msgid "Scary night lady need Wolfgang help."
-msgstr ""
+msgstr "Страшній нічній панянці потрібна Вольфґанґова допомога."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_STAGE_POST
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHARLIE_STAGE_POST"
@@ -220006,7 +220006,7 @@ msgstr "Вольфґанґ не змагатиметься із ним у див
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_BATBOSS_SHADOW"
 msgid "Is too small to bite head now."
-msgstr ""
+msgstr "Замалий, аби кусати тепер голову."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_BEARGER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_BEARGER"
@@ -220056,7 +220056,7 @@ msgstr "Ха! Цього легко знайти."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_CHARLIE_BOSS
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_CHARLIE_BOSS"
 msgid "Is pity what happen to scary night lady."
-msgstr ""
+msgstr "Прикро, що так сталося зі страшною нічною панянкою."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_CLAYHOUND
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_CLAYHOUND"
@@ -220186,7 +220186,7 @@ msgstr "Згодиться для тренувань!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_ROCKYBOSS_SHADOW"
 msgid "Look at little shadowy claw! Cute!"
-msgstr ""
+msgstr "Гляньте на його малу тіньову клішню! Мило!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_ROOK.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_ROOK.GENERIC"
@@ -220206,7 +220206,7 @@ msgstr "Вольфґанґ та балакуча акула могли б ста
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_SHROUDEN
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_SHROUDEN"
 msgid "Aw, little red eye is kind of cute, no?"
-msgstr ""
+msgstr "Оу, мале червоне око доволі миле, ні?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_STALKER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_STALKER"
@@ -220251,7 +220251,7 @@ msgstr "Вольфґанґ не хотів би говорити про пере
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_WORMBOSS_SHADOW"
 msgid "Mama worm took Wolfgang to dark place."
-msgstr ""
+msgstr "Через матусю хробаків Вольфґанґ побував у темному місці."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_YOTD
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.CHESSPIECE_YOTD"
@@ -222791,7 +222791,7 @@ msgstr "Слизька, але корисна для Вольфґанґової 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.HEALINGSALVE_FUMAROLE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.HEALINGSALVE_FUMAROLE"
 msgid "Keeps Wolfgang's skin from burning!"
-msgstr ""
+msgstr "Береже шкіру Вольфґанґа від опіків!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.HEALINGSTAFF
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.HEALINGSTAFF"
@@ -223306,12 +223306,12 @@ msgstr "Моя зла бджілка!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KING_CANE.EMPTY
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KING_CANE.EMPTY"
 msgid "It lack power of mighty gem!"
-msgstr ""
+msgstr "Йому бракує сили могутнього самоцвіту!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KING_CANE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KING_CANE.GENERIC"
 msgid "A mighty staff for mighty king!"
-msgstr ""
+msgstr "Могутній жезл для могутнього короля!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KITCOONDECOR1.BURNT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.KITCOONDECOR1.BURNT"
@@ -224161,7 +224161,7 @@ msgstr "Вольфґанґові не до вподоби це моторошн�
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.MASK_CHARLIE_BOSSHAT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.MASK_CHARLIE_BOSSHAT"
 msgid "All that is left of scary night lady. So sad."
-msgstr ""
+msgstr "Це все, що лишилося від страшної нічної панянки. Як сумно."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.MASK_DOLLBROKENHAT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.MASK_DOLLBROKENHAT"
@@ -227441,7 +227441,7 @@ msgstr "Крихітні насінини для висаджування."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.QUEEN_TORCH
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.QUEEN_TORCH"
 msgid "A nice night light! But Wolfgang no need."
-msgstr ""
+msgstr "Гарний нічничок! Але Вольфґанґові він ні до чого."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RABBIT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.RABBIT.GENERIC"
@@ -227796,37 +227796,37 @@ msgstr "Каменюка. Що тут незрозумілого?"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.ACID
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.ACID"
 msgid "Haha! Mighty lobster becoming crusty shrimp!"
-msgstr ""
+msgstr "Ха-ха! Могутній лобстер перетворюється на хрумку креветку!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.BOULDER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.BOULDER"
 msgid "Everyone watch! Wolfgang will deadlift!"
-msgstr ""
+msgstr "Усі, дивіться! Вольфґанґ її підійматиме!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY.GENERIC"
 msgid "He is mighty! Like me!"
-msgstr ""
+msgstr "Він могутній! Як я!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.ACID
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.ACID"
 msgid "Look at big lobster guy shell."
-msgstr ""
+msgstr "Гляньте на панцир того лобстериська."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.BOULDER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.BOULDER"
 msgid "Should Wolfgang deadlift?"
-msgstr ""
+msgstr "Чи слід Вольфґанґові її підіймати?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS.GENERIC"
 msgid "Mighty claw? Meet Wolfgang mighty fists!"
-msgstr ""
+msgstr "Могутня клешня? Познайомся з Вольфґанґовими могутніми кулаками!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCKY_BOSS_SHADOW"
 msgid "Wolfgang supposed to be scared of big shadow lobster guy?"
-msgstr ""
+msgstr "Вольфґанґ що, має боятися тіньового лобстериська?"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.ROCK_AVOCADO_BUSH.BARREN"
@@ -228481,12 +228481,12 @@ msgstr "М'яка, бридка шкіра жабиська!"
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SHROUDEN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SHROUDEN.GENERIC"
 msgid "Finally... a match for Mighty Wolfgang."
-msgstr ""
+msgstr "Нарешті... гідний суперник могутньому Вольфґанґові."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SHROUDEN.PUDDLE
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SHROUDEN.PUDDLE"
 msgid "Now is time for Wolfgang squish big red eye!"
-msgstr ""
+msgstr "Час Вольфґанґові розчавити червоне очисько!"
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SIESTAHUT.BURNT
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.SIESTAHUT.BURNT"
@@ -230746,7 +230746,7 @@ msgstr "Дуже сумно."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VAULT_STATUE.LORE1_STALKER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VAULT_STATUE.LORE1_STALKER"
 msgid "Is even more tragic now."
-msgstr ""
+msgstr "Тепер це ще більш сумно."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VAULT_STATUE.LORE2
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.VAULT_STATUE.LORE2"
@@ -232476,7 +232476,7 @@ msgstr "Це матуся хробаків."
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.WORM_BOSS_SHADOW
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.WORM_BOSS_SHADOW"
 msgid "Mama worm is full of shadow."
-msgstr ""
+msgstr "Матуся хробаків уся в тінях."
 
 #. STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.WORTOX.ATTACKER
 msgctxt "STRINGS.CHARACTERS.WOLFGANG.DESCRIBE.WORTOX.ATTACKER"
