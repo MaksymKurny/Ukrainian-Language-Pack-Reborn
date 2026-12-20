@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-19 23:01\n"
+"PO-Revision-Date: 2026-12-20 22:58\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -151,17 +151,17 @@ msgstr "Втрутитися в"
 #. STRINGS.ACTIONS.ADDCOMPOSTABLE
 msgctxt "STRINGS.ACTIONS.ADDCOMPOSTABLE"
 msgid "Give"
-msgstr "Дати"
+msgstr "Додати"
 
 #. STRINGS.ACTIONS.ADDFUEL
 msgctxt "STRINGS.ACTIONS.ADDFUEL"
 msgid "Add Fuel"
-msgstr "Додати паливо"
+msgstr "Додати палива"
 
 #. STRINGS.ACTIONS.ADDWETFUEL
 msgctxt "STRINGS.ACTIONS.ADDWETFUEL"
 msgid "Add Wet Fuel"
-msgstr "Додати вологе паливо"
+msgstr "Додати вологого палива"
 
 #. STRINGS.ACTIONS.ADD_CARD_TO_DECK
 msgctxt "STRINGS.ACTIONS.ADD_CARD_TO_DECK"
@@ -176,12 +176,12 @@ msgstr "Застосувати"
 #. STRINGS.ACTIONS.APPLYCONSTRUCTION.GENERIC
 msgctxt "STRINGS.ACTIONS.APPLYCONSTRUCTION.GENERIC"
 msgid "Build"
-msgstr "Збудувати"
+msgstr "Внести"
 
 #. STRINGS.ACTIONS.APPLYCONSTRUCTION.OFFER
 msgctxt "STRINGS.ACTIONS.APPLYCONSTRUCTION.OFFER"
 msgid "Offer"
-msgstr "Запропонувати"
+msgstr "Піднести"
 
 #. STRINGS.ACTIONS.APPLYCONSTRUCTION.REBUILD
 msgctxt "STRINGS.ACTIONS.APPLYCONSTRUCTION.REBUILD"
@@ -191,7 +191,7 @@ msgstr "Відновити"
 #. STRINGS.ACTIONS.APPLYCONSTRUCTION.REPAIR
 msgctxt "STRINGS.ACTIONS.APPLYCONSTRUCTION.REPAIR"
 msgid "Repair"
-msgstr "Полагодити"
+msgstr "Відновити"
 
 #. STRINGS.ACTIONS.APPLYMODULE
 msgctxt "STRINGS.ACTIONS.APPLYMODULE"
@@ -206,17 +206,17 @@ msgstr "Законсервувати"
 #. STRINGS.ACTIONS.APPLYPRESERVATIVE.SALT
 msgctxt "STRINGS.ACTIONS.APPLYPRESERVATIVE.SALT"
 msgid "Preserve"
-msgstr "Законсервувати"
+msgstr "Засолити"
 
 #. STRINGS.ACTIONS.APPRAISE
 msgctxt "STRINGS.ACTIONS.APPRAISE"
 msgid "Appraise"
-msgstr "Оцінити"
+msgstr "Подати на оцінку"
 
 #. STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC
 msgctxt "STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC"
 msgid "Assess Happiness"
-msgstr "Оцінити щастя"
+msgstr "Оцінити настрій"
 
 #. STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC_FMT
 msgctxt "STRINGS.ACTIONS.ASSESSPLANTHAPPINESS.GENERIC_FMT"
@@ -256,7 +256,7 @@ msgstr "Гупнути"
 #. STRINGS.ACTIONS.ATTUNE
 msgctxt "STRINGS.ACTIONS.ATTUNE"
 msgid "Attune"
-msgstr "Встановити зв'язок з"
+msgstr "Встановити зв'язок із"
 
 #. STRINGS.ACTIONS.BAIT
 msgctxt "STRINGS.ACTIONS.BAIT"
@@ -286,7 +286,7 @@ msgstr "Відлуння душі"
 #. STRINGS.ACTIONS.BLINK.GENERIC
 msgctxt "STRINGS.ACTIONS.BLINK.GENERIC"
 msgid "Telepoof"
-msgstr "Телевжух"
+msgstr "Телепурх"
 
 #. STRINGS.ACTIONS.BLINK.SOUL
 msgctxt "STRINGS.ACTIONS.BLINK.SOUL"
@@ -346,12 +346,12 @@ msgstr "Зібрати"
 #. STRINGS.ACTIONS.BRUSH
 msgctxt "STRINGS.ACTIONS.BRUSH"
 msgid "Brush"
-msgstr "Чистити"
+msgstr "Вичесати"
 
 #. STRINGS.ACTIONS.BUILD
 msgctxt "STRINGS.ACTIONS.BUILD"
 msgid "Build"
-msgstr "Збудувати"
+msgstr "Створити"
 
 #. STRINGS.ACTIONS.BUNDLE
 msgctxt "STRINGS.ACTIONS.BUNDLE"
@@ -366,7 +366,7 @@ msgstr "Додати матеріал"
 #. STRINGS.ACTIONS.BUNDLESTORE.GENERIC
 msgctxt "STRINGS.ACTIONS.BUNDLESTORE.GENERIC"
 msgid "Store"
-msgstr "Скласти"
+msgstr "Покласти"
 
 #. STRINGS.ACTIONS.BURY
 msgctxt "STRINGS.ACTIONS.BURY"
@@ -386,12 +386,12 @@ msgstr "Вирізати"
 #. STRINGS.ACTIONS.CASTAOE.BLOWDART_LAVA
 msgctxt "STRINGS.ACTIONS.CASTAOE.BLOWDART_LAVA"
 msgid "Barrage"
-msgstr "Шквальний вогонь"
+msgstr "Шквал"
 
 #. STRINGS.ACTIONS.CASTAOE.BLOWDART_LAVA2
 msgctxt "STRINGS.ACTIONS.CASTAOE.BLOWDART_LAVA2"
 msgid "Molten Bolt"
-msgstr "Плавлений дротик"
+msgstr "Плавлений заряд"
 
 #. STRINGS.ACTIONS.CASTAOE.BOOK_ELEMENTAL
 msgctxt "STRINGS.ACTIONS.CASTAOE.BOOK_ELEMENTAL"
@@ -401,7 +401,7 @@ msgstr "Викликати магматичного ґолема"
 #. STRINGS.ACTIONS.CASTAOE.BOOK_FOSSIL
 msgctxt "STRINGS.ACTIONS.CASTAOE.BOOK_FOSSIL"
 msgid "Petrify"
-msgstr "Зачарувати"
+msgstr "Скам'янити"
 
 #. STRINGS.ACTIONS.CASTAOE.FIREBALLSTAFF
 msgctxt "STRINGS.ACTIONS.CASTAOE.FIREBALLSTAFF"
@@ -416,17 +416,17 @@ msgstr "Чаклувати"
 #. STRINGS.ACTIONS.CASTAOE.HAMMER_MJOLNIR
 msgctxt "STRINGS.ACTIONS.CASTAOE.HAMMER_MJOLNIR"
 msgid "Anvil Strike"
-msgstr "«Удар ковадла»"
+msgstr "Удар ковадла"
 
 #. STRINGS.ACTIONS.CASTAOE.HEALINGSTAFF
 msgctxt "STRINGS.ACTIONS.CASTAOE.HEALINGSTAFF"
 msgid "Cast Life Blossom"
-msgstr "Чаклувати «Розквіт життя»"
+msgstr "Начаклувати «Розквіт життя»"
 
 #. STRINGS.ACTIONS.CASTAOE.LAVAARENA_FIREBOMB
 msgctxt "STRINGS.ACTIONS.CASTAOE.LAVAARENA_FIREBOMB"
 msgid "Hearthsfire Bomb"
-msgstr "Жбурнути бомбу"
+msgstr "Полум'яна бомба"
 
 #. STRINGS.ACTIONS.CASTAOE.LAVAARENA_HEAVYBLADE
 msgctxt "STRINGS.ACTIONS.CASTAOE.LAVAARENA_HEAVYBLADE"
@@ -446,7 +446,7 @@ msgstr "Вистрілити"
 #. STRINGS.ACTIONS.CASTAOE.SPEAR_GUNGNIR
 msgctxt "STRINGS.ACTIONS.CASTAOE.SPEAR_GUNGNIR"
 msgid "Pyre Poker"
-msgstr "Похоронний тик"
+msgstr "Вогняний випад"
 
 #. STRINGS.ACTIONS.CASTAOE.SPEAR_LANCE
 msgctxt "STRINGS.ACTIONS.CASTAOE.SPEAR_LANCE"
@@ -456,12 +456,12 @@ msgstr "Небесний випад"
 #. STRINGS.ACTIONS.CASTAOE.SPEAR_WATHGRITHR_LIGHTNING
 msgctxt "STRINGS.ACTIONS.CASTAOE.SPEAR_WATHGRITHR_LIGHTNING"
 msgid "Lightning Strike"
-msgstr "Ударити блискавкою"
+msgstr "Удар блискавкою"
 
 #. STRINGS.ACTIONS.CASTAOE.SPEAR_WATHGRITHR_LIGHTNING_CHARGED
 msgctxt "STRINGS.ACTIONS.CASTAOE.SPEAR_WATHGRITHR_LIGHTNING_CHARGED"
 msgid "Lightning Strike"
-msgstr "Ударити блискавкою"
+msgstr "Удар блискавкою"
 
 #. STRINGS.ACTIONS.CASTAOE.WATHGRITHR_SHIELD
 msgctxt "STRINGS.ACTIONS.CASTAOE.WATHGRITHR_SHIELD"
@@ -631,12 +631,12 @@ msgstr "Дати"
 #. STRINGS.ACTIONS.CONSTRUCT.GENERIC
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.GENERIC"
 msgid "Build"
-msgstr "Збудувати"
+msgstr "Облаштувати"
 
 #. STRINGS.ACTIONS.CONSTRUCT.GENERIC_FMT
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.GENERIC_FMT"
 msgid "Build {name}"
-msgstr "Збудувати {name}"
+msgstr "Облаштувати {name}"
 
 #. STRINGS.ACTIONS.CONSTRUCT.OFFER
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.OFFER"
@@ -646,7 +646,7 @@ msgstr "Запропонувати матеріал"
 #. STRINGS.ACTIONS.CONSTRUCT.OFFER_TO
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.OFFER_TO"
 msgid "Offer to"
-msgstr "Запропонувати"
+msgstr "Зробити підношення"
 
 #. STRINGS.ACTIONS.CONSTRUCT.REBUILD
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.REBUILD"
@@ -656,7 +656,7 @@ msgstr "Відновити"
 #. STRINGS.ACTIONS.CONSTRUCT.REPAIR
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.REPAIR"
 msgid "Repair"
-msgstr "Полагодити"
+msgstr "Відновити"
 
 #. STRINGS.ACTIONS.CONSTRUCT.STORE
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.STORE"
@@ -1951,27 +1951,27 @@ msgstr "Припинити чаклування"
 #. STRINGS.ACTIONS.STOPCONSTRUCTION.GENERIC
 msgctxt "STRINGS.ACTIONS.STOPCONSTRUCTION.GENERIC"
 msgid "Stop Building"
-msgstr "Зупинити будівництво"
+msgstr "Припинити облаштування"
 
 #. STRINGS.ACTIONS.STOPCONSTRUCTION.GENERIC_FMT
 msgctxt "STRINGS.ACTIONS.STOPCONSTRUCTION.GENERIC_FMT"
 msgid "Stop Building {name}"
-msgstr "Зупинити будівництво {name}"
+msgstr "Припинити облаштування {name}"
 
 #. STRINGS.ACTIONS.STOPCONSTRUCTION.OFFER
 msgctxt "STRINGS.ACTIONS.STOPCONSTRUCTION.OFFER"
 msgid "Stop Offering to"
-msgstr "Припинити пропонувати"
+msgstr "Припинити підношення"
 
 #. STRINGS.ACTIONS.STOPCONSTRUCTION.REBUILD
 msgctxt "STRINGS.ACTIONS.STOPCONSTRUCTION.REBUILD"
 msgid "Stop Rebuilding"
-msgstr "Зупинити відновлення"
+msgstr "Припинити відновлення"
 
 #. STRINGS.ACTIONS.STOPCONSTRUCTION.REPAIR
 msgctxt "STRINGS.ACTIONS.STOPCONSTRUCTION.REPAIR"
 msgid "Stop Repairing"
-msgstr "Перестати лагодити"
+msgstr "Припинити відновлення"
 
 #. STRINGS.ACTIONS.STOPMODSLINGSHOT
 msgctxt "STRINGS.ACTIONS.STOPMODSLINGSHOT"
@@ -3166,7 +3166,7 @@ msgstr "Нікчема."
 #. STRINGS.BOARLORD_PLAYERDEATH_BANTER.3
 msgctxt "STRINGS.BOARLORD_PLAYERDEATH_BANTER.3"
 msgid "You never stood a chance."
-msgstr "У тебе і шансу не було."
+msgstr "У тебе й шансу не було."
 
 #. STRINGS.BOARLORD_PLAYERDEATH_BANTER.4
 msgctxt "STRINGS.BOARLORD_PLAYERDEATH_BANTER.4"
@@ -3176,7 +3176,7 @@ msgstr "Ха-ха!"
 #. STRINGS.BOARLORD_PLAYERDEATH_BANTER.5
 msgctxt "STRINGS.BOARLORD_PLAYERDEATH_BANTER.5"
 msgid "Weak."
-msgstr "Я відчуваю слабкість."
+msgstr "Слабко."
 
 #. STRINGS.BOARLORD_PLAYERDEATH_BANTER.6
 msgctxt "STRINGS.BOARLORD_PLAYERDEATH_BANTER.6"
@@ -3211,7 +3211,7 @@ msgstr "Як приємно знову відчути справжній вик�
 #. STRINGS.BOARLORD_ROUND1_FIGHT_BANTER.2
 msgctxt "STRINGS.BOARLORD_ROUND1_FIGHT_BANTER.2"
 msgid "This should be fun."
-msgstr "Мусить бути весело."
+msgstr "Оце буде потіха."
 
 #. STRINGS.BOARLORD_ROUND1_FIGHT_BANTER.3
 msgctxt "STRINGS.BOARLORD_ROUND1_FIGHT_BANTER.3"
@@ -3341,7 +3341,7 @@ msgstr "Саме тому ми не можемо дати вам перемог�
 #. STRINGS.BOARLORD_ROUND4_TRAILS_INTRO.1
 msgctxt "STRINGS.BOARLORD_ROUND4_TRAILS_INTRO.1"
 msgid "Send in the Boarilla."
-msgstr "Відправляйте Кабанорилу."
+msgstr "Відправляйте кабанорилу."
 
 #. STRINGS.BOARLORD_ROUND5_BOARRIOR_INTRO.1
 msgctxt "STRINGS.BOARLORD_ROUND5_BOARRIOR_INTRO.1"
@@ -274591,7 +274591,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.APPRAISE.NOTNOW
 msgctxt "STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.APPRAISE.NOTNOW"
 msgid "I tried, but they're occupied."
-msgstr "Я щосили намагався, та той просто відмовлявся."
+msgstr "Хоч і маю що подати, доведеться зачекати."
 
 #. STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.ATTUNE.NOHEALTH
 msgctxt "STRINGS.CHARACTERS.WORTOX.ACTIONFAIL.ATTUNE.NOHEALTH"
@@ -278901,7 +278901,7 @@ msgstr "Пиши пропало."
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.BOARDS
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.BOARDS"
 msgid "It's a board. How untoward!"
-msgstr "Просто дошка, а вже дошку-ляє!"
+msgstr "Дошкульна дошка!"
 
 #. STRINGS.CHARACTERS.WORTOX.DESCRIBE.BOARON
 msgctxt "STRINGS.CHARACTERS.WORTOX.DESCRIBE.BOARON"
@@ -335026,7 +335026,7 @@ msgstr "кроґ"
 #. STRINGS.GIBERISH_PRE.4
 msgctxt "STRINGS.GIBERISH_PRE.4"
 msgid "gruhrd"
-msgstr "грурд"
+msgstr "ґрурд"
 
 #. STRINGS.GIBERISH_PRE.5
 msgctxt "STRINGS.GIBERISH_PRE.5"
@@ -435086,7 +435086,7 @@ msgstr "Атакувати"
 #. STRINGS.UI.HUD.BUILD
 msgctxt "STRINGS.UI.HUD.BUILD"
 msgid "Build"
-msgstr "Побудувати"
+msgstr "Розмістити"
 
 #. STRINGS.UI.HUD.BUYNOW
 msgctxt "STRINGS.UI.HUD.BUYNOW"
@@ -435141,7 +435141,7 @@ msgstr ""
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_1
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_1"
 msgid "was killed by"
-msgstr "було вбито від"
+msgstr "було вбито"
 
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_DEFAULT
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_DEFAULT"
@@ -435151,17 +435151,17 @@ msgstr ". %s стає моторошним привидом!"
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_FEMALE
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_FEMALE"
 msgid ". She became a spooky ghost!"
-msgstr ". Вона стає примарним привидом!"
+msgstr ". Вона стає моторошним привидом!"
 
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_MALE
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_MALE"
 msgid ". He became a spooky ghost!"
-msgstr ". Він стає примарним привидом!"
+msgstr ". Він стає моторошним привидом!"
 
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_ROBOT
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_ROBOT"
 msgid ". They became a spooky ghost!"
-msgstr ". %s стає примарним привидом!"
+msgstr ". %s стає моторошним привидом!"
 
 #. STRINGS.UI.HUD.DEATH_PET_NAME
 msgctxt "STRINGS.UI.HUD.DEATH_PET_NAME"
