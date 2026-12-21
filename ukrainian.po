@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-20 22:58\n"
+"PO-Revision-Date: 2026-12-21 12:43\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -486,7 +486,7 @@ msgstr "Підмести"
 #. STRINGS.ACTIONS.CASTSPELL.SCIENCE
 msgctxt "STRINGS.ACTIONS.CASTSPELL.SCIENCE"
 msgid "Use Gadget"
-msgstr "Використати ґаджет"
+msgstr "Застосувати пристрій"
 
 #. STRINGS.ACTIONS.CASTSPELL.SQUEEZE
 msgctxt "STRINGS.ACTIONS.CASTSPELL.SQUEEZE"
@@ -496,17 +496,17 @@ msgstr "Стиснути"
 #. STRINGS.ACTIONS.CASTSPELL.TERRAFORM
 msgctxt "STRINGS.ACTIONS.CASTSPELL.TERRAFORM"
 msgid "Marshify"
-msgstr "Трансмутувати"
+msgstr "Заболотити"
 
 #. STRINGS.ACTIONS.CASTSUMMON
 msgctxt "STRINGS.ACTIONS.CASTSUMMON"
 msgid "Summon"
-msgstr "Викликали"
+msgstr "Викликати"
 
 #. STRINGS.ACTIONS.CASTUNSUMMON
 msgctxt "STRINGS.ACTIONS.CASTUNSUMMON"
 msgid "Return"
-msgstr "Повернутися"
+msgstr "Відкликати"
 
 #. STRINGS.ACTIONS.CAST_NET
 msgctxt "STRINGS.ACTIONS.CAST_NET"
@@ -521,7 +521,7 @@ msgstr "Активувати"
 #. STRINGS.ACTIONS.CAST_POCKETWATCH.RECALL_MARK
 msgctxt "STRINGS.ACTIONS.CAST_POCKETWATCH.RECALL_MARK"
 msgid "Set Time In Space"
-msgstr "Відкрити портал"
+msgstr "Закріпити мить"
 
 #. STRINGS.ACTIONS.CAST_POCKETWATCH.REVIVER
 msgctxt "STRINGS.ACTIONS.CAST_POCKETWATCH.REVIVER"
@@ -546,17 +546,17 @@ msgstr "Використати"
 #. STRINGS.ACTIONS.CHANGE_TACKLE.AMMO
 msgctxt "STRINGS.ACTIONS.CHANGE_TACKLE.AMMO"
 msgid "Set Ammo"
-msgstr "Змінити снасті"
+msgstr "Зарядити"
 
 #. STRINGS.ACTIONS.CHANGE_TACKLE.GENERIC
 msgctxt "STRINGS.ACTIONS.CHANGE_TACKLE.GENERIC"
 msgid "Attach Tackle"
-msgstr "Прикріпити снасть"
+msgstr "Оснастити"
 
 #. STRINGS.ACTIONS.CHANGE_TACKLE.REMOVE
 msgctxt "STRINGS.ACTIONS.CHANGE_TACKLE.REMOVE"
 msgid "Remove"
-msgstr "Прибрати"
+msgstr "Зняти"
 
 #. STRINGS.ACTIONS.CHARGE_FROM.ITEM
 msgctxt "STRINGS.ACTIONS.CHARGE_FROM.ITEM"
@@ -586,7 +586,7 @@ msgstr "Піднятися"
 #. STRINGS.ACTIONS.CLIMB.HAUNT
 msgctxt "STRINGS.ACTIONS.CLIMB.HAUNT"
 msgid "Haunt"
-msgstr "Вселитися"
+msgstr "Вселитися в"
 
 #. STRINGS.ACTIONS.CLOSESPELLBOOK.GENERIC
 msgctxt "STRINGS.ACTIONS.CLOSESPELLBOOK.GENERIC"
@@ -435146,7 +435146,7 @@ msgstr "було вбито"
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_DEFAULT
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_DEFAULT"
 msgid ". They became a spooky ghost!"
-msgstr ". %s стає моторошним привидом!"
+msgstr ". На одного моторошного привида більше!"
 
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_FEMALE
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_FEMALE"
@@ -435161,7 +435161,7 @@ msgstr ". Він стає моторошним привидом!"
 #. STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_ROBOT
 msgctxt "STRINGS.UI.HUD.DEATH_ANNOUNCEMENT_2_ROBOT"
 msgid ". They became a spooky ghost!"
-msgstr ". %s стає моторошним привидом!"
+msgstr ". Вони стають моторошним привидом!"
 
 #. STRINGS.UI.HUD.DEATH_PET_NAME
 msgctxt "STRINGS.UI.HUD.DEATH_PET_NAME"
@@ -435191,22 +435191,22 @@ msgstr "Узяти половину"
 #. STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_DEFAULT
 msgctxt "STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_DEFAULT"
 msgid "lost all of their humanity and is gone forever."
-msgstr "втратили всю свою людяність і зникли назавжди."
+msgstr "втрачає останні залишки людяності й зникає назавжди."
 
 #. STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_FEMALE
 msgctxt "STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_FEMALE"
 msgid "lost all of her humanity and is gone forever."
-msgstr "втратила всю свою людяність і зникла назавжди."
+msgstr "втрачає останні залишки людяності й зникає назавжди."
 
 #. STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_MALE
 msgctxt "STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_MALE"
 msgid "lost all of his humanity and is gone forever."
-msgstr "втратив усю свою людяність і зник назавжди."
+msgstr "втрачає останні залишки людяності й зникає назавжди."
 
 #. STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_ROBOT
 msgctxt "STRINGS.UI.HUD.GHOST_DEATH_ANNOUNCEMENT_ROBOT"
 msgid "lost all of their humanity and is gone forever."
-msgstr "втратили всю свою людяність і зникли назавжди."
+msgstr "втрачає останні залишки людяності й зникає назавжди."
 
 #. STRINGS.UI.HUD.HERE
 msgctxt "STRINGS.UI.HUD.HERE"
@@ -435331,12 +435331,12 @@ msgstr ""
 #. STRINGS.UI.HUD.RETROFITTING_ANNOUNCEMENT
 msgctxt "STRINGS.UI.HUD.RETROFITTING_ANNOUNCEMENT"
 msgid "World will reload in {time} seconds to complete retrofitting."
-msgstr ""
+msgstr "Світ перезавантажиться через {time} с, щоб завершити додавання нового вмісту."
 
 #. STRINGS.UI.HUD.RETROFITTING_ANNOUNCEMENT_NOW
 msgctxt "STRINGS.UI.HUD.RETROFITTING_ANNOUNCEMENT_NOW"
 msgid "World is reloading to complete retrofitting."
-msgstr ""
+msgstr "Світ перезавантажується, щоб завершити додавання нового вмісту."
 
 #. STRINGS.UI.HUD.REZ_ANNOUNCEMENT
 msgctxt "STRINGS.UI.HUD.REZ_ANNOUNCEMENT"
@@ -436391,7 +436391,7 @@ msgstr "Почати з {num}/{max} гравців"
 #. STRINGS.UI.LOBBY_WAITING_FOR_PLAYERS_SCREEN.PLAYER_READY_TO_START
 msgctxt "STRINGS.UI.LOBBY_WAITING_FOR_PLAYERS_SCREEN.PLAYER_READY_TO_START"
 msgid "Ready"
-msgstr "Нумо"
+msgstr "Напоготові"
 
 #. STRINGS.UI.LOBBY_WAITING_FOR_PLAYERS_SCREEN.PLAYER_VOTED_TO_FORCE_START
 msgctxt "STRINGS.UI.LOBBY_WAITING_FOR_PLAYERS_SCREEN.PLAYER_VOTED_TO_FORCE_START"
@@ -448171,22 +448171,22 @@ msgstr "Сподіваюсь, ви граєте з друзями, або ж м�
 #. STRINGS.UI.WORLDRESETDIALOG.REVIVE_1
 msgctxt "STRINGS.UI.WORLDRESETDIALOG.REVIVE_1"
 msgid "Haunt a {item1} to revive, or find another way."
-msgstr "Вселіться в {item1}, щоб відродитися або знайдіть інший спосіб."
+msgstr "Вселіться в {item1} або відродіться в інший спосіб."
 
 #. STRINGS.UI.WORLDRESETDIALOG.REVIVE_2
 msgctxt "STRINGS.UI.WORLDRESETDIALOG.REVIVE_2"
 msgid "Haunt a {item1} or {item2} to revive, or find another way."
-msgstr "Вселіться в {item1} або {item2}, щоб відродитися або знайдіть інший спосіб."
+msgstr "Вселіться в {item1} чи {item2}, або відродіться в інший спосіб."
 
 #. STRINGS.UI.WORLDRESETDIALOG.SURVIVED_MSG
 msgctxt "STRINGS.UI.WORLDRESETDIALOG.SURVIVED_MSG"
 msgid "Survived %d Days"
-msgstr "Прожито %d день"
+msgstr "Прожито %d днів"
 
 #. STRINGS.UI.WORLDRESETDIALOG.SURVIVED_MSG_1_DAY
 msgctxt "STRINGS.UI.WORLDRESETDIALOG.SURVIVED_MSG_1_DAY"
 msgid "Survived %d Day"
-msgstr "Прожито %d днів"
+msgstr "Прожито %d день"
 
 #. STRINGS.UI.WORLDRESETDIALOG.TITLE
 msgctxt "STRINGS.UI.WORLDRESETDIALOG.TITLE"
