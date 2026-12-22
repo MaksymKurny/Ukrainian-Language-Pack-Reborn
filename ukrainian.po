@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-21 12:43\n"
+"PO-Revision-Date: 2026-12-22 12:45\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -596,7 +596,7 @@ msgstr "Закрити"
 #. STRINGS.ACTIONS.CLOSESPELLBOOK.GHOSTTALK
 msgctxt "STRINGS.ACTIONS.CLOSESPELLBOOK.GHOSTTALK"
 msgid "Quiet"
-msgstr "Замовкнути"
+msgstr "Стихнути"
 
 #. STRINGS.ACTIONS.CLOSESPELLBOOK.PYROKINESIS
 msgctxt "STRINGS.ACTIONS.CLOSESPELLBOOK.PYROKINESIS"
@@ -606,17 +606,17 @@ msgstr "Загасити"
 #. STRINGS.ACTIONS.CLOSESPELLBOOK.REMOTE
 msgctxt "STRINGS.ACTIONS.CLOSESPELLBOOK.REMOTE"
 msgid "Stop"
-msgstr "Припинити"
+msgstr "Завершити"
 
 #. STRINGS.ACTIONS.COMBINESTACK
 msgctxt "STRINGS.ACTIONS.COMBINESTACK"
 msgid "Combine Stack"
-msgstr "Об'єднати стоси"
+msgstr "Скласти докупи"
 
 #. STRINGS.ACTIONS.COMMUNEWITHSUMMONED.MAKE_AGGRESSIVE
 msgctxt "STRINGS.ACTIONS.COMMUNEWITHSUMMONED.MAKE_AGGRESSIVE"
 msgid "Rile Up"
-msgstr "Роздратувати"
+msgstr "Розлютити"
 
 #. STRINGS.ACTIONS.COMMUNEWITHSUMMONED.MAKE_DEFENSIVE
 msgctxt "STRINGS.ACTIONS.COMMUNEWITHSUMMONED.MAKE_DEFENSIVE"
@@ -626,7 +626,7 @@ msgstr "Заспокоїти"
 #. STRINGS.ACTIONS.COMPARE_WEIGHABLE
 msgctxt "STRINGS.ACTIONS.COMPARE_WEIGHABLE"
 msgid "Give"
-msgstr "Дати"
+msgstr "Зважити"
 
 #. STRINGS.ACTIONS.CONSTRUCT.GENERIC
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.GENERIC"
@@ -641,7 +641,7 @@ msgstr "Облаштувати {name}"
 #. STRINGS.ACTIONS.CONSTRUCT.OFFER
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.OFFER"
 msgid "Offer Material"
-msgstr "Запропонувати матеріал"
+msgstr "Піднести матеріал"
 
 #. STRINGS.ACTIONS.CONSTRUCT.OFFER_TO
 msgctxt "STRINGS.ACTIONS.CONSTRUCT.OFFER_TO"
@@ -671,7 +671,7 @@ msgstr "Встановити"
 #. STRINGS.ACTIONS.CONTAINER_INSTALL_ITEM.UNINSTALL
 msgctxt "STRINGS.ACTIONS.CONTAINER_INSTALL_ITEM.UNINSTALL"
 msgid "Uninstall"
-msgstr "Прибрати"
+msgstr "Зняти"
 
 #. STRINGS.ACTIONS.COOK
 msgctxt "STRINGS.ACTIONS.COOK"
@@ -681,7 +681,7 @@ msgstr "Готувати"
 #. STRINGS.ACTIONS.CORRUPTNIGHTMARE
 msgctxt "STRINGS.ACTIONS.CORRUPTNIGHTMARE"
 msgid "Corrupt"
-msgstr ""
+msgstr "Осквернити"
 
 #. STRINGS.ACTIONS.CRAFT
 msgctxt "STRINGS.ACTIONS.CRAFT"
@@ -691,12 +691,12 @@ msgstr "Створити"
 #. STRINGS.ACTIONS.CYCLE.GENERIC
 msgctxt "STRINGS.ACTIONS.CYCLE.GENERIC"
 msgid "Cycle"
-msgstr "Цикл"
+msgstr "Перемкнути"
 
 #. STRINGS.ACTIONS.CYCLE.PAR
 msgctxt "STRINGS.ACTIONS.CYCLE.PAR"
 msgid "Cycle Par"
-msgstr ""
+msgstr "Змінити пар"
 
 #. STRINGS.ACTIONS.CYCLE.TUNE
 msgctxt "STRINGS.ACTIONS.CYCLE.TUNE"
@@ -2451,7 +2451,7 @@ msgstr "Використати"
 #. STRINGS.ACTIONS.USESPELLBOOK.GENERIC
 msgctxt "STRINGS.ACTIONS.USESPELLBOOK.GENERIC"
 msgid "Read"
-msgstr "Прочитати"
+msgstr "Читати"
 
 #. STRINGS.ACTIONS.USESPELLBOOK.GHOSTTALK
 msgctxt "STRINGS.ACTIONS.USESPELLBOOK.GHOSTTALK"
@@ -2466,7 +2466,7 @@ msgstr "Розпалити жарини"
 #. STRINGS.ACTIONS.USESPELLBOOK.REMOTE
 msgctxt "STRINGS.ACTIONS.USESPELLBOOK.REMOTE"
 msgid "Use"
-msgstr "Використати"
+msgstr "Керувати"
 
 #. STRINGS.ACTIONS.USESPELLBOOK.WOBY
 msgctxt "STRINGS.ACTIONS.USESPELLBOOK.WOBY"
@@ -4446,7 +4446,7 @@ msgstr "Дзеркало"
 #. STRINGS.CAST.PRINCESS
 msgctxt "STRINGS.CAST.PRINCESS"
 msgid "The Princess"
-msgstr ""
+msgstr "Принцеса"
 
 #. STRINGS.CAST.QUEEN
 msgctxt "STRINGS.CAST.QUEEN"
@@ -29016,7 +29016,7 @@ msgstr "З ним щось не так?"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BERRYBUSH.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BERRYBUSH.GENERIC"
 msgid "Foraging is an important wilderness skill!"
-msgstr "Добування їжі — найважливіша навичка для виживання в дикій природі!"
+msgstr "Збирання ягід — найважливіша навичка для виживання в дикій природі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.BERRYBUSH.PICKED
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.BERRYBUSH.PICKED"
@@ -335006,7 +335006,7 @@ msgstr ""
 #. STRINGS.GHOSTCOMMANDS.UNSUMMON
 msgctxt "STRINGS.GHOSTCOMMANDS.UNSUMMON"
 msgid "Unsummon"
-msgstr ""
+msgstr "Відкликати"
 
 #. STRINGS.GIBERISH_PRE.1
 msgctxt "STRINGS.GIBERISH_PRE.1"
@@ -336896,7 +336896,7 @@ msgstr "Час дати старому хітину перепочити."
 #. STRINGS.HERMITCRAB_GREETING.0.1
 msgctxt "STRINGS.HERMITCRAB_GREETING.0.1"
 msgid "Go away!"
-msgstr "Іди геть!"
+msgstr "Забирайся!"
 
 #. STRINGS.HERMITCRAB_GREETING.0.2
 msgctxt "STRINGS.HERMITCRAB_GREETING.0.2"
@@ -369631,7 +369631,7 @@ msgstr "Вобі робитиме ривок за командою, якщо н�
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_DASH_TITLE
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_DASH_TITLE"
 msgid "Dashing Doggie"
-msgstr "Стрімкий песик"
+msgstr "Рвучкий песик"
 
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ENDURANCE_DESC
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ENDURANCE_DESC"
@@ -369641,7 +369641,7 @@ msgstr "Вобі отримує +1 до швидкості, коли біжит�
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ENDURANCE_TITLE
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ENDURANCE_TITLE"
 msgid "Pep Pup"
-msgstr "Жвавий цуцик"
+msgstr "Жвава собачка"
 
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_FORAGING_DESC
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_FORAGING_DESC"
@@ -369651,7 +369651,7 @@ msgstr "Вобі збиратиме разом із вами, видобуваю
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_FORAGING_TITLE
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_FORAGING_TITLE"
 msgid "Furry Forager"
-msgstr "Волохата збирачка"
+msgstr "Пухната збирачка"
 
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ITEMFETCHER_DESC
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ITEMFETCHER_DESC"
@@ -369661,7 +369661,7 @@ msgstr "Вобі збиратиме предмети до свого рюкза�
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ITEMFETCHER_TITLE
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_ITEMFETCHER_TITLE"
 msgid "Roaming Retriever"
-msgstr "Невтомний ретривер"
+msgstr "Блуклива підбирачка"
 
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_LOCK_DESC
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_LOCK_DESC"
@@ -369716,7 +369716,7 @@ msgstr "Вобі використовуватиме свої міцні роги
 #. STRINGS.SKILLTREE.WALTER.WALTER_WOBY_TASKAID_TITLE
 msgctxt "STRINGS.SKILLTREE.WALTER.WALTER_WOBY_TASKAID_TITLE"
 msgid "Helping Horns"
-msgstr "Роги допомоги"
+msgstr "Помічні ріжки"
 
 #. STRINGS.SKILLTREE.WATHGRITHR.WATHGRITHR_ALLEGIANCE_LOCK_1_DESC
 msgctxt "STRINGS.SKILLTREE.WATHGRITHR.WATHGRITHR_ALLEGIANCE_LOCK_1_DESC"
@@ -428056,7 +428056,7 @@ msgstr "Сказати"
 #. STRINGS.UI.COMMANDWHEEL.USERCOMMANDS
 msgctxt "STRINGS.UI.COMMANDWHEEL.USERCOMMANDS"
 msgid "Miscellaneous"
-msgstr "Різноманітне"
+msgstr "Різне"
 
 #. STRINGS.UI.COMMANDWHEEL.WHISPER
 msgctxt "STRINGS.UI.COMMANDWHEEL.WHISPER"
@@ -434261,7 +434261,7 @@ msgstr "Пестощі"
 #. STRINGS.UI.EMOTES.BONESAW
 msgctxt "STRINGS.UI.EMOTES.BONESAW"
 msgid "Bonesaw"
-msgstr "Пила по кістках"
+msgstr "Пиляння кісток"
 
 #. STRINGS.UI.EMOTES.CAROL
 msgctxt "STRINGS.UI.EMOTES.CAROL"
@@ -434296,7 +434296,7 @@ msgstr "Жести"
 #. STRINGS.UI.EMOTES.FACEPALM
 msgctxt "STRINGS.UI.EMOTES.FACEPALM"
 msgid "Facepalm"
-msgstr "Сором"
+msgstr "Долоня до лиця"
 
 #. STRINGS.UI.EMOTES.FISTSHAKE
 msgctxt "STRINGS.UI.EMOTES.FISTSHAKE"
@@ -434346,7 +434346,7 @@ msgstr "Роздратування"
 #. STRINGS.UI.EMOTES.PET
 msgctxt "STRINGS.UI.EMOTES.PET"
 msgid "Pet"
-msgstr "Пестощі"
+msgstr "Погладжування"
 
 #. STRINGS.UI.EMOTES.POSE
 msgctxt "STRINGS.UI.EMOTES.POSE"
@@ -434371,7 +434371,7 @@ msgstr "Знизування плечима"
 #. STRINGS.UI.EMOTES.SIT
 msgctxt "STRINGS.UI.EMOTES.SIT"
 msgid "Sit"
-msgstr "Сидження"
+msgstr "Сидіння"
 
 #. STRINGS.UI.EMOTES.SLEEPY
 msgctxt "STRINGS.UI.EMOTES.SLEEPY"
@@ -434386,7 +434386,7 @@ msgstr "Саркастичні оплески"
 #. STRINGS.UI.EMOTES.SQUAT
 msgctxt "STRINGS.UI.EMOTES.SQUAT"
 msgid "Squat"
-msgstr "Сідавка"
+msgstr "Присід"
 
 #. STRINGS.UI.EMOTES.STEP
 msgctxt "STRINGS.UI.EMOTES.STEP"
@@ -449721,12 +449721,12 @@ msgstr "Доставити"
 #. STRINGS.WOBY_COMMANDS.FORAGING
 msgctxt "STRINGS.WOBY_COMMANDS.FORAGING"
 msgid "Foraging (on/off)"
-msgstr ""
+msgstr "Збирати (так/ні)"
 
 #. STRINGS.WOBY_COMMANDS.PICKUP
 msgctxt "STRINGS.WOBY_COMMANDS.PICKUP"
 msgid "Retrieving (on/off)"
-msgstr ""
+msgstr "Підбирати (так/ні)"
 
 #. STRINGS.WOBY_COMMANDS.REMEMBERCHEST
 msgctxt "STRINGS.WOBY_COMMANDS.REMEMBERCHEST"
@@ -449736,27 +449736,27 @@ msgstr "Позначити місце"
 #. STRINGS.WOBY_COMMANDS.SHADOWDASH
 msgctxt "STRINGS.WOBY_COMMANDS.SHADOWDASH"
 msgid "Umbral Dash (on/off)"
-msgstr ""
+msgstr "Ривок тіней (так/ні)"
 
 #. STRINGS.WOBY_COMMANDS.SHRINK
 msgctxt "STRINGS.WOBY_COMMANDS.SHRINK"
 msgid "Transform"
-msgstr ""
+msgstr "Обернути"
 
 #. STRINGS.WOBY_COMMANDS.SIT
 msgctxt "STRINGS.WOBY_COMMANDS.SIT"
 msgid "Stay (on/off)"
-msgstr ""
+msgstr "Сидіти (так/ні)"
 
 #. STRINGS.WOBY_COMMANDS.SPRINTING
 msgctxt "STRINGS.WOBY_COMMANDS.SPRINTING"
 msgid "Sprinting (on/off)"
-msgstr ""
+msgstr "Прискорення (так/ні)"
 
 #. STRINGS.WOBY_COMMANDS.WORKING
 msgctxt "STRINGS.WOBY_COMMANDS.WORKING"
 msgid "Helping Horns (on/off)"
-msgstr ""
+msgstr "Помічні ріжки (так/ні)"
 
 #. STRINGS.YOTB_ALREADY_GOT_YOURS
 msgctxt "STRINGS.YOTB_ALREADY_GOT_YOURS"
