@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-22 12:45\n"
+"PO-Revision-Date: 2026-12-23 12:55\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -681,7 +681,7 @@ msgstr "Готувати"
 #. STRINGS.ACTIONS.CORRUPTNIGHTMARE
 msgctxt "STRINGS.ACTIONS.CORRUPTNIGHTMARE"
 msgid "Corrupt"
-msgstr "Осквернити"
+msgstr "Спотворити"
 
 #. STRINGS.ACTIONS.CRAFT
 msgctxt "STRINGS.ACTIONS.CRAFT"
@@ -346431,7 +346431,7 @@ msgstr "Мермумія-прикраса"
 #. STRINGS.NAMES.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.NAMES.HALLOWEEN_ORNAMENT_9"
 msgid "Vamphare Decoration"
-msgstr "Вампокріль-прикраса"
+msgstr "Кролопивця-прикраса"
 
 #. STRINGS.NAMES.HAMBAT
 msgctxt "STRINGS.NAMES.HAMBAT"
@@ -352186,12 +352186,12 @@ msgstr "Мушля сопрано"
 #. STRINGS.NAMES.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.NAMES.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "Wingding"
-msgstr "Дзвонекрил"
+msgstr "Крилодзвін"
 
 #. STRINGS.NAMES.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.NAMES.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "Wingding"
-msgstr "Дзвонекрил"
+msgstr "Крилодзвін"
 
 #. STRINGS.NAMES.SINKHOLE
 msgctxt "STRINGS.NAMES.SINKHOLE"
@@ -353946,7 +353946,7 @@ msgstr "Невідомо"
 #. STRINGS.NAMES.VAMPIRE_BUNNY
 msgctxt "STRINGS.NAMES.VAMPIRE_BUNNY"
 msgid "Vamphare"
-msgstr "Вампокріль"
+msgstr "Кролопивця"
 
 #. STRINGS.NAMES.VAULTRELIC
 msgctxt "STRINGS.NAMES.VAULTRELIC"
@@ -355011,7 +355011,7 @@ msgstr "Дзвонежук"
 #. STRINGS.NAMES.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.NAMES.WINTERSFEASTBUG_BUGBELL"
 msgid "Humdinger"
-msgstr "Дзвонериця"
+msgstr "Дзижчальце"
 
 #. STRINGS.NAMES.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.NAMES.WINTERSFEASTBUG_ORNAMENT"
@@ -355021,7 +355021,7 @@ msgstr "Дзвіночки"
 #. STRINGS.NAMES.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.NAMES.WINTERSFEASTBUG_SHELL"
 msgid "Chimetin"
-msgstr "Дзвітин"
+msgstr "Брязкітин"
 
 #. STRINGS.NAMES.WINTERSFEASTCANDLE
 msgctxt "STRINGS.NAMES.WINTERSFEASTCANDLE"
