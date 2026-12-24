@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-23 12:55\n"
+"PO-Revision-Date: 2026-12-24 13:08\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -716,7 +716,7 @@ msgstr "Прикрасити"
 #. STRINGS.ACTIONS.DECORATESNOWMAN.STACK
 msgctxt "STRINGS.ACTIONS.DECORATESNOWMAN.STACK"
 msgid "Stack"
-msgstr "Скласти"
+msgstr "Поставити зверху"
 
 #. STRINGS.ACTIONS.DECORATEVASE
 msgctxt "STRINGS.ACTIONS.DECORATEVASE"
@@ -731,7 +731,7 @@ msgstr "Розгорнути"
 #. STRINGS.ACTIONS.DEPLOY.DEPLOY_TOSS
 msgctxt "STRINGS.ACTIONS.DEPLOY.DEPLOY_TOSS"
 msgid "Toss"
-msgstr "Жбурнути"
+msgstr "Закинути"
 
 #. STRINGS.ACTIONS.DEPLOY.FENCE
 msgctxt "STRINGS.ACTIONS.DEPLOY.FENCE"
@@ -741,12 +741,12 @@ msgstr "Збудувати паркан"
 #. STRINGS.ACTIONS.DEPLOY.FERTILIZE_GROUND
 msgctxt "STRINGS.ACTIONS.DEPLOY.FERTILIZE_GROUND"
 msgid "Fertilize Plot"
-msgstr "Удобрити землю"
+msgstr "Удобрити ґрунт"
 
 #. STRINGS.ACTIONS.DEPLOY.GATE
 msgctxt "STRINGS.ACTIONS.DEPLOY.GATE"
 msgid "Build Gate"
-msgstr "Збудувати хвіртку"
+msgstr "Розмістити хвіртку"
 
 #. STRINGS.ACTIONS.DEPLOY.GENERIC
 msgctxt "STRINGS.ACTIONS.DEPLOY.GENERIC"
@@ -756,17 +756,17 @@ msgstr "Розмістити"
 #. STRINGS.ACTIONS.DEPLOY.GRAVEPLANT
 msgctxt "STRINGS.ACTIONS.DEPLOY.GRAVEPLANT"
 msgid "Relocate"
-msgstr "Перемістити"
+msgstr "Перенести"
 
 #. STRINGS.ACTIONS.DEPLOY.GROUNDTILE
 msgctxt "STRINGS.ACTIONS.DEPLOY.GROUNDTILE"
 msgid "Place Ground"
-msgstr "Розмістити ділянку"
+msgstr "Укласти"
 
 #. STRINGS.ACTIONS.DEPLOY.HOT_ROCKS
 msgctxt "STRINGS.ACTIONS.DEPLOY.HOT_ROCKS"
 msgid "Scatter Rocks"
-msgstr "Розкидати камені"
+msgstr "Розсипати каміння"
 
 #. STRINGS.ACTIONS.DEPLOY.PORTABLE
 msgctxt "STRINGS.ACTIONS.DEPLOY.PORTABLE"
@@ -781,7 +781,7 @@ msgstr "Розмістити"
 #. STRINGS.ACTIONS.DEPLOY.WALL
 msgctxt "STRINGS.ACTIONS.DEPLOY.WALL"
 msgid "Build Wall"
-msgstr "Збудувати стіну"
+msgstr "Звести стіну"
 
 #. STRINGS.ACTIONS.DEPLOY.WATER
 msgctxt "STRINGS.ACTIONS.DEPLOY.WATER"
@@ -444396,32 +444396,32 @@ msgstr "Вимк."
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE"
 msgid "Are you sure you want to create an offline world? This is a limited mode where only players on your Local Area Network can join. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви впевнені, що бажаєте створити світ поза мережею? Це обмежений режим, до якого можуть приєднатися лише гравці вашої локальної мережі. Гравці не зможуть отримувати або використовувати предмети з колекції в такому світі."
+msgstr "Ви впевнені, що бажаєте створити автономний світ? Це режим з обмеженими можливостями: приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE_CANSKIN"
 msgid "Are you sure you want to create an offline world? This is a limited mode where only players on your Local Area Network can join."
-msgstr "Ви впевнені, що бажаєте створити світ поза мережею? Це обмежений режим, до якого можуть приєднатися лише гравці вашої локальної мережі."
+msgstr "Ви впевнені, що бажаєте створити автономний світ? Це режим з обмеженими можливостями: приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви повертаєтеся до світу поза мережею. Лише користувачі вашої локальної мережі зможуть приєднатися до цього світу. У такому світі гравці не зможуть отримувати або використовувати предмети з колекції."
+msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world."
-msgstr "Ви повертаєтеся до світу поза мережею. Лише користувачі вашої локальної мережі зможуть приєднатися до цього світу."
+msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE"
 msgid "Offline Mode"
-msgstr "Поза мережею"
+msgstr "Автономний режим"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD"
 msgid "Offline"
-msgstr "Поза мережею"
+msgstr "Автономний"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OK
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OK"
@@ -445191,17 +445191,17 @@ msgstr "Поза мережею"
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEMODEBODYJOIN
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEMODEBODYJOIN"
 msgid "Are you sure you want to join an offline world? You will not be able to receive or use Collection Items in this world."
-msgstr "Ви впевнені, що бажаєте приєднатися до світу поза мережею? У такому світі ви не зможете отримувати та використовувати предмети з колекції."
+msgstr "Ви впевнені, що бажаєте приєднатися до автономного світу? У цьому світі ви не зможете отримувати та використовувати предмети з колекції."
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEWARNINGTITLE
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEWARNINGTITLE"
 msgid "Offline World"
-msgstr "Світ поза мережею"
+msgstr "Автономний світ"
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_DESC
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_DESC"
 msgid "This is an offline world.\nMany details remain a mystery, but it looks like people are having fun."
-msgstr "Це світ поза мережею.\nБагато деталей залишаються таємницею, проте, схоже, людям весело."
+msgstr "Це автономний світ.\nЧимало подробиць оповито таємницею, але, схоже, там весело."
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_MODE_BODY
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_MODE_BODY"
