@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-23 12:55\n"
+"PO-Revision-Date: 2026-12-25 13:30\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -716,7 +716,7 @@ msgstr "Прикрасити"
 #. STRINGS.ACTIONS.DECORATESNOWMAN.STACK
 msgctxt "STRINGS.ACTIONS.DECORATESNOWMAN.STACK"
 msgid "Stack"
-msgstr "Скласти"
+msgstr "Поставити зверху"
 
 #. STRINGS.ACTIONS.DECORATEVASE
 msgctxt "STRINGS.ACTIONS.DECORATEVASE"
@@ -731,7 +731,7 @@ msgstr "Розгорнути"
 #. STRINGS.ACTIONS.DEPLOY.DEPLOY_TOSS
 msgctxt "STRINGS.ACTIONS.DEPLOY.DEPLOY_TOSS"
 msgid "Toss"
-msgstr "Жбурнути"
+msgstr "Закинути"
 
 #. STRINGS.ACTIONS.DEPLOY.FENCE
 msgctxt "STRINGS.ACTIONS.DEPLOY.FENCE"
@@ -741,12 +741,12 @@ msgstr "Збудувати паркан"
 #. STRINGS.ACTIONS.DEPLOY.FERTILIZE_GROUND
 msgctxt "STRINGS.ACTIONS.DEPLOY.FERTILIZE_GROUND"
 msgid "Fertilize Plot"
-msgstr "Удобрити землю"
+msgstr "Удобрити ґрунт"
 
 #. STRINGS.ACTIONS.DEPLOY.GATE
 msgctxt "STRINGS.ACTIONS.DEPLOY.GATE"
 msgid "Build Gate"
-msgstr "Збудувати хвіртку"
+msgstr "Розмістити хвіртку"
 
 #. STRINGS.ACTIONS.DEPLOY.GENERIC
 msgctxt "STRINGS.ACTIONS.DEPLOY.GENERIC"
@@ -756,17 +756,17 @@ msgstr "Розмістити"
 #. STRINGS.ACTIONS.DEPLOY.GRAVEPLANT
 msgctxt "STRINGS.ACTIONS.DEPLOY.GRAVEPLANT"
 msgid "Relocate"
-msgstr "Перемістити"
+msgstr "Перенести"
 
 #. STRINGS.ACTIONS.DEPLOY.GROUNDTILE
 msgctxt "STRINGS.ACTIONS.DEPLOY.GROUNDTILE"
 msgid "Place Ground"
-msgstr "Розмістити ділянку"
+msgstr "Укласти"
 
 #. STRINGS.ACTIONS.DEPLOY.HOT_ROCKS
 msgctxt "STRINGS.ACTIONS.DEPLOY.HOT_ROCKS"
 msgid "Scatter Rocks"
-msgstr "Розкидати камені"
+msgstr "Розсипати каміння"
 
 #. STRINGS.ACTIONS.DEPLOY.PORTABLE
 msgctxt "STRINGS.ACTIONS.DEPLOY.PORTABLE"
@@ -781,7 +781,7 @@ msgstr "Розмістити"
 #. STRINGS.ACTIONS.DEPLOY.WALL
 msgctxt "STRINGS.ACTIONS.DEPLOY.WALL"
 msgid "Build Wall"
-msgstr "Збудувати стіну"
+msgstr "Звести стіну"
 
 #. STRINGS.ACTIONS.DEPLOY.WATER
 msgctxt "STRINGS.ACTIONS.DEPLOY.WATER"
@@ -437781,7 +437781,7 @@ msgstr "Сумісність незрозуміла."
 #. STRINGS.UI.MODSSCREEN.CONFIGSCREENTITLESUFFIX
 msgctxt "STRINGS.UI.MODSSCREEN.CONFIGSCREENTITLESUFFIX"
 msgid "Configuration"
-msgstr "Конфігурація"
+msgstr "Опції"
 
 #. STRINGS.UI.MODSSCREEN.CONFIGUREMOD
 msgctxt "STRINGS.UI.MODSSCREEN.CONFIGUREMOD"
@@ -438926,7 +438926,7 @@ msgstr "Сервер має відмінну від вашої версію гр
 #. STRINGS.UI.NETWORKDISCONNECT.BODY.ID_INVALID_PASSWORD
 msgctxt "STRINGS.UI.NETWORKDISCONNECT.BODY.ID_INVALID_PASSWORD"
 msgid "Whoops! The password you entered was incorrect."
-msgstr "Упс! Пароль, який ви ввели був хибним."
+msgstr "Йой! Ви ввели неправильний пароль."
 
 #. STRINGS.UI.NETWORKDISCONNECT.BODY.ID_NAT_CONNECTION_TO_TARGET_LOST
 msgctxt "STRINGS.UI.NETWORKDISCONNECT.BODY.ID_NAT_CONNECTION_TO_TARGET_LOST"
@@ -439841,7 +439841,7 @@ msgstr "Поточний: %s"
 #. STRINGS.UI.OPTIONS.DATACOLLECTION
 msgctxt "STRINGS.UI.OPTIONS.DATACOLLECTION"
 msgid "Data Collection:"
-msgstr "Збір інформації:"
+msgstr "Збір даних:"
 
 #. STRINGS.UI.OPTIONS.DEFAULT
 msgctxt "STRINGS.UI.OPTIONS.DEFAULT"
@@ -439936,7 +439936,7 @@ msgstr "На весь екран:"
 #. STRINGS.UI.OPTIONS.FX
 msgctxt "STRINGS.UI.OPTIONS.FX"
 msgid "Sound FX Volume:"
-msgstr "Гучність звук. ефектів:"
+msgstr "Гучність ефектів:"
 
 #. STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_BODY
 msgctxt "STRINGS.UI.OPTIONS.GAMESHARE_APPLY_CHANGE_BODY"
@@ -440261,7 +440261,7 @@ msgstr "Гучність музики:"
 #. STRINGS.UI.OPTIONS.NETBOOKMODE
 msgctxt "STRINGS.UI.OPTIONS.NETBOOKMODE"
 msgid "Netbook Mode:"
-msgstr "Режим нетбука:"
+msgstr "Режим для нетбуків:"
 
 #. STRINGS.UI.OPTIONS.NO
 msgctxt "STRINGS.UI.OPTIONS.NO"
@@ -440411,7 +440411,7 @@ msgstr "Скасувати зміни"
 #. STRINGS.UI.OPTIONS.SCAPBOOKHUDDISPLAY
 msgctxt "STRINGS.UI.OPTIONS.SCAPBOOKHUDDISPLAY"
 msgid "Scrapbook Alerts:"
-msgstr "Указівки нотатника:"
+msgstr "Звістки нотатника:"
 
 #. STRINGS.UI.OPTIONS.SCREENSHAKE
 msgctxt "STRINGS.UI.OPTIONS.SCREENSHAKE"
@@ -440436,7 +440436,7 @@ msgstr "Фільтр чату Steam:"
 #. STRINGS.UI.OPTIONS.SERVER_NAME_PROFANITY_FILTER
 msgctxt "STRINGS.UI.OPTIONS.SERVER_NAME_PROFANITY_FILTER"
 msgid "Filter Server Names:"
-msgstr "Фільтрування назв:"
+msgstr "Фільтр назв серверів:"
 
 #. STRINGS.UI.OPTIONS.SETTINGS
 msgctxt "STRINGS.UI.OPTIONS.SETTINGS"
@@ -440446,12 +440446,12 @@ msgstr "Налаштування"
 #. STRINGS.UI.OPTIONS.SHOWPASSWORD
 msgctxt "STRINGS.UI.OPTIONS.SHOWPASSWORD"
 msgid "Show Passwords:"
-msgstr "Висвітлення паролів:"
+msgstr "Показ паролів:"
 
 #. STRINGS.UI.OPTIONS.SMALLTEXTURES
 msgctxt "STRINGS.UI.OPTIONS.SMALLTEXTURES"
 msgid "Small Textures:"
-msgstr "Малі текстури:"
+msgstr "Зменшені текстури:"
 
 #. STRINGS.UI.OPTIONS.SNAPSHOTS
 msgctxt "STRINGS.UI.OPTIONS.SNAPSHOTS"
@@ -440476,7 +440476,7 @@ msgstr "Фіксація цілі:"
 #. STRINGS.UI.OPTIONS.TEXTURESTREAMING
 msgctxt "STRINGS.UI.OPTIONS.TEXTURESTREAMING"
 msgid "Texture Streaming:"
-msgstr "Динамічні текстури:"
+msgstr "Потокові текстури:"
 
 #. STRINGS.UI.OPTIONS.THREADEDRENDER
 msgctxt "STRINGS.UI.OPTIONS.THREADEDRENDER"
@@ -440496,7 +440496,7 @@ msgstr "Налаштувати розширені функції гри та і�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.AMBIENT
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.AMBIENT"
 msgid "The environment makes noise too, luckily you can control how loudly it does."
-msgstr "Довкілля також шумить, втім, на щастя, його гучність можна регулювати."
+msgstr "Довкілля теж шумить, та, на щастя, вам вирішувати, наскільки голосно."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.ANIMATED_HEADS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.ANIMATED_HEADS"
@@ -440516,7 +440516,7 @@ msgstr "Автоматичне оновлення модів для всіх с�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.AUTOPAUSE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.AUTOPAUSE"
 msgid "When you are the only player in the world, this will pause the game while you are in the ingame menus, crafting, or viewing the cookbook or plant registry. If there are other players in the world, only the server admin will have permissions to pause the game."
-msgstr "Коли ви єдиний гравець у світі, павза ставитиметься автоматично, доки ви перебуваєте в меню, майструєте, або переглядаєте книгу рецептів чи реєстр рослин. Якщо приєднаються інші гравці, лише адмін зможе поставити гру на павзу."
+msgstr "Якщо ви єдиний гравець у світі, гра автоматично ставатиме на павзу, поки ви перебуваєте в ігрових меню, майструєте або переглядаєте книгу рецептів чи реєстр рослин. Якщо у світі є інші гравці, лише адміністратор сервера зможе поставити гру на павзу."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.AXISALIGNEDPLACEMENT
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.AXISALIGNEDPLACEMENT"
@@ -440531,7 +440531,7 @@ msgstr "Змінює розмір сітки, вимірюється у поши
 #. STRINGS.UI.OPTIONS.TOOLTIPS.BACKPACKMODE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.BACKPACKMODE"
 msgid "Change how the contents of the backpack are displayed. Integrated with the inventory bar or separated at the side of the screen."
-msgstr "Змінює місце розташування вмісту рюкзака: інтегрує комірки у панель речей унизу екрана або переносить в окрему панель збоку."
+msgstr "Оберіть, де відображатимуться комірки рюкзака: у спільній панелі речей унизу екрана чи в окремій панелі збоку."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.BLOOM
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.BLOOM"
@@ -440541,7 +440541,7 @@ msgstr "Збільшує візуальну інтенсивність світ�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.BOATCAMERA
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.BOATCAMERA"
 msgid "Allows the camera to focus on your boat while sailing."
-msgstr "Фокусування камери на човні під час плавання."
+msgstr "Дозволяє камері фокусуватися на вашому човні під час плавання."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.BOATHOPDELAY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.BOATHOPDELAY"
@@ -440731,7 +440731,7 @@ msgstr "Обирайте різні схеми керування камерою
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGAUTOPAUSE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGAUTOPAUSE"
 msgid "When you are the only player in the world, this will pause the game while the crafting menu is open."
-msgstr "Якщо ви єдиний гравець у світі, це поставить гру на павзу, поки відкрите меню майстрування."
+msgstr "Якщо ви єдиний гравець у світі, гра автоматично ставатиме на павзу, поки відкрите меню майстрування."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGHINTALLRECIPES
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGHINTALLRECIPES"
@@ -440746,7 +440746,7 @@ msgstr "Закриває меню майстрування у разі ство�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUNUMPINPAGES
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUNUMPINPAGES"
 msgid "Set how many pages of pinned recipes you would like to cycle through."
-msgstr "Встановіть, скільки сторінок закріплених рецептів ви бажаєте бачити в панелі швидкого майстрування."
+msgstr "Оберіть, скільки сторінок закріплених рецептів буде доступно в панелі швидкого майстрування."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUSENSITIVITY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUSENSITIVITY"
@@ -440756,17 +440756,17 @@ msgstr "Налаштуйте чутливість під час навігаці
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUSIZE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRAFTINGMENUSIZE"
 msgid "Customize the size of the crafting menu."
-msgstr "Налаштувати розмір меню майстрування."
+msgstr "Налаштуйте розмір меню майстрування."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.CRASHREPORTS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.CRASHREPORTS"
 msgid "After a crash, offer to send a crash dump and the log to Klei so we can fix it. Turn this off and you will never be asked."
-msgstr "Після аварійного завершення гри буде запропоновано надіслати до Klei звіт про збій і журнал подій, щоб ми могли виправити проблему. Якщо вимкнути цю опцію, такі запити більше не з'являтимуться."
+msgstr "У разі збою гри вам запропонують надіслати дані про збій та журнал подій до Klei, щоб ми могли виправити проблему. Вимкніть цю опцію, і більше вас про це не питатимуть."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.DATACOLLECTION
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.DATACOLLECTION"
 msgid "We collect metrics and telemetry on Don't Starve Together, including how long and how often you play. This information helps us troubleshoot the game, provide rewards, and improve your experience. Refer to https://www.klei.com/privacy-policy for more information."
-msgstr "Ми збираємо статистику та телеметричні дані про гравців Don't Starve Together, зокрема про те, скільки часу та як часто ви проводите в грі. Ці дані допомагають діагностувати проблеми, нараховувати нагороди та поліпшувати гру для вас. Докладніше: https://www.klei.com/privacy-policy."
+msgstr "Ми збираємо статистику й телеметричні дані щодо Don't Starve Together, зокрема про те, як довго та як часто ви граєте. Це допомагає нам усувати проблеми в грі, надавати нагороди й поліпшувати ваш ігровий досвід. Докладніше: https://www.klei.com/privacy-policy"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.DEFAULTCLOUDSAVES
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.DEFAULTCLOUDSAVES"
@@ -440776,7 +440776,7 @@ msgstr "Визначає, де зазвичай зберігатимуться �
 #. STRINGS.UI.OPTIONS.TOOLTIPS.DISPLAY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.DISPLAY"
 msgid "Got multiple screens? We've got you covered, choose where the game window goes when playing the game. (Fullscreen only)"
-msgstr "Користуєтеся кількома моніторами? Виберіть, на якому моніторі відображатиметься гра. (Лише в повноекранному режимі)"
+msgstr "Користуєтеся кількома моніторами? Жодних проблем! Оберіть, який із них відвести під гру. (Лише в повноекранному режимі)"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.DISPLAYAREA
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.DISPLAYAREA"
@@ -440801,7 +440801,7 @@ msgstr "Заповніть свій екран Don't Starve Together'ом."
 #. STRINGS.UI.OPTIONS.TOOLTIPS.FX
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.FX"
 msgid "Change how loud things are in the world."
-msgstr "Змінить загальну гучність усього світу."
+msgstr "Змініть гучність усіляких звуків у світі."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.GRAPHICS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.GRAPHICS"
@@ -440846,12 +440846,12 @@ msgstr "Налаштувати інтерфейс"
 #. STRINGS.UI.OPTIONS.TOOLTIPS.HUDSIZE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.HUDSIZE"
 msgid "Customize the size of your Heads Up Display."
-msgstr "Налаштувати розмір користувацького інтерфейсу."
+msgstr "Налаштуйте розмір ігрового інтерфейсу."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.INPUT
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.INPUT"
 msgid "Controller or Keyboard? Play Don't Starve Together your way."
-msgstr "Контролер чи клавіатура? Грайте у Don't Starve Together як заманеться."
+msgstr "Контролер чи клавіатура? Грайте в Don't Starve Together так, як вам заманеться."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.INVENTORYSENSITIVITY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.INVENTORYSENSITIVITY"
@@ -440871,7 +440871,7 @@ msgstr "Оберіть мову інтерфейсу"
 #. STRINGS.UI.OPTIONS.TOOLTIPS.LOADING_TIPS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.LOADING_TIPS"
 msgid "Learn more about the lore and the gameplay of Don't Starve while your world loads."
-msgstr "Дізнайтеся більше про ігролад й історію світу Don't Starve під час завантаження світу."
+msgstr "Дізнавайтеся більше про історію та ігролад Don't Starve, поки завантажується ваш світ."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.MINIMAPZOOMCURSOR
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MINIMAPZOOMCURSOR"
@@ -440916,12 +440916,12 @@ msgstr "Дозволяє грі передбачати ваші рухи для 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.MUSIC
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.MUSIC"
 msgid "Tone up or down the musical fanfare in your adventures."
-msgstr "Підсильте або послабте музикальні фанфари у своїх пригодах."
+msgstr "Зробіть фанфари своїх пригод гучнішими або тихішими."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.NETBOOKMODE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.NETBOOKMODE"
 msgid "Reduces the game's update frequency. (Only recommended for min-spec computers)"
-msgstr "Зменшує кадрову частоту гри. (Рекомендується лише для слабких комп'ютерів)"
+msgstr "Знижує частоту оновлення гри й вимикає деякі візуальні ефекти. (Рекомендовано лише для слабких комп'ютерів)"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.NPCCHAT
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.NPCCHAT"
@@ -440961,12 +440961,12 @@ msgstr ""
 #. STRINGS.UI.OPTIONS.TOOLTIPS.RESOLUTION
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.RESOLUTION"
 msgid "Change the game screen resolution. (Fullscreen only)"
-msgstr "Змінює роздільність екрана. (Лише в повноекранному режимі)"
+msgstr "Змініть роздільність гри. (Лише в повноекранному режимі)"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SCAPBOOKHUDDISPLAY
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SCAPBOOKHUDDISPLAY"
 msgid "Toggle HUD notifications from the Scrapbook on and off."
-msgstr ""
+msgstr "Показувати або приховувати сповіщення нотатника в ігровому інтерфейсі."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SCREENSHAKE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SCREENSHAKE"
@@ -440986,12 +440986,12 @@ msgstr "Контролюйте інтенсивність спалахів св�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SERVER_NAME_PROFANITY_CHAT_FILTER
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SERVER_NAME_PROFANITY_CHAT_FILTER"
 msgid "Use Steam's chat filters. This can be configured in Steam's setting in the section In-Game under Chat Filtering."
-msgstr "Використовувати фільтр чату Steam. Ви можете управляти ним у налаштуваннях Steam, у розділі «Друзі й чат», пункт «Фільтрування чату»."
+msgstr "Використовувати фільтри чату Steam. Керувати ними можна в налаштуваннях Steam: розділ «Друзі й чат», пункт «Фільтрування чату»."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SERVER_NAME_PROFANITY_FILTER
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SERVER_NAME_PROFANITY_FILTER"
 msgid "Filter out the profanity when browsing the server list. Filtered servers will have their names displayed as \"This server name has been filtered\" and can still be joined."
-msgstr "Приховує лайку при перегляді списку серверів. Приховані сервери будуть висвітлюватися як «Назва цього сервера прихована», але до них все одно можна приєднатися."
+msgstr "Відфільтровувати ненормативну лексику під час перегляду списку серверів. Назви таких серверів замінюватимуться на «Назва цього сервера прихована», але до них усе одно можна буде приєднатися."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SETTINGS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SETTINGS"
@@ -441001,22 +441001,22 @@ msgstr "Налаштувати функції гри та інтерфейс"
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SHOWPASSWORD
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SHOWPASSWORD"
 msgid "Show or hide your passwords."
-msgstr "Висвітлювати чи приховувати ваші паролі."
+msgstr "Показувати або приховувати паролі."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SMALLTEXTURES
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SMALLTEXTURES"
 msgid "Reduces texture quality for better performance. (Only recommended for min-spec computers)"
-msgstr "Зменшує якість текстур для ліпшої продуктивності. (Рекомендується лише для слабких комп'ютерів)"
+msgstr "Знижує якість текстур для ліпшої продуктивності. (Рекомендовано лише для слабких комп'ютерів)"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.SMALLTEXTURES_CONSOLE
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.SMALLTEXTURES_CONSOLE"
 msgid "Reduces texture quality for better performance.\n(Only recommended if you're having problems with your world)"
-msgstr "Зменшує якість текстур для ліпшої продуктивності. (Рекомендується лише якщо виникають проблеми з вашим світом)"
+msgstr "Знижує якість текстур для ліпшої продуктивності. (Рекомендовано лише в разі проблем зі світом)"
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.TARGETLOCKING
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.TARGETLOCKING"
 msgid "Focus on one target at a time."
-msgstr "Утримує фокус на одній цілі за раз."
+msgstr "Зосереджуватися на одній цілі за раз."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.TEXTURESTREAMING
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.TEXTURESTREAMING"
@@ -441031,7 +441031,7 @@ msgstr "Гра оброблятиме рендеринг на іншому яд�
 #. STRINGS.UI.OPTIONS.TOOLTIPS.VIBRATION
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.VIBRATION"
 msgid "Make your controller vibrate at key gameplay moments."
-msgstr ""
+msgstr "Нехай ваш контролер вібрує в ключові моменти гри."
 
 #. STRINGS.UI.OPTIONS.TOOLTIPS.VIBRATION_WIRELESS
 msgctxt "STRINGS.UI.OPTIONS.TOOLTIPS.VIBRATION_WIRELESS"
@@ -441056,7 +441056,7 @@ msgstr "Версія"
 #. STRINGS.UI.OPTIONS.VIBRATION
 msgctxt "STRINGS.UI.OPTIONS.VIBRATION"
 msgid "Vibration:"
-msgstr "Вібрації:"
+msgstr "Вібрація:"
 
 #. STRINGS.UI.OPTIONS.VIDEO_CHANNEL
 msgctxt "STRINGS.UI.OPTIONS.VIDEO_CHANNEL"
@@ -442201,17 +442201,17 @@ msgstr "Підтвердити"
 #. STRINGS.UI.PURCHASEPACKSCREEN.BUNDLE_DISCOUNT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.BUNDLE_DISCOUNT"
 msgid "Bundle discount ({discount}%)"
-msgstr ""
+msgstr "Знижка комплекту ({discount}%)"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.COLLECTION_FILTER
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.COLLECTION_FILTER"
 msgid "Collection:"
-msgstr ""
+msgstr "Колекція:"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.CONTENTS_VALUE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.CONTENTS_VALUE"
 msgid "Contents value"
-msgstr ""
+msgstr "Вартість вмісту"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.CURRENCY_NEEDED
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.CURRENCY_NEEDED"
@@ -442296,22 +442296,22 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_DISCOUNT_DESC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_DISCOUNT_DESC"
 msgid "Higher Discount"
-msgstr ""
+msgstr "Найбільша знижка"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_PRICE_ASC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_PRICE_ASC"
 msgid "Lower Price"
-msgstr ""
+msgstr "Найдешевші"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_RECENT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SORT_RECENT"
 msgid "Recent"
-msgstr ""
+msgstr "Найновіші"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SURVIVORS
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.FILTER_SURVIVORS"
 msgid "Unlockable Survivors"
-msgstr ""
+msgstr "Додаткові вцілілі"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.FILTER_UNOWNED
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.FILTER_UNOWNED"
@@ -442346,12 +442346,12 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.ITEM_OWNED
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.ITEM_OWNED"
 msgid "Already owned. Worth {spools} Spools."
-msgstr ""
+msgstr "Уже у власності. Вартість: {spools} шпульок."
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.ITEM_OWNED_NO_UNRAVEL
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.ITEM_OWNED_NO_UNRAVEL"
 msgid "Already owned. Cannot be unraveled."
-msgstr ""
+msgstr "Уже у власності. Неможливо розіткати."
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.MEGAPACK_SHORT_DESC"
@@ -442411,12 +442411,12 @@ msgstr "Закрити"
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_CONTENTS_COUNT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_CONTENTS_COUNT"
 msgid "{total_items} skins"
-msgstr ""
+msgstr "{total_items} цікавинок"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_CONTENTS_TITLE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_CONTENTS_TITLE"
 msgid "Contents"
-msgstr ""
+msgstr "Вміст"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.PURCHASE_GIFT"
@@ -442486,12 +442486,12 @@ msgstr "Немає нових предметів у скрині"
 #. STRINGS.UI.PURCHASEPACKSCREEN.RESET_FILTERS
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.RESET_FILTERS"
 msgid "Reset"
-msgstr ""
+msgstr "Скид"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.SALE_DISCOUNT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SALE_DISCOUNT"
 msgid "Sale discount ({discount}%)"
-msgstr ""
+msgstr "Акційна знижка ({discount}%)"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.SALE_TXT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SALE_TXT"
@@ -442511,7 +442511,7 @@ msgstr "Неправильний системний час"
 #. STRINGS.UI.PURCHASEPACKSCREEN.SORT_FILTER
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SORT_FILTER"
 msgid "Sort:"
-msgstr ""
+msgstr "Порядок:"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.STORE_EMPTY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.STORE_EMPTY"
@@ -442526,17 +442526,17 @@ msgstr ""
 #. STRINGS.UI.PURCHASEPACKSCREEN.SURVIVORS_MENU_BODY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SURVIVORS_MENU_BODY"
 msgid "Select a survivor to view bundles that unlock them."
-msgstr ""
+msgstr "Оберіть уцілілого, щоб переглянути комплекти, які його відкривають."
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.SURVIVORS_MENU_TITLE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SURVIVORS_MENU_TITLE"
 msgid "Unlockable Survivors"
-msgstr ""
+msgstr "Додаткові вцілілі"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.SURVIVOR_FILTER
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.SURVIVOR_FILTER"
 msgid "Survivor:"
-msgstr ""
+msgstr "Уцілілий:"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.TITLE
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.TITLE"
@@ -442546,7 +442546,7 @@ msgstr "Крамниця"
 #. STRINGS.UI.PURCHASEPACKSCREEN.TOTAL_DISCOUNT
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.TOTAL_DISCOUNT"
 msgid "Total discount ({discount}%)"
-msgstr ""
+msgstr "Загальна знижка ({discount}%)"
 
 #. STRINGS.UI.PURCHASEPACKSCREEN.UNOWNED_CHARACTER_BODY
 msgctxt "STRINGS.UI.PURCHASEPACKSCREEN.UNOWNED_CHARACTER_BODY"
@@ -444396,32 +444396,32 @@ msgstr "Вимк."
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE"
 msgid "Are you sure you want to create an offline world? This is a limited mode where only players on your Local Area Network can join. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви впевнені, що бажаєте створити світ поза мережею? Це обмежений режим, до якого можуть приєднатися лише гравці вашої локальної мережі. Гравці не зможуть отримувати або використовувати предмети з колекції в такому світі."
+msgstr "Ви впевнені, що бажаєте створити автономний світ? Це режим з обмеженими можливостями: приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYCREATE_CANSKIN"
 msgid "Are you sure you want to create an offline world? This is a limited mode where only players on your Local Area Network can join."
-msgstr "Ви впевнені, що бажаєте створити світ поза мережею? Це обмежений режим, до якого можуть приєднатися лише гравці вашої локальної мережі."
+msgstr "Ви впевнені, що бажаєте створити автономний світ? Це режим з обмеженими можливостями: приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви повертаєтеся до світу поза мережею. Лише користувачі вашої локальної мережі зможуть приєднатися до цього світу. У такому світі гравці не зможуть отримувати або використовувати предмети з колекції."
+msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world."
-msgstr "Ви повертаєтеся до світу поза мережею. Лише користувачі вашої локальної мережі зможуть приєднатися до цього світу."
+msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE"
 msgid "Offline Mode"
-msgstr "Поза мережею"
+msgstr "Автономний режим"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD"
 msgid "Offline"
-msgstr "Поза мережею"
+msgstr "Автономний"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OK
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OK"
@@ -445191,17 +445191,17 @@ msgstr "Поза мережею"
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEMODEBODYJOIN
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEMODEBODYJOIN"
 msgid "Are you sure you want to join an offline world? You will not be able to receive or use Collection Items in this world."
-msgstr "Ви впевнені, що бажаєте приєднатися до світу поза мережею? У такому світі ви не зможете отримувати та використовувати предмети з колекції."
+msgstr "Ви впевнені, що бажаєте приєднатися до автономного світу? У цьому світі ви не зможете отримувати та використовувати предмети з колекції."
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEWARNINGTITLE
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINEWARNINGTITLE"
 msgid "Offline World"
-msgstr "Світ поза мережею"
+msgstr "Автономний світ"
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_DESC
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_DESC"
 msgid "This is an offline world.\nMany details remain a mystery, but it looks like people are having fun."
-msgstr "Це світ поза мережею.\nБагато деталей залишаються таємницею, проте, схоже, людям весело."
+msgstr "Це автономний світ.\nЧимало подробиць оповито таємницею, але, схоже, там весело."
 
 #. STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_MODE_BODY
 msgctxt "STRINGS.UI.SERVERLISTINGSCREEN.OFFLINE_MODE_BODY"
