@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-25 13:30\n"
+"PO-Revision-Date: 2026-12-26 13:29\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -348736,7 +348736,7 @@ msgstr "Могила"
 #. STRINGS.NAMES.MULLEDDRINK
 msgctxt "STRINGS.NAMES.MULLEDDRINK"
 msgid "Mulled Punch"
-msgstr "Глінтвейн"
+msgstr "Пряний пунш"
 
 #. STRINGS.NAMES.MULTIPLAYER_PORTAL
 msgctxt "STRINGS.NAMES.MULTIPLAYER_PORTAL"
@@ -354941,7 +354941,7 @@ msgstr "Лютефіск"
 #. STRINGS.NAMES.WINTERCOOKING_MULLEDDRINK
 msgctxt "STRINGS.NAMES.WINTERCOOKING_MULLEDDRINK"
 msgid "Mulled Punch"
-msgstr "Глінтвейн"
+msgstr "Пряний пунш"
 
 #. STRINGS.NAMES.WINTERCOOKING_PANETTONE
 msgctxt "STRINGS.NAMES.WINTERCOOKING_PANETTONE"
