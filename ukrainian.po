@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-26 13:29\n"
+"PO-Revision-Date: 2026-12-27 13:30\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -376956,7 +376956,7 @@ msgstr "Ласа зброя для тих, хто не хоче розлучат
 #. STRINGS.SKIN_DESCRIPTIONS.boomerang_bandedwood
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_bandedwood"
 msgid "Deadliness and fun, all bound into one."
-msgstr "Забавка й зброя — два в одному."
+msgstr "І для забави, і для розправи."
 
 #. STRINGS.SKIN_DESCRIPTIONS.boomerang_tiger
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_tiger"
@@ -384041,7 +384041,7 @@ msgstr "Ця скриня містить наступні надбання дл�
 #. STRINGS.SKIN_DESCRIPTIONS.pack_boomerang_psn
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_boomerang_psn"
 msgid "This chest contains a Maiming Crescent."
-msgstr "Ця скриня містить спотворений півмісяць."
+msgstr "Ця скриня містить забійний півмісяць."
 
 #. STRINGS.SKIN_DESCRIPTIONS.pack_boy_items
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_boy_items"
@@ -398066,7 +398066,7 @@ msgstr "Бананоранг"
 #. STRINGS.SKIN_NAMES.boomerang_bandedwood
 msgctxt "STRINGS.SKIN_NAMES.boomerang_bandedwood"
 msgid "Maiming Crescent"
-msgstr "Спотворений півмісяць"
+msgstr "Забійний півмісяць"
 
 #. STRINGS.SKIN_NAMES.boomerang_tiger
 msgctxt "STRINGS.SKIN_NAMES.boomerang_tiger"
@@ -405151,7 +405151,7 @@ msgstr "Скриня «Прекрасний біфало»"
 #. STRINGS.SKIN_NAMES.pack_boomerang_psn
 msgctxt "STRINGS.SKIN_NAMES.pack_boomerang_psn"
 msgid "Maiming Crescent Chest"
-msgstr "Скриня «Спотворений півмісяць»"
+msgstr "Скриня «Забійний півмісяць»"
 
 #. STRINGS.SKIN_NAMES.pack_boy_items
 msgctxt "STRINGS.SKIN_NAMES.pack_boy_items"
@@ -444406,12 +444406,12 @@ msgstr "Ви впевнені, що бажаєте створити автоно
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
+msgstr "Ви продовжуєте гру в офлайн світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world."
-msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
+msgstr "Ви продовжуєте гру в офлайн світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE"
@@ -444421,7 +444421,7 @@ msgstr "Автономний режим"
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD"
 msgid "Offline"
-msgstr "Автономний"
+msgstr "Офлайн"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OK
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OK"
