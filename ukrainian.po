@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-27 13:30\n"
+"PO-Revision-Date: 2026-12-28 13:48\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -167406,7 +167406,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_2"
 msgid "A flourish of flying mammal."
-msgstr "Прикраса у вигляді летючого ссавця."
+msgstr "Оздоба у вигляді летючого ссавця."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_3
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_3"
@@ -351281,27 +351281,27 @@ msgstr "Платівка"
 #. STRINGS.NAMES.RECORD_ADVENT
 msgctxt "STRINGS.NAMES.RECORD_ADVENT"
 msgid "Winter's Feast"
-msgstr "Зимовий бенкет"
+msgstr "«Winter's Feast»"
 
 #. STRINGS.NAMES.RECORD_CREEPYFOREST
 msgctxt "STRINGS.NAMES.RECORD_CREEPYFOREST"
 msgid "Creepy Forest"
-msgstr ""
+msgstr "«Creepy Forest»"
 
 #. STRINGS.NAMES.RECORD_DRSTYLE
 msgctxt "STRINGS.NAMES.RECORD_DRSTYLE"
 msgid "D.R. Style"
-msgstr ""
+msgstr "«D.R. Style»"
 
 #. STRINGS.NAMES.RECORD_EFS
 msgctxt "STRINGS.NAMES.RECORD_EFS"
 msgid "E.F.S."
-msgstr ""
+msgstr "«E.F.S.»"
 
 #. STRINGS.NAMES.RECORD_HALLOWEDNIGHTS
 msgctxt "STRINGS.NAMES.RECORD_HALLOWEDNIGHTS"
 msgid "Hallowed Night"
-msgstr "Ніч усіх святих"
+msgstr "«Hallowed Night»"
 
 #. STRINGS.NAMES.REDGEM
 msgctxt "STRINGS.NAMES.REDGEM"
