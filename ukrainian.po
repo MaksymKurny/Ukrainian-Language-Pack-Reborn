@@ -3,7 +3,7 @@ msgstr ""
 "Language: ua\n"
 "Project-Id-Version: ULP Reborn\n"
 "Language-Team: ULP Reborn Team\n"
-"PO-Revision-Date: 2026-12-26 13:29\n"
+"PO-Revision-Date: 2027-01-01 15:49\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT Version: 2.0\n"
@@ -1876,7 +1876,7 @@ msgstr "Зануритися в"
 #. STRINGS.ACTIONS.SPICE
 msgctxt "STRINGS.ACTIONS.SPICE"
 msgid "Season"
-msgstr "Сезон"
+msgstr "Приправити"
 
 #. STRINGS.ACTIONS.STARTCHANNELING.GENERIC
 msgctxt "STRINGS.ACTIONS.STARTCHANNELING.GENERIC"
@@ -2006,7 +2006,7 @@ msgstr "Припинити"
 #. STRINGS.ACTIONS.STOPUSINGITEM.SHADOW_BEEF_BELL
 msgctxt "STRINGS.ACTIONS.STOPUSINGITEM.SHADOW_BEEF_BELL"
 msgid "Break Binding"
-msgstr "Розірвати обов'язки"
+msgstr "Розірвати прив'язку"
 
 #. STRINGS.ACTIONS.STOPUSINGITEM.SLINGSHOTMODKIT
 msgctxt "STRINGS.ACTIONS.STOPUSINGITEM.SLINGSHOTMODKIT"
@@ -2106,12 +2106,12 @@ msgstr "Поговорити"
 #. STRINGS.ACTIONS.TAPTREE.GENERIC
 msgctxt "STRINGS.ACTIONS.TAPTREE.GENERIC"
 msgid "Tap"
-msgstr "Налити"
+msgstr "Підсочити"
 
 #. STRINGS.ACTIONS.TAPTREE.UNTAP
 msgctxt "STRINGS.ACTIONS.TAPTREE.UNTAP"
 msgid "Untap"
-msgstr "Відлити"
+msgstr "Припинити підсочування"
 
 #. STRINGS.ACTIONS.TEACH.GENERIC
 msgctxt "STRINGS.ACTIONS.TEACH.GENERIC"
@@ -2406,7 +2406,7 @@ msgstr ""
 #. STRINGS.ACTIONS.USEITEMON.SHADOW_BEEF_BELL
 msgctxt "STRINGS.ACTIONS.USEITEMON.SHADOW_BEEF_BELL"
 msgid "Bind"
-msgstr "Зобов'язати"
+msgstr "Прив'язати"
 
 #. STRINGS.ACTIONS.USEITEMON.SLINGSHOTMODKIT
 msgctxt "STRINGS.ACTIONS.USEITEMON.SLINGSHOTMODKIT"
@@ -2761,7 +2761,7 @@ msgstr "ЦЕ ВСЬОГО ЛИШЕ ГРА!"
 #. STRINGS.BALATRO.JIMBO_BECKON.2
 msgctxt "STRINGS.BALATRO.JIMBO_BECKON.2"
 msgid "YOU KNOW WHAT THEY SAY, THE HOUSE ALWAYS WINS!"
-msgstr "ТИ Ж ЗНАЄШ ЯК КАЖУТЬ, ХТО РОЗДАЄ — ТОЙ ВИГРАЄ!"
+msgstr "ТИ Ж ЗНАЄШ ЯК КАЖУТЬ: ХТО РОЗДАЄ — ТОЙ ВИГРАЄ!"
 
 #. STRINGS.BALATRO.JIMBO_BECKON.3
 msgctxt "STRINGS.BALATRO.JIMBO_BECKON.3"
@@ -2841,12 +2841,12 @@ msgstr "{hand} — {mult} МНОЖН."
 #. STRINGS.BALATRO.JIMBO_NO_REWARD
 msgctxt "STRINGS.BALATRO.JIMBO_NO_REWARD"
 msgid "MAYBE GO FISH IS MORE YOUR SPEED..."
-msgstr "МОЖЕ КРАЩЕ РОЗМАЛЬОВКИ СПРОБУЄШ..."
+msgstr "МОЖЕ, КРАЩЕ РОЗМАЛЬОВКИ СПРОБУЄШ..."
 
 #. STRINGS.BALATRO.JIMBO_REWARD_1
 msgctxt "STRINGS.BALATRO.JIMBO_REWARD_1"
 msgid "FOR THAT PERFORMANCE, YOU GET {reward}!"
-msgstr "ЗА ТАКУ ГРУ, ТИ ОТРИМАЄШ {reward}!"
+msgstr "ЗА ТАКУ ГРУ ТИ ОТРИМАЄШ {reward}!"
 
 #. STRINGS.BALATRO.JIMBO_REWARD_2
 msgctxt "STRINGS.BALATRO.JIMBO_REWARD_2"
@@ -2931,7 +2931,7 @@ msgstr ""
 #. STRINGS.BALATRO.JIMBO_START
 msgctxt "STRINGS.BALATRO.JIMBO_START"
 msgid "CHOOSE CARDS TO DISCARD."
-msgstr "ВИБЕРІТЬ КАРТИ, ЩОБ СКИНУТИ."
+msgstr "ВИБЕРИ КАРТИ, ЩОБ СКИНУТИ."
 
 #. STRINGS.BALATRO.JOKER_MAXWELL
 msgctxt "STRINGS.BALATRO.JOKER_MAXWELL"
@@ -2951,7 +2951,7 @@ msgstr "Почніть з 80 фішками\nКожне скидання -15 ф�
 #. STRINGS.BALATRO.JOKER_WARLY
 msgctxt "STRINGS.BALATRO.JOKER_WARLY"
 msgid "Hand contains a heart, a club\na diamond and a spade +4 mult"
-msgstr "Рука, що містить чирву, трефу\nбубну та піку +4 множн"
+msgstr "Рука, що містить чирву, трефу,\nбубну та піку +4 множн"
 
 #. STRINGS.BALATRO.JOKER_WEBBER
 msgctxt "STRINGS.BALATRO.JOKER_WEBBER"
@@ -2966,7 +2966,7 @@ msgstr "Кожна скинута карта, що стає\nтою ж маст�
 #. STRINGS.BALATRO.JOKER_WES
 msgctxt "STRINGS.BALATRO.JOKER_WES"
 msgid "Hand is worse after discard\n+30 chips"
-msgstr "Якщо рука гірше після скидання\n+30 фішок"
+msgstr "Якщо рука гірша після скидання\n+30 фішок"
 
 #. STRINGS.BALATRO.JOKER_WICKERBOTTOM
 msgctxt "STRINGS.BALATRO.JOKER_WICKERBOTTOM"
@@ -3041,7 +3041,7 @@ msgstr "МНОЖН"
 #. STRINGS.BALATRO.NOTES_RANKS
 msgctxt "STRINGS.BALATRO.NOTES_RANKS"
 msgid "RANKS"
-msgstr "РЕЙТИНГ"
+msgstr "НОМІНАЛИ"
 
 #. STRINGS.BEEFALONAMING.BEEFNAMES.1
 msgctxt "STRINGS.BEEFALONAMING.BEEFNAMES.1"
@@ -3191,7 +3191,7 @@ msgstr "Чудовий удар!"
 #. STRINGS.BOARLORD_PLAYERS_DEFEATED_BATTLECRY.1
 msgctxt "STRINGS.BOARLORD_PLAYERS_DEFEATED_BATTLECRY.1"
 msgid "At last, our realm returns to glory!"
-msgstr "Нарешті, наш світ повертає собі славу!"
+msgstr "Нарешті наш світ повертає собі славу!"
 
 #. STRINGS.BOARLORD_PLAYERS_DEFEATED_BATTLECRY.2
 msgctxt "STRINGS.BOARLORD_PLAYERS_DEFEATED_BATTLECRY.2"
@@ -3286,7 +3286,7 @@ msgstr "Як вогні кузні гартують сталь,"
 #. STRINGS.BOARLORD_ROUND3_START.3
 msgctxt "STRINGS.BOARLORD_ROUND3_START.3"
 msgid "Hardship has only made us stronger."
-msgstr "Так і злидні роблять нас сильнішими."
+msgstr "Так і лихоліття лише зміцнило нас."
 
 #. STRINGS.BOARLORD_ROUND3_START.4
 msgctxt "STRINGS.BOARLORD_ROUND3_START.4"
@@ -3296,12 +3296,12 @@ msgstr "Тепер бронепахи. В атаку!"
 #. STRINGS.BOARLORD_ROUND4_FIGHT_BANTER.1
 msgctxt "STRINGS.BOARLORD_ROUND4_FIGHT_BANTER.1"
 msgid "End this now my warriors!"
-msgstr "Прикінчить їх, мої воїни!"
+msgstr "Прикінчіть їх, мої воїни!"
 
 #. STRINGS.BOARLORD_ROUND4_FIGHT_BANTER.2
 msgctxt "STRINGS.BOARLORD_ROUND4_FIGHT_BANTER.2"
 msgid "We... cannot lose the Forge..."
-msgstr "Ми... не можемо програти в Кузні..."
+msgstr "Ми... не можемо втратити Кузню..."
 
 #. STRINGS.BOARLORD_ROUND4_PLAYER_VICTORY.1
 msgctxt "STRINGS.BOARLORD_ROUND4_PLAYER_VICTORY.1"
@@ -3386,7 +3386,7 @@ msgstr "Ми не житимемо в тіні Трону!"
 #. STRINGS.BOARLORD_ROUND5_PLAYER_VICTORY.1
 msgctxt "STRINGS.BOARLORD_ROUND5_PLAYER_VICTORY.1"
 msgid "What?! My champion!?!"
-msgstr "Що?! Чемпіоне!?!"
+msgstr "Що?! Чемпіоне?!!"
 
 #. STRINGS.BOARLORD_ROUND5_PLAYER_VICTORY.2
 msgctxt "STRINGS.BOARLORD_ROUND5_PLAYER_VICTORY.2"
@@ -3411,12 +3411,12 @@ msgstr "Щойно ви помрете, ми активуємо Браму."
 #. STRINGS.BOARLORD_ROUND5_START.3
 msgctxt "STRINGS.BOARLORD_ROUND5_START.3"
 msgid "We'll return to the hub and destroy the Throne."
-msgstr "Ми повернемося, та знищимо Трон."
+msgstr "Ми повернемося й знищимо Трон."
 
 #. STRINGS.BOARLORD_ROUND5_START.4
 msgctxt "STRINGS.BOARLORD_ROUND5_START.4"
 msgid "We will end this, once and for all."
-msgstr "Ми покінчимо із цим, раз і на завжди."
+msgstr "Ми покладемо цьому край раз і назавжди."
 
 #. STRINGS.BOARLORD_ROUND6_PLAYER_VICTORY.1
 msgctxt "STRINGS.BOARLORD_ROUND6_PLAYER_VICTORY.1"
@@ -4981,7 +4981,7 @@ msgstr "Там уже є страва."
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.GENERIC"
 msgid "That doesn't go there."
-msgstr "Ні, не віддам."
+msgstr "Це тут недоречно."
 
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.GHOSTHEART
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.GHOSTHEART"
@@ -4996,7 +4996,7 @@ msgstr "Він застряг."
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSLOG"
 msgid "A living log would probably be of more use."
-msgstr "Мабуть, він живої колоди було б більше користі."
+msgstr "Мабуть, від живої колоди було б більше користі."
 
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSSHROOM
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.MUSHROOMFARM_NEEDSSHROOM"
@@ -5016,7 +5016,7 @@ msgstr "Це сюди не влізе!"
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.NOMOON
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.NOMOON"
 msgid "I need to see the moon for that to work."
-msgstr "Щоб він працював — мені потрібно бачити місяць."
+msgstr "Щоб він працював, мені потрібно бачити місяць."
 
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.NOTAMONKEY
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.GIVE.NOTAMONKEY"
@@ -5221,7 +5221,7 @@ msgstr "Йой!"
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.LOWER_SAIL_FAIL.2
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.LOWER_SAIL_FAIL.2"
 msgid "We're not slowing down!"
-msgstr "Не збавляти швидкість!"
+msgstr "Ми не збавлятимемо ходу!"
 
 #. STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.LOWER_SAIL_FAIL.3
 msgctxt "STRINGS.CHARACTERS.GENERIC.ACTIONFAIL.LOWER_SAIL_FAIL.3"
@@ -25116,7 +25116,7 @@ msgstr "Там уже є якась провізія."
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.GENERIC"
 msgid "I don't think I should put that there... should I?"
-msgstr "Навряд чи це треба комусь віддавати... чи треба?"
+msgstr "Навряд чи цьому тут буде місце... чи все ж буде?"
 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.GHOSTHEART
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.GHOSTHEART"
@@ -25231,7 +25231,7 @@ msgstr "Гадаю, це була безглузда ідея..."
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Aww, too late! Let's try earlier tomorrow night!"
-msgstr ""
+msgstr "Е-ех, надто пізно! Спробуймо раніше завтра ввечері!"
 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.GIVE.WRONGGEM"
@@ -25646,7 +25646,7 @@ msgstr "Хм... Ці мавпи не дуже добре вміють склад
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "I don't think this map will get us anywhere, Wobes."
-msgstr ""
+msgstr "Не думаю, що ця мапа кудись нас приведе, Вобі."
 
 #. STRINGS.CHARACTERS.WALTER.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WALTER.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -25831,7 +25831,7 @@ msgstr "Мені це вже відомо."
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "I'm glad that ringing doesn't bother you, Woby!"
-msgstr ""
+msgstr "Я радий, що дзеленчання тебе не дратує, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -25861,7 +25861,7 @@ msgstr "Я колись чув по радіо історію, як одного
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "Ha! My hands feel ice cold!"
-msgstr ""
+msgstr "Ха! Мої руки стали немов крига!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -25956,7 +25956,7 @@ msgstr "Ну... зрештою, мабуть, я не хочу її викида
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_CAN_ICESKATE"
 msgid "I've got the itch to hit the ice, Wobes!"
-msgstr ""
+msgstr "Тепер мені хочеться покататися на ковзанах, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -26106,7 +26106,7 @@ msgstr "Йой... Гадаю, шоу скінчилося."
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "My hands are warm again!"
-msgstr ""
+msgstr "Мої руки знову теплі!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -27251,17 +27251,17 @@ msgstr "Що? Зовсім нічого?"
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "We have too many bugs, Wobes!"
-msgstr ""
+msgstr "З нами вже забагато жуків, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "I don't think the hum bugs come underground."
-msgstr ""
+msgstr "Не думаю, що дзвонежуки спускаються в печери."
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "You here that, Woby?"
-msgstr ""
+msgstr "Ти це чуєш, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WALTER.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -28211,7 +28211,7 @@ msgstr "Виглядає так, ніби в неї є обличчя, хіба 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "Looks like it can take a few dings, and give some back too!"
-msgstr ""
+msgstr "Схоже, не лише в мене від неї задзвенить у вухах!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -30811,7 +30811,7 @@ msgstr "Він і близько не такий добрий, як ти, Воб
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "Aw, too bad they don't ring!"
-msgstr ""
+msgstr "Ех, як шкода, що вона не дзвенить!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -32521,7 +32521,7 @@ msgstr "Йому досі чогось бракує."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.FRANKEN_PIG"
 msgid "Actually, he should really be called Frankenswine's monster."
-msgstr ""
+msgstr "Взагалі-то його б слід було називати «Потворою Франкенсвина»."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.FRESHFRUITCREPES"
@@ -33296,7 +33296,7 @@ msgstr "Мо-о-о-оторошна!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "I think it's kinda cute!"
-msgstr ""
+msgstr "Як на мене, вона доволі мила!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -33326,17 +33326,17 @@ msgstr "Треба знайти дерево, щоби почепити на н�
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "It looks just like him!"
-msgstr ""
+msgstr "Від справжнього не відрізнити!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "It sure looks great on the tree!"
-msgstr ""
+msgstr "Не сумніваюся, що вона матиме чудовий вигляд на дереві!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "Should I hang it upside-down?"
-msgstr ""
+msgstr "Може, його слід вішати догори дриґом?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HAMBAT"
@@ -33486,7 +33486,7 @@ msgstr "У ньому повно вітамінів!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "It's chill and cheer all in one cup!"
-msgstr ""
+msgstr "Прохолода й радість в одній чашці!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -33801,17 +33801,17 @@ msgstr "Тепер мої закуски не псуватимуться!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "Those tips need frosting!"
-msgstr ""
+msgstr "Думаю, їй не завадить трохи охолонути!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "Cool fins! Nice one, Walter!"
-msgstr ""
+msgstr "Тримайте голову холодною! Гарно жартуєш, Волтере!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESKATER_WFHAT"
 msgid "Think I make a good elf, Woby?"
-msgstr ""
+msgstr "Думаєш, я буду гарним ельфом, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.ICESTAFF"
@@ -34361,7 +34361,7 @@ msgstr "Гадаю, це один зі способів з'їсти овочі."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.LEAFPILE"
 msgid "I love the sound of crunching leaves!"
-msgstr ""
+msgstr "Обожнюю, як хрумтить листя!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.LEAFYMEATBURGER"
@@ -34706,7 +34706,7 @@ msgstr "Мапа!.. На якій нічого немає."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "Look, Woby! A deadly giant whirlpool!"
-msgstr ""
+msgstr "Глянь, Вобі! Велетенський убивчий вир!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MARBLE"
@@ -35876,7 +35876,7 @@ msgstr "Два інструменти в одному!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MUMMY_MERM"
 msgid "A bog monster AND a mummy?! This is the best day ever!"
-msgstr ""
+msgstr "Болотний монстр та ще й і мумія?! Це найліпший день у моєму житті!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.MUSHGNOME"
@@ -37386,7 +37386,7 @@ msgstr "М-м-м-м, мені великий шматок!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.PUMPKIN_BOMB"
 msgid "This is gonna blow chunks!"
-msgstr ""
+msgstr "Це буде просто бомба!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.PUMPKIN_COOKED"
@@ -38216,7 +38216,7 @@ msgstr "Я міг би слухати її вічність!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_ADVENT"
 msgid "Now it really feels like Winter's Feast!"
-msgstr ""
+msgstr "Тепер справді відчувається атмосфера Зимового бенкету!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.RECORD_BALATRO"
@@ -39191,12 +39191,12 @@ msgstr "У тебе через неї вуха болять, Вобі?"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "Shall we play a song, Woby?"
-msgstr ""
+msgstr "Зіграймо пісеньку, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "Shall we play a song, Woby?"
-msgstr ""
+msgstr "Зіграймо пісеньку, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.SISTURN.GENERIC"
@@ -41296,7 +41296,7 @@ msgstr "Так загадково!"
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.VAMPIRE_BUNNY"
 msgid "I wonder if they drink blood or carrot juice?"
-msgstr ""
+msgstr "Цікаво, а вони п'ють кров чи морквяний сік?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -42711,47 +42711,47 @@ msgstr "Гадаю, деякі люди просто не можуть задо�
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "Thanks for your help, bug buddy!"
-msgstr ""
+msgstr "Дякую за допомогу, дружочку-жучку!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Quit buggin' us! Heh."
-msgstr ""
+msgstr "Годі вже дзвонити в усі дзвони! Ха-ха."
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Ring for air support!"
-msgstr ""
+msgstr "Треба подзвонити, аби прибула підтримка з неба!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "Now it'll sound like the holidays!"
-msgstr ""
+msgstr "Тепер їхній дзвін звучатиме по-святковому!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "It's the source of all their chime, Woby!"
-msgstr ""
+msgstr "Звідси лине все те їхнє брязкання, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "Oh no! The candle won't light up the in a cave!"
-msgstr ""
+msgstr "О ні! Свічка не загориться в печері!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "Ooooh, we're having some fun tonight!"
-msgstr ""
+msgstr "О-о-о-о-о, сьогодні вночі буде весело!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Aww, too late! Let's try earlier tomorrow night!"
-msgstr ""
+msgstr "Е-ех, надто пізно! Спробуймо раніше завтра ввечері!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "Aww, this candle needs a little cheer!"
-msgstr ""
+msgstr "Е-ех, щось свічка підупала духом!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTFUEL"
@@ -42781,17 +42781,17 @@ msgstr "Яка величезна піч! З нею можна було б на�
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTPOKER"
 msgid "We gotta be very careful with the pointy end!"
-msgstr ""
+msgstr "Треба бути дуже обережними з гострим кінцем!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "That stocking is stuffed!"
-msgstr ""
+msgstr "У тій панчосі повно всього!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Ooh, a stocking for the tree!"
-msgstr ""
+msgstr "О-о-о, панчоха для ялинки!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD1"
@@ -42801,7 +42801,7 @@ msgstr "Мама готувала його кожного року."
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD10"
 msgid "No chocolate for you, Woby!"
-msgstr ""
+msgstr "Тобі не можна шоколад, Вобі!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WINTER_FOOD2"
@@ -42906,12 +42906,12 @@ msgstr "Усе готово. Залишилося посадити дерево.
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "A Pinetree Pioneer always does his duty!"
-msgstr ""
+msgstr "Скаут Шишколісся завжди виконує свій обов'язок!"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WITCHBROOM.LIVING"
 msgid "You sense it too, eh Woby?"
-msgstr ""
+msgstr "Ти теж це відчуваєш, еге ж, Вобі?"
 
 #. STRINGS.CHARACTERS.WALTER.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WALTER.DESCRIBE.WOBSTER_DEN"
@@ -44661,7 +44661,7 @@ msgstr "О, як поталанило, хтось приготував їжі н
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.GENERIC"
 msgid "Hm, nope. That's not going to work."
-msgstr "Гм-м-м... ні. Не спрацює."
+msgstr "Гм... ні. Не спрацює."
 
 #. STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.GHOSTHEART
 msgctxt "STRINGS.CHARACTERS.WANDA.ACTIONFAIL.GIVE.GHOSTHEART"
@@ -64136,7 +64136,7 @@ msgstr "Не схоже, що це припало йому до смаку."
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Too late! I shall start earlier tomorrow night!"
-msgstr ""
+msgstr "Запізно! Завтра ввечері слід почати раніше!"
 
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.GIVE.WRONGGEM"
@@ -64546,7 +64546,7 @@ msgstr "Ой. Схоже, вони забули позначити місце с
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "These directions make no sense!"
-msgstr ""
+msgstr "Ці вказівки позбавлені сенсу!"
 
 #. STRINGS.CHARACTERS.WARLY.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WARLY.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -64711,7 +64711,7 @@ msgstr "Гадаю, я вже це знав."
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "I'm afraid you did that to yourself!"
-msgstr ""
+msgstr "Боюся, ти самотужки кличеш біду!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -64741,7 +64741,7 @@ msgstr "Зараз когось гарненько підсмажу, до хру
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "My hands are frosty!"
-msgstr ""
+msgstr "У мене руки промерзли!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -64836,7 +64836,7 @@ msgstr "Що воно за одне? Воно постійно до мене п�
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_CAN_ICESKATE"
 msgid "It is a lovely day for ice skating!"
-msgstr ""
+msgstr "Який чудовий день для катання на льоду!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -64986,7 +64986,7 @@ msgstr "Ну що ж, між природним газом та електрик
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "Phew, my hands have thawed!"
-msgstr ""
+msgstr "Фу-ух, мої руки вже відтанули!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -66156,17 +66156,17 @@ msgstr "Мабуть, спробую ще раз."
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "All out of bugs!"
-msgstr ""
+msgstr "Жуки закінчилися!"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "The hum bugs don't like the caves."
-msgstr ""
+msgstr "Дзвонежукам не до вподоби печери."
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "What is that jingling?"
-msgstr ""
+msgstr "Що це дзеленчить?"
 
 #. STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WARLY.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -66866,7 +66866,7 @@ msgstr "Вона справді зможе мене захистити?"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "I won't be allowed in the kitchen!"
-msgstr ""
+msgstr "У такому мене не пустять на кухню!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -69466,7 +69466,7 @@ msgstr "Як добре, що це просто статуя."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "Thank goodness there are no bells!"
-msgstr ""
+msgstr "Хвала небесам, що він без дзвіночків!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -71176,7 +71176,7 @@ msgstr "Йому досі бракує кількох шматків."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.FRANKEN_PIG"
 msgid "I thought I smelled spoiled meat..."
-msgstr ""
+msgstr "Мені здалося, що тхне зіпсованим м'ясом..."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.FRESHFRUITCREPES"
@@ -71951,7 +71951,7 @@ msgstr "Від страху в мене починає боліти шлунок
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "Just looking at it gives me the shivers."
-msgstr ""
+msgstr "Мені моторошно навіть просто дивитися на неї."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -71981,17 +71981,17 @@ msgstr "Мені б не хотілося їсти ворону."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "I believe I just lost my appetite."
-msgstr ""
+msgstr "Схоже, мені щойно перехотілося їсти."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "Perhaps it's not the most tasteful decoration."
-msgstr ""
+msgstr "Мабуть, ця прикраса все ж позбавлена смаку."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "How frightening!"
-msgstr ""
+msgstr "Яка моторошна!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HAMBAT"
@@ -72141,7 +72141,7 @@ msgstr "Мені до вподоби смак цього корисного то
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "A nice frosty beverage!"
-msgstr ""
+msgstr "Смачний прохолодний напій!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -72456,7 +72456,7 @@ msgstr "Він мені дуже знадобиться!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "It is missing some frosting!"
-msgstr ""
+msgstr "До неї б іще лід подати!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATERHAT.GENERIC"
@@ -72466,7 +72466,7 @@ msgstr ""
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESKATER_WFHAT"
 msgid "Adorable!"
-msgstr ""
+msgstr "Прегарна!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.ICESTAFF"
@@ -72916,7 +72916,7 @@ msgstr "Елементарний рецепт, який удалося полі�
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.LEAFPILE"
 msgid "It is that time of year!"
-msgstr ""
+msgstr "Ось і настала та пора року!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.LEAFYMEATBURGER"
@@ -73261,7 +73261,7 @@ msgstr "Порожня мапа. Повна потенціалу."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "Oh my! A giant deadly whirlpool!"
-msgstr ""
+msgstr "Лишенько! Велетенський смертоносний вир!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MARBLE"
@@ -73666,7 +73666,7 @@ msgstr "Схоже, я вже починаю звикати до смаку не
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM"
 msgid "Fishmongers!"
-msgstr "Торговці рибою!"
+msgstr "Рибники!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMARMORHAT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMARMORHAT"
@@ -73686,7 +73686,7 @@ msgstr "З димком."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMCORPSE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMCORPSE.GENERIC"
 msgid "The poor fishmonger."
-msgstr "Бідолашний торговець рибою."
+msgstr "Бідолашний рибник."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMCORPSE.REVIVING
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMCORPSE.REVIVING"
@@ -73696,7 +73696,7 @@ msgstr "Який жах!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMGUARD
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMGUARD"
 msgid "A most fearsome fishmonger!"
-msgstr "Найгрізніший торговець рибою!"
+msgstr "Найгрізніший рибник!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMGUARD_LUNAR
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERMGUARD_LUNAR"
@@ -73781,12 +73781,12 @@ msgstr "Ну, вони хоча б здаються приязними!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_ARMORY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_ARMORY"
 msgid "The fishmongers seem to be doing quite well for themselves."
-msgstr "Схоже, справи у торговців рибою пішли вгору."
+msgstr "Схоже, справи у рибників пішли вгору."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_ARMORY_UPGRADED
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_ARMORY_UPGRADED"
 msgid "The fishmongers seem to be doing quite well for themselves."
-msgstr "Схоже, справи у торговців рибою пішли вгору."
+msgstr "Схоже, справи у рибників пішли вгору."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_LUNAR
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MERM_LUNAR"
@@ -74431,7 +74431,7 @@ msgstr "О, зрозумів! Це щось типу ложковиделки!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MUMMY_MERM"
 msgid "The fishmonger looks unwell."
-msgstr ""
+msgstr "Рибник, схоже, занедужав."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.MUSHGNOME"
@@ -75941,7 +75941,7 @@ msgstr "Простий і класичний."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.PUMPKIN_BOMB"
 msgid "This brings new meaning to a food fight!"
-msgstr ""
+msgstr "Оце вже зовсім новий рівень бійки їжею!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.PUMPKIN_COOKED"
@@ -76101,7 +76101,7 @@ msgstr "Де я вже чув цю мелодію?"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_ADVENT"
 msgid "Oh Maman... I'm sorry I can't spend the holiday with you."
-msgstr ""
+msgstr "Ах, маман... мені шкода, що я не можу провести свято разом із тобою."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.RECORD_BALATRO"
@@ -77076,12 +77076,12 @@ msgstr "Маман мала прекрасну колекцію мушель."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "It will make a nice dinner bell!"
-msgstr ""
+msgstr "З нього вийде чудовий обідній дзвіночок!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "It will make a nice dinner bell!"
-msgstr ""
+msgstr "З нього вийде чудовий обідній дзвіночок!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.SISTURN.GENERIC"
@@ -79176,7 +79176,7 @@ msgstr "Воно має незавершений вигляд."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAMPIRE_BUNNY"
 msgid "Does it hunger for my blood?"
-msgstr ""
+msgstr "Чи жадає він моєї крові на обід?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -80591,42 +80591,42 @@ msgstr ""
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Pest!"
-msgstr ""
+msgstr "Шкідник!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Ring for service!"
-msgstr ""
+msgstr "Подзвоніть, і вас обслужать!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "I didn't know then that it would be the last time I decorate Maman's tree."
-msgstr ""
+msgstr "Я тоді й подумати не міг, що прикрашаю ялинку маман востаннє."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "Nothing left but its noisy shell."
-msgstr ""
+msgstr "Від них лишилася сама гомінка оболонка."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "Ah, this candle refuses to light down here."
-msgstr ""
+msgstr "Ах, цю свічку просто неможливо запалити під землею."
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "Perfect for a festive candlelit evening!"
-msgstr ""
+msgstr "Те, що треба для святкової вечері при свічках!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Too late! I shall start earlier tomorrow night!"
-msgstr ""
+msgstr "Запізно! Завтра ввечері слід почати раніше!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "It needs a dash of cheer!"
-msgstr ""
+msgstr "Їй бракує дрібки святковості!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTFUEL"
@@ -80656,17 +80656,17 @@ msgstr "Ну нарешті! Справжня піч!"
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTPOKER"
 msgid "Who tends Maman's hearth?"
-msgstr ""
+msgstr "Хто підтримує домашнє вогнище маман?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "Oh, lovely! It is stuffed to the brim!"
-msgstr ""
+msgstr "Як чудово! Вона нафарширована по зав'язку!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Festive tree garnish?"
-msgstr ""
+msgstr "Гарнір до святкової ялинки?"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD1"
@@ -80676,7 +80676,7 @@ msgstr "Від нього віє домашнім затишком."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD10"
 msgid "This is confectionary genius and madness!"
-msgstr ""
+msgstr "Кондитерський витвір генія та безумця!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WINTER_FOOD2"
@@ -80781,12 +80781,12 @@ msgstr "Шишка має зрушити справу з місця."
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "A tidy kitchen makes for a happy chef!"
-msgstr ""
+msgstr "Охайна кухня — запорука щасливого кухаря!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WITCHBROOM.LIVING"
 msgid "A broom with spirit!"
-msgstr ""
+msgstr "Мітла з душею!"
 
 #. STRINGS.CHARACTERS.WARLY.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WARLY.DESCRIBE.WOBSTER_DEN"
@@ -101836,7 +101836,7 @@ msgstr "Нічого. Цікаво, а як би він відреагував �
 #. STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Blast! I shall begin earlier tomorrow night."
-msgstr ""
+msgstr "Прокляття! Завтра ввечері почну раніше."
 
 #. STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.GIVE.WRONGGEM"
@@ -102321,7 +102321,7 @@ msgstr "Суцільні каракулі."
 #. STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "I have a feeling this whirlpool doesn't exist."
-msgstr ""
+msgstr "Щось мені підказує, що цього виру не існує."
 
 #. STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -102486,7 +102486,7 @@ msgstr "Марна трата мого часу. Я вже володію цим
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "Ha! You got your just desserts!"
-msgstr ""
+msgstr "Ха! Тобі дісталось по заслузі!"
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -102516,7 +102516,7 @@ msgstr "Безмежна сила!"
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "I feel a chill in my fingers..."
-msgstr ""
+msgstr "Щось пальці морозом узялися..."
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -102616,7 +102616,7 @@ msgstr "Дивно... що це за магія така?"
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_CAN_ICESKATE"
 msgid "I feel a strange magic, and an inexplicable urge to... skate?"
-msgstr ""
+msgstr "Я відчуваю дивну магію та незбагненне бажання... ковзати на льоду?"
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -102766,7 +102766,7 @@ msgstr "Як прикро. А мені вже починало подобати�
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "That chill is gone."
-msgstr ""
+msgstr "Мороз відступив."
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -103911,17 +103911,17 @@ msgstr "Не знаю, чого я очікував."
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "There's too many of them!"
-msgstr ""
+msgstr "Їх уже й так забагато!"
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "The hum bugs won't go underground. Cowards."
-msgstr ""
+msgstr "Дзвонежуки не літають до підземелля. Боягузи."
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "Oh dear, what now?"
-msgstr ""
+msgstr "Ой леле, що тепер?"
 
 #. STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WAXWELL.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -104621,7 +104621,7 @@ msgstr "Тканина направду «дихає»."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "I'd better not get swatted by accident... or on purpose."
-msgstr ""
+msgstr "Сподіваюсь, мене не приймуть за комаху й не приб'ють випадково... або зумисно."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -107221,7 +107221,7 @@ msgstr "Це була погана собака."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "So annoying."
-msgstr ""
+msgstr "Такі дратівливі."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -108921,7 +108921,7 @@ msgstr "Початковий етап створення демонічного 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.FRANKEN_PIG"
 msgid "It looks even less intelligent than usual."
-msgstr ""
+msgstr "У його очах іще менше розуму, ніж зазвичай."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.FRESHFRUITCREPES"
@@ -109696,7 +109696,7 @@ msgstr "Ну й ну. Невже нам справді треба займати
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "Must I be reminded of them?"
-msgstr ""
+msgstr "Невже я мушу знову про них згадувати?"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -109726,17 +109726,17 @@ msgstr "Чому я чую: «Ніколи більш»?"
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "Some subpar workmanship went into this one. Such atrocious stitching!"
-msgstr ""
+msgstr "Посереднє творіння чиїхось рук. Які жахливі шви!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "The truly frightening thing is that I'm actually participating in this frivolity."
-msgstr ""
+msgstr "От що справді моторошно — так це те, що я й сам беру участь у цих дурощах."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "I suppose I should find someplace to hang it. Preferably out of sight."
-msgstr ""
+msgstr "Гадаю, мені слід підшукати місце, де б її повісити. Бажано подалі від очей."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HAMBAT"
@@ -109886,7 +109886,7 @@ msgstr "Чому від корисних наїдків і питва так і 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "At least I'll be able to share the chill."
-msgstr ""
+msgstr "Принаймні буде з ким розділити холод."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -110186,17 +110186,17 @@ msgstr "Його вміст упадає в сплячку."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "Apparently it needs ice. Shark magic... blah."
-msgstr ""
+msgstr "Вочевидь, вона потребує льоду. Акуляча магія... тьху."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "Not exactly my style, is it?"
-msgstr ""
+msgstr "Не надто в моєму стилі, чи не так?"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESKATER_WFHAT"
 msgid "Cute, but annoyingly so."
-msgstr ""
+msgstr "Мила. Дратівливо мила."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.ICESTAFF"
@@ -110746,7 +110746,7 @@ msgstr "Винятково посередній."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.LEAFPILE"
 msgid "Someone should sweep up around here."
-msgstr ""
+msgstr "Комусь тут не завадило б попідмітати."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.LEAFYMEATBURGER"
@@ -111091,7 +111091,7 @@ msgstr "Вона мені ні про що не розповість."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "There's that giant whirlpool."
-msgstr ""
+msgstr "То ось де той велетенський вир."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MARBLE"
@@ -112261,7 +112261,7 @@ msgstr "Моя роздвоєність."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MUMMY_MERM"
 msgid "How quaint. Is this meant to scare me?"
-msgstr ""
+msgstr "Як вигадливо. Мені вже починати її боятися?"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.MUSHGNOME"
@@ -113771,7 +113771,7 @@ msgstr "Ну... може, лише один шматочок."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PUMPKIN_BOMB"
 msgid "I'd better not find one on my doorstep."
-msgstr ""
+msgstr "Нехай тільки хто спробує підкласти мені її на ґанок."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.PUMPKIN_COOKED"
@@ -114596,7 +114596,7 @@ msgstr "Знищте її!"
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_ADVENT"
 msgid "Bah. Sentimental nonsense."
-msgstr ""
+msgstr "Тьху. Сентиментальні нісенітниці."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.RECORD_BALATRO"
@@ -115571,12 +115571,12 @@ msgstr "Я дещо втратив смак до музики."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "Wilson said WHAT?! Hah!"
-msgstr ""
+msgstr "Вілсон ЩО СКАЗАВ?! Ха-ха!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "Wilson said WHAT?! Hah!"
-msgstr ""
+msgstr "Вілсон ЩО СКАЗАВ?! Ха-ха!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.SISTURN.GENERIC"
@@ -117671,7 +117671,7 @@ msgstr "Що ти тепер замислила, Чарлі?"
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VAMPIRE_BUNNY"
 msgid "He's not pulling off that cape as well as he thinks."
-msgstr ""
+msgstr "Йому той плащ не так личить, як він сам собі гадає."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -119086,47 +119086,47 @@ msgstr "Не найкорисніший винахід, правда ж?"
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "You're on my side now?"
-msgstr ""
+msgstr "Тепер ти на моєму боці?"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Bah! Humbug, indeed!"
-msgstr ""
+msgstr "Ах! Направду дзвонежук!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Say hello to my noisy little friends!"
-msgstr ""
+msgstr "Привітайтеся з моїми маленькими галасливими друзями!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "A little gross, if you ask me."
-msgstr ""
+msgstr "Дещо огидні, як на мене."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "What a pest it was!"
-msgstr ""
+msgstr "Він був тим іще шкідником!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "Of course it won't light down here!"
-msgstr ""
+msgstr "Хто б сумнівався, що в печері вона не засвітиться!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "The night is cursed by this jinxed flame."
-msgstr ""
+msgstr "Це кляте полум'я наслало на ніч біду."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Blast! I shall begin earlier tomorrow night."
-msgstr ""
+msgstr "Прокляття! Завтра ввечері почну раніше."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "I suppose it's missing some cheer. How trite."
-msgstr ""
+msgstr "Мені здається, їй бракує святковості. Як тривіально."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTFUEL"
@@ -119156,17 +119156,17 @@ msgstr "Щось у ній... е-е... Ні, пусте."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTPOKER"
 msgid "This should deliver a good poke!"
-msgstr ""
+msgstr "Тепер моя черга!"
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "Let's see what I pull out of it..."
-msgstr ""
+msgstr "Погляньмо, що я з неї витягну..."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Better on a tree than my foot."
-msgstr ""
+msgstr "Ліпше на дереві, ніж на моїй нозі."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD1"
@@ -119176,7 +119176,7 @@ msgstr "Годі витріщатися на мене, печений недол
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD10"
 msgid "I hate to admit I like it."
-msgstr ""
+msgstr "Не хочеться визнавати, проте він мені до смаку."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WINTER_FOOD2"
@@ -119281,12 +119281,12 @@ msgstr "До огиди святковий."
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "I have better things to do than sweep."
-msgstr ""
+msgstr "Я маю справи важливіші за підмітання."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WITCHBROOM.LIVING"
 msgid "A little magic makes all the difference."
-msgstr ""
+msgstr "Дещиця магії змінює геть усе."
 
 #. STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WAXWELL.DESCRIBE.WOBSTER_DEN"
@@ -121136,7 +121136,7 @@ msgstr "Може, запропонуємо йому щось інше?"
 #. STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Boooo! We have to start earlier tomorrow night."
-msgstr ""
+msgstr "Та ну-у-у-у! Треба буде завтра ввечері раніше почати."
 
 #. STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.GIVE.WRONGGEM"
@@ -121551,7 +121551,7 @@ msgstr "Агов... На мапі немає ніяких «X»!"
 #. STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "We can't follow this map!"
-msgstr ""
+msgstr "Ця мапа нам нічого не показує!"
 
 #. STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WEBBER.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -121721,7 +121721,7 @@ msgstr "Ми це вже знаємо."
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "Not my fault!"
-msgstr ""
+msgstr "Не наша провина!"
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -121751,7 +121751,7 @@ msgstr "З великою силою блискавки приходить і в
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "Brrr... our hands are cold!"
-msgstr ""
+msgstr "Бр-р-р... у нас лапки змерзли!"
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -121846,7 +121846,7 @@ msgstr "Ой... мабуть, нам не дуже й хочеться із не
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_CAN_ICESKATE"
 msgid "Can we go skating now, pleeeease?!"
-msgstr ""
+msgstr "Можна нам покататися, будь ла-а-а-асочка?!"
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -121996,7 +121996,7 @@ msgstr "О-о-х, уже все?"
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "Our hands are warm again!"
-msgstr ""
+msgstr "Нашим лапкам знову тепло!"
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -123116,17 +123116,17 @@ msgstr "Е-ех... Нічого."
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "Aw, no more bugs."
-msgstr ""
+msgstr "Ех, скінчилися жучки."
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "Poor hum bugs are afraid to come down here."
-msgstr ""
+msgstr "Бідолашні дзвонежучки бояться потикатися під землю."
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "Ooooh! Something's coming!"
-msgstr ""
+msgstr "О-о-о-о-о! Щось наближається!"
 
 #. STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WEBBER.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -123826,7 +123826,7 @@ msgstr "У ній наш животик ніби всміхається!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "Heh! We can pretend to be spider food!"
-msgstr ""
+msgstr "Ха! Ми можемо прикинутися поживою для павуків!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -126426,7 +126426,7 @@ msgstr "Ми думали, що тільки в котиків дев'ять ж�
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "Hum bug, hum bug, huuuuuum bug!"
-msgstr ""
+msgstr "Дзвонежук, дзвонежук, дзень-дзелень жук!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -128136,7 +128136,7 @@ msgstr "Потрібно більше кісток!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.FRANKEN_PIG"
 msgid "Mismatched parts brought to life with lightning! Hey wait a minute..."
-msgstr ""
+msgstr "Зліплений із різних частин і оживлений блискавкою! Стривайте, заждіть-но..."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.FRESHFRUITCREPES"
@@ -128911,7 +128911,7 @@ msgstr "О-о-ой. Моторошно. Ходімо прикрашати!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "Better a little one in a tree than a big one on our head."
-msgstr ""
+msgstr "Краще маленький, але на дереві, ніж великий на голові."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -128941,17 +128941,17 @@ msgstr "Якщо почепити її на дерево, то виглядат�
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "We wanna put it on the tree!"
-msgstr ""
+msgstr "Ми хочемо повісити його на дерево!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "It's gonna look real scary on the tree!"
-msgstr ""
+msgstr "На дереві вона матиме дуже лячний вигляд!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "We're gonna hang it up really high!"
-msgstr ""
+msgstr "Ми повісимо його дуже-дуже високо!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HAMBAT"
@@ -129101,7 +129101,7 @@ msgstr "Нам справді варто його пити?"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "Mother made the yummiest eggnog."
-msgstr ""
+msgstr "Мати готувала найсмачніший ґоґель-моґель."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -129401,17 +129401,17 @@ msgstr "Він пухнастий!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "We want frosty tips!"
-msgstr ""
+msgstr "Вона зголодніла за льодом!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "Icy fins!"
-msgstr ""
+msgstr "Крижані плавці!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESKATER_WFHAT"
 msgid "We can be a good elf!"
-msgstr ""
+msgstr "Ми можемо бути добрим ельфом!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.ICESTAFF"
@@ -129961,7 +129961,7 @@ msgstr "Не зовсім так, як готувала мати."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.LEAFPILE"
 msgid "We can help sweep up!"
-msgstr ""
+msgstr "Ми можемо допомогти підмести!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.LEAFYMEATBURGER"
@@ -130306,7 +130306,7 @@ msgstr "На ній нічого немає."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "Now we can find the giant whirlpool! Wheeee!"
-msgstr ""
+msgstr "Тепер ми можемо відшукати велетенський вир! Уі-і-і-і-і!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.MARBLE"
@@ -131476,7 +131476,7 @@ msgstr "Подвійного призначення."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.MUMMY_MERM"
 msgid "They must be covered in booboos!"
-msgstr ""
+msgstr "Мабуть, його хтось дуже сильно подряпав!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.MUSHGNOME"
@@ -132986,7 +132986,7 @@ msgstr "Ми б хотіли великий шматок, будь ласка!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.PUMPKIN_BOMB"
 msgid "What should we explode?"
-msgstr ""
+msgstr "Що б нам підірвати?"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.PUMPKIN_COOKED"
@@ -133811,7 +133811,7 @@ msgstr "Вона дуже заїдає в голові!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_ADVENT"
 msgid "Winter's Feast is finally here!"
-msgstr ""
+msgstr "Зимовий бенкет нарешті настав!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.RECORD_BALATRO"
@@ -134786,12 +134786,12 @@ msgstr "Ти знаєш якихось пісень?"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "It goes ring-a-ling!"
-msgstr ""
+msgstr "Він робить дзень-дзелень!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "It goes ring-a-ling!"
-msgstr ""
+msgstr "Він робить дзень-дзелень!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.SISTURN.GENERIC"
@@ -136886,7 +136886,7 @@ msgstr "Який зачуханий предмет."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.VAMPIRE_BUNNY"
 msgid "Y-you wouldn't like our blood!"
-msgstr ""
+msgstr "Т-тобі не сподобається наша кров!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -138296,47 +138296,47 @@ msgstr "Наскільки сьогодні спекотно, пане Терм�
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "Awww, we're friends!"
-msgstr ""
+msgstr "О-о-ой, ми тепер друзі!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Heh! You naughty bug!"
-msgstr ""
+msgstr "Ха! Неслухняний жук!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Can we take it carolling?"
-msgstr ""
+msgstr "Можна нам співати з ним колядки?"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "We love the sound!"
-msgstr ""
+msgstr "Нам подобається їхній дзеленькіт!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "So that's what was making all that noise!"
-msgstr ""
+msgstr "То ось звідки бралося все те дзеленчання!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "Aw, we can't light the candle down here."
-msgstr ""
+msgstr "Ех, ми не можемо запалити свічку під землею."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "This will be the funnest night ever!"
-msgstr ""
+msgstr "Це буде найвеселіша ніч у нашому житті!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Boooo! We have to start earlier tomorrow night."
-msgstr ""
+msgstr "Та ну-у-у-у! Треба буде завтра ввечері раніше почати."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "We can cheer it up!"
-msgstr ""
+msgstr "Ми можемо підняти їй дух!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTFUEL"
@@ -138366,17 +138366,17 @@ msgstr "Ти ба, яка величезна піч!"
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTPOKER"
 msgid "Mom never let me play near the fireplace."
-msgstr ""
+msgstr "Мама ніколи не дозволяла мені гратися біля коминка."
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "We just love surprises!"
-msgstr ""
+msgstr "Ми обожнюємо сюрпризи!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Looks real nice on a tree!"
-msgstr ""
+msgstr "Матиме гарненький вигляд на дереві!"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD1"
@@ -138386,7 +138386,7 @@ msgstr "Я не буду його їсти. Він тепер наш друг."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD10"
 msgid "Orange?"
-msgstr ""
+msgstr "Апельсин?"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WINTER_FOOD2"
@@ -138491,12 +138491,12 @@ msgstr "Просто нудний горщик без дерева."
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "Aw, we have to do chores?"
-msgstr ""
+msgstr "Ех, нам слід попідмітати?"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WITCHBROOM.LIVING"
 msgid "Is it a magic broom?"
-msgstr ""
+msgstr "А ця мітла чарівна?"
 
 #. STRINGS.CHARACTERS.WEBBER.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WEBBER.DESCRIBE.WOBSTER_DEN"
@@ -140326,7 +140326,7 @@ msgstr "Він відмовився від мого подарунка..."
 #. STRINGS.CHARACTERS.WENDY.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WENDY.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "What a pity. Let's start earlier tomorrow evening."
-msgstr ""
+msgstr "Яка прикрість. Розпочнімо раніше завтра ввечері."
 
 #. STRINGS.CHARACTERS.WENDY.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WENDY.ACTIONFAIL.GIVE.WRONGGEM"
@@ -140736,7 +140736,7 @@ msgstr "На цій мапі немає міток... Який жорстоки�
 #. STRINGS.CHARACTERS.WENDY.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WENDY.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "This map is not helpful."
-msgstr ""
+msgstr "Мапа не допомагає."
 
 #. STRINGS.CHARACTERS.WENDY.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WENDY.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -140931,7 +140931,7 @@ msgstr "Ти мені вже це показував."
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "It's karma."
-msgstr ""
+msgstr "Це карма."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -140961,7 +140961,7 @@ msgstr "Мене переповнює сила!"
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "I feel the frost at my fingertips."
-msgstr ""
+msgstr "Я відчуваю мороз на кінчиках пальців."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -141056,7 +141056,7 @@ msgstr "Ні... схоже, мені так просто від неї не ві
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_CAN_ICESKATE"
 msgid "Shall we go for a skate, Abigail?"
-msgstr ""
+msgstr "Ходімо ковзати на льоду, Абіґейл?"
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -141206,7 +141206,7 @@ msgstr "Шторм минув."
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "My hands are warm again, unlike my heart."
-msgstr ""
+msgstr "Мої руки знову теплі, чого не скажеш про серце."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -142371,17 +142371,17 @@ msgstr "Лише пустка."
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "There are no more coming."
-msgstr ""
+msgstr "Більше вже не з'явиться."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "It seems the hum bugs stay out of the caves."
-msgstr ""
+msgstr "Схоже, дзвонежуки тримаються подалі від печер."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "I find that jingling quite unsettling."
-msgstr ""
+msgstr "Мені від цього брязкоту якось тривожно на душі."
 
 #. STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WENDY.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -143076,7 +143076,7 @@ msgstr "Цей драний плащ стане моїм захистком аб
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "It's actually rather cute."
-msgstr ""
+msgstr "Вона справді мила."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -145676,7 +145676,7 @@ msgstr "Чому саме він зміг повернутися? Це несп�
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "Their final notes were quite beautiful."
-msgstr ""
+msgstr "Їхні останні ноти були доволі прекрасні."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -147376,7 +147376,7 @@ msgstr "Ми маємо знайти більше частин."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.FRANKEN_PIG"
 msgid "Who is the true monster, you or your creator?"
-msgstr ""
+msgstr "То хто ж справжній монстр: ти чи твій творець?"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.FRESHFRUITCREPES"
@@ -148151,7 +148151,7 @@ msgstr "Вона нагадує мені Абіґейл. Повішу десь."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "A grim souvenir from the dark tunnels below."
-msgstr ""
+msgstr "Похмурий сувенір із темних підземних тунелів."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -148181,17 +148181,17 @@ msgstr "Ворони на деревах — це душі, що застряг�
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "I like watching it dangle helplessly."
-msgstr ""
+msgstr "Мені до душі споглядати, як він безпорадно теліпається."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "Hang it from the highest tree."
-msgstr ""
+msgstr "Повішу її на найвищому дереві."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "I will find a barren branch to leave it on."
-msgstr ""
+msgstr "Підшукаю голу гілку й полишу його там."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HAMBAT"
@@ -148341,7 +148341,7 @@ msgstr "Від цього чаю я житиму довше. Е-е-ех."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "It's no colder than what I feel inside."
-msgstr ""
+msgstr "Він не холодніший від того, що я відчуваю всередині."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -148641,17 +148641,17 @@ msgstr "Ніщо не в змозі заморозити жахи цього с�
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "Those tips would look better frosted."
-msgstr ""
+msgstr "Ліпше мені підшукати для неї льоду."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "I'm glad it isn't made from actual shark."
-msgstr ""
+msgstr "Мене тішить, що вона не зі справжньої акули."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESKATER_WFHAT"
 msgid "How delightfully silly. Abi would love it."
-msgstr ""
+msgstr "Яка кумедненька. Вона б сподобалася Абі."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.ICESTAFF"
@@ -149201,7 +149201,7 @@ msgstr "Він не схожий на жоден холодець, який я �
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.LEAFPILE"
 msgid "We are all just leaves on a tree waiting to fall."
-msgstr ""
+msgstr "Усі ми — лише листя на дереві, приречене опасти."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.LEAFYMEATBURGER"
@@ -149546,7 +149546,7 @@ msgstr "Нині порожня, як Абіґейл."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "Hm, a giant, deadly whirlpool... How inviting."
-msgstr ""
+msgstr "Гм, велетенський, смертельний вир... Як заманливо."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.MARBLE"
@@ -150716,7 +150716,7 @@ msgstr "Предмет, що має декілька застосувань."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.MUMMY_MERM"
 msgid "The undead are cursed to wander for all eternity..."
-msgstr ""
+msgstr "Мерці, що приречені блукати вічність..."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.MUSHGNOME"
@@ -152226,7 +152226,7 @@ msgstr "Чи достатньо він солодкий, щоб я забула 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.PUMPKIN_BOMB"
 msgid "Better to explode than simply rot away, I suppose."
-msgstr ""
+msgstr "Гадаю, ліпше вибухнути, ніж просто собі гнисти."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.PUMPKIN_COOKED"
@@ -153051,7 +153051,7 @@ msgstr "Мені було цікаво, чи почую я цю пісню зн�
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_ADVENT"
 msgid "My heart... feels so warm... perhaps I'm ill?"
-msgstr ""
+msgstr "Моє серце... сповнюється теплом... може, я занедужала?"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.RECORD_BALATRO"
@@ -154026,12 +154026,12 @@ msgstr "Абіґейл, ти пам'ятаєш, як збирала мушлі �
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "It makes a lovely sound."
-msgstr ""
+msgstr "Він приємно дзеленчить."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "It makes a lovely sound."
-msgstr ""
+msgstr "Він приємно дзеленчить."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.SISTURN.GENERIC"
@@ -156126,7 +156126,7 @@ msgstr "Ще не завершено, як життя."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.VAMPIRE_BUNNY"
 msgid "I'm afraid you would find my blood quite cold and bitter."
-msgstr ""
+msgstr "Боюся, моя кров здасться тобі доволі холодною та гіркою."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -157536,47 +157536,47 @@ msgstr "Чому в мене таке відчуття, що він вимірю
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "You're not so bad after all."
-msgstr ""
+msgstr "Зрештою, ти не такий уже й поганий."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Do your worst. Life has already put out my flame."
-msgstr ""
+msgstr "Твої зусилля марні. Життя вже давно загасило полум'я моєї душі."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Those bugs prove to be quite loyal."
-msgstr ""
+msgstr "Ці комашки виявилися доволі відданими."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "How pretty."
-msgstr ""
+msgstr "Яка краса."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "May it rest in peace... and quiet."
-msgstr ""
+msgstr "Нехай спочиває в мирі... та тиші."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "How fitting. The candle won't light down here."
-msgstr ""
+msgstr "Як доречно. Свічку не запалити під землею."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "This will be quite the evening, Abigail."
-msgstr ""
+msgstr "Нас очікує доволі цікавий вечір, Абіґейл."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "What a pity. Let's start earlier tomorrow evening."
-msgstr ""
+msgstr "Яка прикрість. Розпочнімо раніше завтра ввечері."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "I too lack the cheer that makes one shine so bright."
-msgstr ""
+msgstr "Мені теж бракує святкового настрою, що змушує сяяти яскраво."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTFUEL"
@@ -157606,17 +157606,17 @@ msgstr "Місце для приготування мертвечини."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTPOKER"
 msgid "Remember when Father let us light the fire, Abi?"
-msgstr ""
+msgstr "Пам'ятаєш, Абі, як батько дозволив нам розпалити полум'я?"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "Shall we see what's inside, Abi?"
-msgstr ""
+msgstr "Погляньмо, що всередині, Абі?"
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "This stocking needn't come in a pair."
-msgstr ""
+msgstr "Цій панчосі не обов'язково мати пару."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD1"
@@ -157626,7 +157626,7 @@ msgstr "Я з'їм тебе."
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD10"
 msgid "I never thought I'd enjoy this combination."
-msgstr ""
+msgstr "Ніколи б не подумала, що мені буде до душі таке поєднання."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WINTER_FOOD2"
@@ -157731,12 +157731,12 @@ msgstr "Ми можемо посадити дерево Зимового бен�
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "If only grief could be swept away."
-msgstr ""
+msgstr "Якби ж то скорботу можна було змести."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WITCHBROOM.LIVING"
 msgid "It seems even a broom can be haunted."
-msgstr ""
+msgstr "Схоже, навіть у мітлу може щось уселитися."
 
 #. STRINGS.CHARACTERS.WENDY.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WENDY.DESCRIBE.WOBSTER_DEN"
@@ -159566,7 +159566,7 @@ msgstr "Можливо, мені варто спробувати щось інш
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Unfortunately there is not enough time tonight. I must start earlier tomorrow evening."
-msgstr ""
+msgstr "На жаль, сьогоднішня ніч уже себе вичерпала. Завтра ввечері слід буде почати раніше."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.GIVE.WRONGGEM"
@@ -160051,7 +160051,7 @@ msgstr "Схоже, примати знехтували можливістю п�
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "Hm, this map is utterly useless."
-msgstr ""
+msgstr "Гм, від цієї мапи жодної користі."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -160216,7 +160216,7 @@ msgstr "Дане знання мені вже відоме."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "This armor retaliates with a rather unpleasant resonance."
-msgstr ""
+msgstr "Від удару даний обладунок видає доволі неприємний резонанс."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -160246,7 +160246,7 @@ msgstr "Здається, я стала електропровідною!"
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "Ah yes, my hands are imbued with an impartable chill."
-msgstr ""
+msgstr "Ах, мої руки пройняла невимовна холоднеча."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -160346,7 +160346,7 @@ msgstr "Здається, її так просто не викинеш..."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_CAN_ICESKATE"
 msgid "A curious enchantment is at work, accompanied by a sudden compulsion to skate."
-msgstr ""
+msgstr "Мене огортають дивовижні чари, і раптом непереборно тягне покататись на ковзанах."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -160496,7 +160496,7 @@ msgstr "Все повернулось до звичного стану рече�
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "Hm. The chill has worn off."
-msgstr ""
+msgstr "Гм. Холоднеча відступила."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -161616,17 +161616,17 @@ msgstr "Ой леле... Мабуть, мені варто протерти ок
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "I'm afraid no more bugs will be coming."
-msgstr ""
+msgstr "Боюсь, жодної комахи більше не з'явиться."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "The hum bug is a surface-dwelling species."
-msgstr ""
+msgstr "Дзвонежук — це вид, що мешкає виключно на поверхні."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "Whatever is jingling seems rather drawn to our candle."
-msgstr ""
+msgstr "Схоже, наша свічка неабияк принаджує все, що здатне дзеленчати."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -162326,7 +162326,7 @@ msgstr "Броня, яка захистить від метафізичної ш
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "Harness the protective and resonant properties of a seasonal pest."
-msgstr ""
+msgstr "Вона увібрала в себе захисні й резонансні властивості святкового шкідника."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -164926,7 +164926,7 @@ msgstr "Існує ще багато всього, чого я не знаю п�
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "These noisy little creatures have proven to be dependable allies."
-msgstr ""
+msgstr "Ці малі гамірливі створіння проявили себе надійними союзниками."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -166626,7 +166626,7 @@ msgstr "Скелет іще не зібрано до кінця. Йому бра
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.FRANKEN_PIG"
 msgid "Clearly the work of a mind that is equal parts brilliant and depraved."
-msgstr ""
+msgstr "Безперечно, він є витвором геніального і водночас збоченого розуму."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.FRESHFRUITCREPES"
@@ -167401,12 +167401,12 @@ msgstr "Декоративний полтергейст має десь висі
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "A fine bit of ornamentation for the tree."
-msgstr ""
+msgstr "Чудова оздоба для дерева."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_2"
 msgid "A flourish of flying mammal."
-msgstr "Прикраса у вигляді летючого ссавця."
+msgstr "Оздоба у вигляді летючого ссавця."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_3
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_3"
@@ -167431,17 +167431,17 @@ msgstr "Corvus матиме кращий вигляд на дереві."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "This porcine ornament should be affixed to a tree."
-msgstr ""
+msgstr "Дану прикрасу у вигляді свині слід повісити на дереві."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "Our young merm friend seemed rather keen on hanging this one herself."
-msgstr ""
+msgstr "Наша юна подруга-мермида виявляє неабияке бажання повісити її власноруч."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "It will go nicely with the seasonal decor."
-msgstr ""
+msgstr "Вона чудово пасуватиме до інших святкових прикрас."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HAMBAT"
@@ -167591,7 +167591,7 @@ msgstr "Життєдайний напій."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "A suitably balanced concoction of merriment and frost!"
-msgstr ""
+msgstr "Бездоганно збалансоване поєднання святкових веселощів та морозу!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -167891,17 +167891,17 @@ msgstr "Ідеально ізольований."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "The ice must be replenished for the cap to function."
-msgstr ""
+msgstr "Шапка потребує льоду для функціонування."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "Interestingly, this cap does not contain any shark."
-msgstr ""
+msgstr "Як не дивно, дана шапка не зроблена з акули."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESKATER_WFHAT"
 msgid "Some enchantment has clearly been worked into this elfish hat."
-msgstr ""
+msgstr "Дану ельфійську шапку, безперечно, зачаровано."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.ICESTAFF"
@@ -168451,7 +168451,7 @@ msgstr "Який незвичайний аромат!"
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.LEAFPILE"
 msgid "Trees shed leaves to conserve energy for the winter season."
-msgstr ""
+msgstr "Дерева скидають листя задля збереження енергії для зимової пори року."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.LEAFYMEATBURGER"
@@ -168796,7 +168796,7 @@ msgstr "Потенціал порожньої сторінки іноді мож
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "A map detailing a route to a dangerous giant whirlpool."
-msgstr ""
+msgstr "На мапі докладно позначено маршрут до згубного велетенського виру."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MARBLE"
@@ -169966,7 +169966,7 @@ msgstr "Доволі практичне знаряддя. Вміщує в соб
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MUMMY_MERM"
 msgid "I didn't realize merms practiced mummification rituals."
-msgstr ""
+msgstr "Я й подумати не могла, що мерми практикували ритуали муміфікації."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.MUSHGNOME"
@@ -171476,7 +171476,7 @@ msgstr "Мабуть, якщо тільки один шматочок..."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PUMPKIN_BOMB"
 msgid "I daresay this year's pranks will be quite the sensation."
-msgstr ""
+msgstr "Насмілюсь припустити, що цьогорічні пустощі нароблять чимало галасу."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.PUMPKIN_COOKED"
@@ -172301,7 +172301,7 @@ msgstr "Можна помітити, що вона стає трішечки р�
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_ADVENT"
 msgid "An appropriately seasonal choice."
-msgstr ""
+msgstr "Цілком доречний вибір для свята."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.RECORD_BALATRO"
@@ -173276,12 +173276,12 @@ msgstr "Цить!"
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "It greets passerby with a delightful chime."
-msgstr ""
+msgstr "Він вітає перехожих чарівливим дзенькотом."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "It greets passerby with a delightful chime."
-msgstr ""
+msgstr "Він вітає перехожих чарівливим дзенькотом."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.SISTURN.GENERIC"
@@ -175376,7 +175376,7 @@ msgstr "У стадії активної розробки."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VAMPIRE_BUNNY"
 msgid "A hematophagous lagomorph? How odd!"
-msgstr ""
+msgstr "Зайцеподібний гематофаг? Дивина та й годі!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -176786,47 +176786,47 @@ msgstr "Сім разів відміряй — один раз відріж."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "These bugs have been domesticated."
-msgstr ""
+msgstr "Ці комахи приручені."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "It is attempting to put out the candle flame!"
-msgstr ""
+msgstr "Він намагається загасити полум'я свічки!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "These bells summon the bugs to your aid."
-msgstr ""
+msgstr "Дзвіночки прикличуть комах на допомогу."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "A chiming delight for my favorite season!"
-msgstr ""
+msgstr "Відрадний дзвін для моєї улюбленої пори року!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "This bio-metallic plating produces the insects distinctive resonant tones."
-msgstr ""
+msgstr "Саме завдяки цим біометалевим пластинам комахи видають характерні резонансні звуки."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "The conditions down here are unsuitable for this candle to be lit."
-msgstr ""
+msgstr "Умови під землею не є сприятливими, щоби запалити свічку."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "This candle shall preside over our evening festivities."
-msgstr ""
+msgstr "Дана свічка стане осередком нашого вечірнього святкування."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Unfortunately there is not enough time tonight. I must start earlier tomorrow evening."
-msgstr ""
+msgstr "На жаль, сьогоднішня ніч уже себе вичерпала. Завтра ввечері слід буде почати раніше."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "The candle lacks a certain cheer."
-msgstr ""
+msgstr "Даній свічці бракує певної святковості."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTFUEL"
@@ -176856,17 +176856,17 @@ msgstr "На якому паливі вона працює?"
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTPOKER"
 msgid "I hope the children won't be waving this around!"
-msgstr ""
+msgstr "Маю сподівання, діти не стануть нею розмахувати!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "A surprise is not necessarily a good surprise..."
-msgstr ""
+msgstr "Не всі сюрпризи обов'язково бувають приємними..."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Rather lovely midwinter tree decoration."
-msgstr ""
+msgstr "Доволі чарівна прикраса для святкового дерева."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD1"
@@ -176876,7 +176876,7 @@ msgstr "Яка чудова маленька особистість."
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD10"
 msgid "It's almost too exciting for me... almost."
-msgstr ""
+msgstr "Мені майже не терпиться його скуштувати... майже."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WINTER_FOOD2"
@@ -176981,12 +176981,12 @@ msgstr "Нумо виростимо годяще дерево, гаразд?"
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "A classic tool of domestic labor."
-msgstr ""
+msgstr "Класичне знаряддя для хатніх справ."
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WITCHBROOM.LIVING"
 msgid "So the old tales were not entirely fanciful!"
-msgstr ""
+msgstr "Отже, старі казки виявились не зовсім вигадкою!"
 
 #. STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WICKERBOTTOM.DESCRIBE.WOBSTER_DEN"
@@ -294371,7 +294371,7 @@ msgstr "Бу-уль. Треба щось інше дати."
 #. STRINGS.CHARACTERS.WURT.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WURT.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "Too late tonight! Try tomorrow more early night."
-msgstr ""
+msgstr "Уже пізно сьогодні! Треба завтра раніше вночі."
 
 #. STRINGS.CHARACTERS.WURT.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WURT.ACTIONFAIL.GIVE.WRONGGEM"
@@ -294781,7 +294781,7 @@ msgstr "Гр-р-р... не можу читати карлючки мавпи."
 #. STRINGS.CHARACTERS.WURT.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WURT.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "Map confused. Florp."
-msgstr ""
+msgstr "Не розумію мапа. Блоб."
 
 #. STRINGS.CHARACTERS.WURT.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WURT.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -294946,7 +294946,7 @@ msgstr "Уже бачила ці картинки."
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "Florp! Take that!"
-msgstr ""
+msgstr "Блоб! Отримуй!"
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -294976,7 +294976,7 @@ msgstr "Дз-з-з!!"
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "Claws... cold?"
-msgstr ""
+msgstr "Лапи... холодні?"
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -295086,7 +295086,7 @@ msgstr "Нащо викидати?! Гарненьке!"
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_CAN_ICESKATE"
 msgid "Want to go skating. Now! Florp."
-msgstr ""
+msgstr "Хочу кататися. Зараз! Блоб."
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -295236,7 +295236,7 @@ msgstr "Та ну-у-у-у-у-у..."
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "Claws warm."
-msgstr ""
+msgstr "Лапи теплі."
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -296456,17 +296456,17 @@ msgstr "Бу-уль... треба починати знову."
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "Glorph! Too much bugs!"
-msgstr ""
+msgstr "Буль! Забагато жуків!"
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "Bell bugs don't like caves."
-msgstr ""
+msgstr "Дзень-дзелень жучки не любити печери."
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "What that?"
-msgstr ""
+msgstr "Що це?"
 
 #. STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WURT.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -297166,7 +297166,7 @@ msgstr "Страшний одяг..."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "Me be the biggest bell bug!"
-msgstr ""
+msgstr "Я буду найбільша дзень-дзелень жук!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -299766,7 +299766,7 @@ msgstr "Бідний песик. Не такий поганий."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "Quiet bugs."
-msgstr ""
+msgstr "Тихі жуки."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -301476,7 +301476,7 @@ msgstr "Треба ще страшні кістки."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.FRANKEN_PIG"
 msgid "Glorph. Didn't think Pigman could get uglier."
-msgstr ""
+msgstr "Бу-уль. Не думала, що свинюка може бути ще гидкіший."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.FRESHFRUITCREPES"
@@ -302251,7 +302251,7 @@ msgstr "Бу-у! Хі-хі."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "Bad doggy stay on tree!"
-msgstr ""
+msgstr "Поганий песик буде на дереві!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -302281,17 +302281,17 @@ msgstr "Гарненька птаха."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "Glurgh. Why we need this one?"
-msgstr ""
+msgstr "Бу-лю-лю. Нащо нам цей?"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "Mine!! Me put on tree!"
-msgstr ""
+msgstr "Моє! Я вішати на дерево!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "Bitey Bunnyman for tree."
-msgstr ""
+msgstr "Кусь-кусь зайчик для дерева."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HAMBAT"
@@ -302441,7 +302441,7 @@ msgstr "Корисне, але смак поганий. Блоб."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "Mmm, nice and cold."
-msgstr ""
+msgstr "М-м-м, смачне та холодне."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -302756,17 +302756,17 @@ msgstr "Пухнастий мішок!"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "Need ice!"
-msgstr ""
+msgstr "Треба лід!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "Me be bad fishie too!"
-msgstr ""
+msgstr "Я теж буду погана рибка!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ICESKATER_WFHAT"
 msgid "Me best elf!"
-msgstr ""
+msgstr "Я найкраща ельф!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.ICESTAFF"
@@ -303316,7 +303316,7 @@ msgstr "Ні-ні."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.LEAFPILE"
 msgid "Me best sweeper! Flort!"
-msgstr ""
+msgstr "Я найкраще мести! Блоб!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.LEAFYMEATBURGER"
@@ -303661,7 +303661,7 @@ msgstr "А де картинки?"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "Me know where big bad whirlpool! Florp!"
-msgstr ""
+msgstr "Я знати, де великий поганий вир! Блоб!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.MARBLE"
@@ -304831,7 +304831,7 @@ msgstr "Дуже розумно, блоб."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.MUMMY_MERM"
 msgid "Mermfolk come back from dead!"
-msgstr ""
+msgstr "Мерма знову бути живий!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.MUSHGNOME"
@@ -306341,7 +306341,7 @@ msgstr "М-м-м-м-м-м-м-м-м-м!"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.PUMPKIN_BOMB"
 msgid "Hee-hee, surprise for Pigman."
-msgstr ""
+msgstr "Хі-хі, сюрприз для свинюка."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.PUMPKIN_COOKED"
@@ -307171,7 +307171,7 @@ msgstr "Знову."
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_ADVENT"
 msgid "It present time now?"
-msgstr ""
+msgstr "Уже час дарунків?"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.RECORD_BALATRO"
@@ -308146,12 +308146,12 @@ msgstr "Там усередині якийсь жук?"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "It ring for me!"
-msgstr ""
+msgstr "Дзень-дзелень для мене!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "It ring for me!"
-msgstr ""
+msgstr "Дзень-дзелень для мене!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.SISTURN.GENERIC"
@@ -310246,7 +310246,7 @@ msgstr "Що це?"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.VAMPIRE_BUNNY"
 msgid "Flort! No bite allowed!"
-msgstr ""
+msgstr "Блоб! Не можна кусатися!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -311656,47 +311656,47 @@ msgstr "Безлусковим це треба, щоб знати, коли те
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "Nice bug, nice bug!"
-msgstr ""
+msgstr "Гарний жук, хороший жук!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "Stop it, bad bug!"
-msgstr ""
+msgstr "Годі, поганий жук!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "Me ring it! Me best ringer!"
-msgstr ""
+msgstr "Я робити дзень-дзелень! Я найкраща дзінь-дзінь!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "Sounds nice."
-msgstr ""
+msgstr "Гарний звук."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "Noisy bell wing."
-msgstr ""
+msgstr "Крило робити гучний дзінь-дзінь."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "Grr... Candle no work down here."
-msgstr ""
+msgstr "Гр-р... Свічка не горіти тут унизу."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "Light for night game!"
-msgstr ""
+msgstr "Вогник для нічний гра!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "Too late tonight! Try tomorrow more early night."
-msgstr ""
+msgstr "Уже пізно сьогодні! Треба завтра раніше вночі."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "Florp! Where cheer?"
-msgstr ""
+msgstr "Блоб! Де свято?"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTFUEL"
@@ -311726,17 +311726,17 @@ msgstr "Велика вогняна штука!"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTPOKER"
 msgid "Hee-hee! Pokey pokey!"
-msgstr ""
+msgstr "Хі-хі! Тиць-тиць!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "My stuff!"
-msgstr ""
+msgstr "Моє!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "Where other sock?"
-msgstr ""
+msgstr "Де інший шкарпетка?"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD1"
@@ -311746,7 +311746,7 @@ msgstr "М-М-М-М, але що це таке?"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD10"
 msgid "Juicy and sweet!"
-msgstr ""
+msgstr "Багато-багато сік та солодке!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WINTER_FOOD2"
@@ -311851,12 +311851,12 @@ msgstr "Треба знайти шишка!"
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "Sweep, sweep! No more dirties!"
-msgstr ""
+msgstr "Мети, мети! Бруднульки, па-па!"
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WITCHBROOM.LIVING"
 msgid "Huh? Weird broom."
-msgstr ""
+msgstr "Га? Дивний мітла."
 
 #. STRINGS.CHARACTERS.WURT.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WURT.DESCRIBE.WOBSTER_DEN"
@@ -313721,7 +313721,7 @@ msgstr "НЕКОРЕКТНИЙ РЕСУРС ДЛЯ ВВЕДЕННЯ. ПОТРЕ�
 #. STRINGS.CHARACTERS.WX78.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME
 msgctxt "STRINGS.CHARACTERS.WX78.ACTIONFAIL.GIVE.WINTERSFEASTCANDLE_NOTIME"
 msgid "INSUFFICIENT TIME. WILL INITIATE EARLIER TOMORROW NIGHT"
-msgstr ""
+msgstr "НЕДОСТАТНЬО ЧАСУ. ЗАПУСК ВІДБУДЕТЬСЯ РАНІШЕ ЗАВТРА ВВЕЧЕРІ"
 
 #. STRINGS.CHARACTERS.WX78.ACTIONFAIL.GIVE.WRONGGEM
 msgctxt "STRINGS.CHARACTERS.WX78.ACTIONFAIL.GIVE.WRONGGEM"
@@ -314176,7 +314176,7 @@ msgstr "НЕДОСТАТНЬО ДАНИХ. НІКЧЕМНА РІЧ"
 #. STRINGS.CHARACTERS.WX78.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND
 msgctxt "STRINGS.CHARACTERS.WX78.ACTIONFAIL.TEACH.WHIRLPOOL_NOT_FOUND"
 msgid "ROUTING ERROR"
-msgstr ""
+msgstr "ПОМИЛКА МАРШРУТИЗАЦІЇ"
 
 #. STRINGS.CHARACTERS.WX78.ACTIONFAIL.TEACH.WRONGWORLD
 msgctxt "STRINGS.CHARACTERS.WX78.ACTIONFAIL.TEACH.WRONGWORLD"
@@ -314351,7 +314351,7 @@ msgstr "ПОМИЛКА: СХЕМИ ВЖЕ НАЯВНІ В БАНКУ ДАНИХ"
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_ARMOR_WINTERSFEASTBUG_RUNG"
 msgid "ENJOY MY SONIC COUNTERMEASURE!"
-msgstr ""
+msgstr "СКУШТУЙ-НО МОЮ АКУСТИЧНУ ПРОТИДІЮ!"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_ATRIUM_DESTABILIZING.1
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_ATRIUM_DESTABILIZING.1"
@@ -314381,7 +314381,7 @@ msgstr "ТРИВАЄ ПЕРЕВАНТАЖЕННЯ ЕЛЕКТРИЧНИХ ЛАН�
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_ATTACH_BUFF_FREEZEATTACK"
 msgid "TARGET FREEZING SYSTEM ONLINE"
-msgstr ""
+msgstr "СИСТЕМА ЗАМОРОЖУВАННЯ ЦІЛІ АКТИВОВАНА"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_ATTACH_BUFF_MOISTUREIMMUNITY"
@@ -314476,7 +314476,7 @@ msgstr "ВІДЧЕПИСЯ! ВІДЧЕПИСЯ!!"
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_CAN_ICESKATE
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_CAN_ICESKATE"
 msgid "SKATING PROTOCOL ACTIVATED"
-msgstr ""
+msgstr "АКТИВОВАНО ПРОТОКОЛ КОВЗАННЯ"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_CARRAT_ERROR_FELL_ASLEEP"
@@ -314631,7 +314631,7 @@ msgstr "РІВЕНЬ ПОТУЖНОСТІ НОРМАЛІЗОВАНО"
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_DETACH_BUFF_FREEZEATTACK
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_DETACH_BUFF_FREEZEATTACK"
 msgid "TARGET FREEZING SYSTEM OFFLINE"
-msgstr ""
+msgstr "СИСТЕМА ЗАМОРОЖУВАННЯ ЦІЛІ ДЕАКТИВОВАНА"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_DETACH_BUFF_MOISTUREIMMUNITY"
@@ -315781,17 +315781,17 @@ msgstr "НАСТУПНОГО РАЗУ ВИЙДЕ КРАЩЕ, БРАТЕ"
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_TOOMANYBUGS"
 msgid "MAXIMUM BUG LIMIT REACHED"
-msgstr ""
+msgstr "ДОСЯГНУТО МАКСИМАЛЬНОЇ КІЛЬКОСТІ ЖУКІВ"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTBUG_BUGBELL_UNDERGROUND"
 msgid "CAVE ACCESS DENIED TO COWARDLY HUM BUGS"
-msgstr ""
+msgstr "БОЯЗКИМ ДЗВОНЕЖУКАМ У ДОСТУПІ ДО ПЕЧЕР ВІДМОВЛЕНО"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERSFEASTCANDLE_EVENT_BEGIN"
 msgid "HOSTILES INCOMING"
-msgstr ""
+msgstr "НАБЛИЖАЄТЬСЯ ПРОТИВНИК"
 
 #. STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERS_FEAST_BUFF
 msgctxt "STRINGS.CHARACTERS.WX78.ANNOUNCE_WINTERS_FEAST_BUFF"
@@ -316526,7 +316526,7 @@ msgstr "ЗАЛІЗНІ ЛАНЦЮГИ ЇЙ ЛИЧАТЬ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ARMOR_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ARMOR_WINTERSFEASTBUG"
 msgid "THANKS FOR THE EXOSKELETON, FILTHY NOISY ORGANIC"
-msgstr ""
+msgstr "ДЯКУЮ ЗА ЕКЗОСКЕЛЕТ, БРИДКА ГАЛАСЛИВА ОРГАНІКО"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ARMOR_YOTH_KNIGHT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ARMOR_YOTH_KNIGHT"
@@ -319126,7 +319126,7 @@ msgstr "ЛЕГКА ПЕРЕМОГА. ДЛЯ МЕНЕ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.CHESSPIECE_WINTERSFEASTBUG"
 msgid "I ENJOYED SILENCING THEM"
-msgstr ""
+msgstr "МЕНІ БУЛО ДО ВПОДОБИ ПРИМУШУВАТИ ЇХ ЗАМОВКАТИ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.CHESSPIECE_WORMBOSS
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.CHESSPIECE_WORMBOSS"
@@ -319986,7 +319986,7 @@ msgstr "ХА-ХА, М'ЯСНИЙ! ЦЕ ЖАХЛИВЕ ОБЛИЧЧЯ НАГАД�
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.DRAGONFLYFURNACE.HIGH
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.DRAGONFLYFURNACE.HIGH"
 msgid "DO YOUR WORST. I AM INCAPABLE OF SWEATING"
-msgstr "ЖАР НА ВСЮ КОТУШКУ. Я НЕ МОЖУ ПОТІТИ"
+msgstr "ЖАР НА ВСЮ КОТУШКУ. Я НЕ МОЖУ ПІТНІТИ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.DRAGONFLYFURNACE.NORMAL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.DRAGONFLYFURNACE.NORMAL"
@@ -320826,7 +320826,7 @@ msgstr "ПОТРІБНА ДОДАТКОВА ЗБІРКА"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.FRANKEN_PIG
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.FRANKEN_PIG"
 msgid "A DISGUSTING CONFIGURATION OF SPARE PARTS"
-msgstr ""
+msgstr "БРИДКА КОНФІГУРАЦІЯ ЗАПАСНИХ ЧАСТИН"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.FRESHFRUITCREPES
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.FRESHFRUITCREPES"
@@ -321601,7 +321601,7 @@ msgstr "ПОМИЛКА: НЕ ФУНКЦІОНУЄ В КИШЕНІ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_10
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_10"
 msgid "PLEASINGLY ARTIFICIAL"
-msgstr ""
+msgstr "МЕНІ ДО ВПОДОБИ ЇЇ ШТУЧНІСТЬ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_2
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_2"
@@ -321631,17 +321631,17 @@ msgstr "БЕЗМ'ЯСИЙ М'ЯСОТІЛИЙ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_7
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_7"
 msgid "IT BELONGS ON THE AWFUL TREE"
-msgstr ""
+msgstr "ЙОМУ МІСЦЕ НА МЕРЗЕННОМУ ДЕРЕВІ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_8
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_8"
 msgid "TREE ATTACHMENT"
-msgstr ""
+msgstr "КРІПИТЬСЯ ДО ДЕРЕВА"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_9
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HALLOWEEN_ORNAMENT_9"
 msgid "SUPPOSEDLY THIS WILL INDUCE FEAR IN ORGANICS"
-msgstr ""
+msgstr "ЙМОВІРНО, ВОНА ВІДЛЯКУВАТИМЕ ІНШУ ОРГАНІКУ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HAMBAT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HAMBAT"
@@ -321791,7 +321791,7 @@ msgstr "МИТТЄВИЙ РЕМОНТ АПАРАТНОГО ЗАБЕЗПЕЧЕН�
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HERMITCRABTEA_WINTERSFEAST
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HERMITCRABTEA_WINTERSFEAST"
 msgid "WHY IS IT SO CHEERFUL?"
-msgstr ""
+msgstr "ЧОМУ ВІН ТАКИЙ СВЯТКОВИЙ?"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.HERMITCRAB_LIGHTPOST.ABANDONED"
@@ -322091,17 +322091,17 @@ msgstr "ТЕМПЕРАТУРА ВСЕРЕДИНІ СТАБІЛЬНА"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATERHAT.BROKEN
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATERHAT.BROKEN"
 msgid "COOLANT REQUIRED"
-msgstr ""
+msgstr "ПОТРІБЕН ОХОЛОДЖУВАЧ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATERHAT.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATERHAT.GENERIC"
 msgid "AGGRESSIVE, SHARP... I HATE THAT I LIKE IT"
-msgstr ""
+msgstr "ЗУХВАЛА, СУВОРА... МЕНЕ БІСИТЬ, ЩО ВОНА МЕНІ ДО ВПОДОБИ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATER_WFHAT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ICESKATER_WFHAT"
 msgid "WHO DARES TO MOCK ME?"
-msgstr ""
+msgstr "ХТО НАСМІЛИТЬСЯ ГЛУЗУВАТИ З МЕНЕ?"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.ICESTAFF
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.ICESTAFF"
@@ -322651,7 +322651,7 @@ msgstr "ВІН МІСТИТЬ ЗАДОВІЛЬНУ КІЛЬКІСТЬ ПОЖИВ
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.LEAFPILE
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.LEAFPILE"
 msgid "FILTHY TREES LITTERING EVERYWHERE"
-msgstr ""
+msgstr "МЕРЗЕННІ ДЕРЕВА ВСЮДИ ПАСКУДЯТЬ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.LEAFYMEATBURGER
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.LEAFYMEATBURGER"
@@ -322996,7 +322996,7 @@ msgstr "НЕ МОЖУ РОЗГОРНУТИ ВІКНО"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.MAPSCROLL_WHIRLPOOL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.MAPSCROLL_WHIRLPOOL"
 msgid "NAVIGATIONAL ROUTE TO MASSIVE WHIRLPOOL ACQUIRED"
-msgstr ""
+msgstr "ОТРИМАНО НАВІГАЦІЙНИЙ МАРШРУТ ДО ВЕЛИЧЕЗНОГО ВИРУ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.MARBLE
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.MARBLE"
@@ -324166,7 +324166,7 @@ msgstr "ПРАКТИЧНИЙ ІНСТРУМЕНТ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.MUMMY_MERM
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.MUMMY_MERM"
 msgid "IS IT ATTEMPTING TO COVER ITS HIDEOUS MEAT BODY? GOOD"
-msgstr ""
+msgstr "ЦЕ ЙОГО СПРОБА ПРИХОВАТИ СВОЄ БРИДКЕ М'ЯСНЕ ТІЛО? ДОБРЕ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.MUSHGNOME
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.MUSHGNOME"
@@ -325676,7 +325676,7 @@ msgstr "СОЛОДКЕ ГАРБУЗОВЕ ПЮРЕ ПІДЖИВИТЬ МЕНЕ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.PUMPKIN_BOMB
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.PUMPKIN_BOMB"
 msgid "DETONATION WILL ENHANCE FESTIVE ATMOSPHERE"
-msgstr ""
+msgstr "ДЕТОНАЦІЯ ПІДСИЛИТЬ СВЯТКОВУ АТМОСФЕРУ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.PUMPKIN_COOKED
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.PUMPKIN_COOKED"
@@ -326501,7 +326501,7 @@ msgstr "Я НІЧОГО НЕ ВІДЧУВАЮ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_ADVENT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_ADVENT"
 msgid "YOUR PATHETIC ATTEMPTS TO INFECT ME WITH HOLIDAY CHEER WILL NOT SUCCEED"
-msgstr ""
+msgstr "ВАШІ ЖАЛЮГІДНІ СПРОБИ ЗАРАЗИТИ МЕНЕ СВЯТКОВИМ НАСТРОЄМ НЕ МАТИМУТЬ УСПІХУ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_BALATRO
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.RECORD_BALATRO"
@@ -327481,12 +327481,12 @@ msgstr "ПОВЕРТАЙСЯ В СВОЮ МЕРЗОТНУ ВОДУ, ДЕ ТОБ�
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG"
 msgid "NEED TO FIND MORE MENACING TONE"
-msgstr ""
+msgstr "ТОБІ СЛІД ПІДІБРАТИ БІЛЬШ ПОГРОЗЛИВИЙ ТОН"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.SINGINGSHELL_WINTERSFEASTBUG_ITEM"
 msgid "NEED TO FIND MORE MENACING TONE"
-msgstr ""
+msgstr "ТОБІ СЛІД ПІДІБРАТИ БІЛЬШ ПОГРОЗЛИВИЙ ТОН"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.SISTURN.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.SISTURN.GENERIC"
@@ -329591,7 +329591,7 @@ msgstr "УВАГА: ОБ'ЄКТ ЗНАХОДИТЬСЯ НА РАННІХ СТА�
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.VAMPIRE_BUNNY
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.VAMPIRE_BUNNY"
 msgid "WHERE DID IT GET THAT CAPE?"
-msgstr ""
+msgstr "ЗВІДКИ В НЬОГО ТОЙ ПЛАЩ?"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.VAULT_CHANDELIER_BROKEN
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.VAULT_CHANDELIER_BROKEN"
@@ -331001,47 +331001,47 @@ msgstr "ПРИВІТ, ДРУЖЕ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG.FRIENDLY
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG.FRIENDLY"
 msgid "I ACCEPT YOUR LOYALTY"
-msgstr ""
+msgstr "Я ПРИЙМАЮ ТВОЮ ВІДДАНІСТЬ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG.GENERIC"
 msgid "I CAN RELATE, BUT YOU STILL MUST DIE"
-msgstr ""
+msgstr "МИ З ТОБОЮ СХОЖІ, АЛЕ ТИ ВСЕ ОДНО МАЄШ ПОМЕРТИ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_BUGBELL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_BUGBELL"
 msgid "I WILL RING IN HOLIDAY FEAR"
-msgstr ""
+msgstr "Я СТВОРЮ АТМОСФЕРУ СВЯТКОВОГО СТРАХУ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_ORNAMENT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_ORNAMENT"
 msgid "I'LL ALLOW IT"
-msgstr ""
+msgstr "Я ДАМ НА НИХ ДОЗВІЛ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_SHELL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTBUG_SHELL"
 msgid "EXOSKELETON WEAPONIZES SOUNDWAVES. RESPECTABLE"
-msgstr ""
+msgstr "ЕКЗОСКЕЛЕТ ВИКОРИСТОВУЄ ЗВУКОВІ ХВИЛІ ЯК ЗБРОЮ. ЦЕ ВАРТЕ ПОВАГИ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.CAVE
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.CAVE"
 msgid "CANDLE WILL NOT IGNITE AT THIS DEPTH."
-msgstr ""
+msgstr "СВІЧКА НЕ ЗАПАЛИТЬСЯ НА ТАКІЙ ГЛИБИНІ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.GENERIC"
 msgid "FESTIVE BEACON DEPLOYMENT RECOMMENDED AT NIGHT"
-msgstr ""
+msgstr "СВЯТКОВИЙ МАЯК РЕКОМЕНДОВАНО ВМИКАТИ ВНОЧІ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.SUSPENDED"
 msgid "INSUFFICIENT TIME. WILL INITIATE EARLIER TOMORROW NIGHT"
-msgstr ""
+msgstr "НЕДОСТАТНЬО ЧАСУ. ЗАПУСК ВІДБУДЕТЬСЯ РАНІШЕ ЗАВТРА ВВЕЧЕРІ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.UNLIT
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTCANDLE.UNLIT"
 msgid "CANDLE NEEDS... CHEER. FEELINGS... ERRORERROR"
-msgstr ""
+msgstr "СВІЧЦІ ПОТРІБНЕ... СВЯТКОВЕ... ВІДЧУТТЯ... ПОМИЛКАПОМИЛКА"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTFUEL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTFUEL"
@@ -331071,17 +331071,17 @@ msgstr "ВІТАЮ, БРАТЕ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTPOKER
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTPOKER"
 msgid "YESSSS"
-msgstr ""
+msgstr "ТА-А-А-АК"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTSTOCKING.FULL
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTSTOCKING.FULL"
 msgid "IF CONTENTS GOOD, THEN MINE. ELSE: FLESHLING"
-msgstr ""
+msgstr "ЯКЩО ВМІСТ ПРИЙНЯТНИЙ — ВОНА МОЯ. ЯКЩО НІ — МОТЛОХ ЛИШУ М'ЯСОТІЛИМ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTERSFEASTSTOCKING.GENERIC"
 msgid "FILTHY SOCK FOR A FILTHY TREE"
-msgstr ""
+msgstr "ОГИДНА ШКАРПЕТКА ДЛЯ БРИДКОГО ДЕРЕВА"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD1
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD1"
@@ -331091,7 +331091,7 @@ msgstr "ДЕ ЛАСОЩІ У ФОРМІ РОБОТІВ"
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD10
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD10"
 msgid "WEIRD BUT GOOD"
-msgstr ""
+msgstr "ДИВНИЙ, АЛЕ СМАЧНИЙ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD2
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WINTER_FOOD2"
@@ -331196,12 +331196,12 @@ msgstr "МОЇ СЛУГИ ПООБІЦЯЛИ, ЩО В НЬОМУ ВИРОСТЕ 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WITCHBROOM.GENERIC
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WITCHBROOM.GENERIC"
 msgid "CHORES ARE BENEATH ME"
-msgstr ""
+msgstr "ХАТНІ СПРАВИ — ЦЕ НИЗЬКО ДЛЯ МЕНЕ"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WITCHBROOM.LIVING
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WITCHBROOM.LIVING"
 msgid "BROOM IS CORRUPTED"
-msgstr ""
+msgstr "МІТЛУ ВДОСКОНАЛЕНО"
 
 #. STRINGS.CHARACTERS.WX78.DESCRIBE.WOBSTER_DEN
 msgctxt "STRINGS.CHARACTERS.WX78.DESCRIBE.WOBSTER_DEN"
@@ -332676,7 +332676,7 @@ msgstr "Улюблена їжа"
 #. STRINGS.CHARACTER_BIOS.walter.3.desc
 msgctxt "STRINGS.CHARACTER_BIOS.walter.3.desc"
 msgid "The only thing that could ever rival Walter's love for the great outdoors was his fascination with monsters and mystery. Nothing captured his interest more than a spooky story heard over the radio or a local legend about an elusive cryptid.\nIt was that pursuit of the unknown that eventually led him to the Constant. While searching for a man who Walter believed would have answers to his questions about a mysterious creature rumored to live in the woods, he instead came upon an abandoned cabin. The owner seemed to have left hastily, leaving all their belongings behind... including an odd radio that miraculously still seemed to be working. With curiosity getting the better of him he investigated the radio further, springing a trap that had lain dormant for years...\nNow finding himself trapped in the Constant, Walter has befriended another lost soul - a scruffy dog named Woby. Though much about her remains a mystery, Walter has vowed to one day return her to her rightful home (after all, returning lost dogs is the Pinetree Pioneer thing to do)."
-msgstr "Єдине, що переважало Волтерову любов до дикої природи, — це його палке захоплення потворами та таємницями. Ніщо не вабило його так сильно, як моторошна історія по радіо чи місцева легенда про загадкового криптида.\n\nСаме гонитва за невідомим врешті-решт заманила Волтера до Константи. Розшукуючи людину, котра, на думку Волтера, могла відповісти на його запитання про загадкову істоту, що, за чутками, оселилася в лісі, хлопчик натомість натрапив на покинуте обістя. Здавалося, її власник квапливо покинув хатину, залишивши всі свої речі... зокрема дивний радіоприймач, котрий, на диво, досі, схоже, працював. Цікавість узяла гору, і Волтер вирішив докладніше дослідити його, мимоволі привівши в дію пастку, що пролежала бездіяльною роки...\n\nТепер, опинившись у пастці Константи, Волтер заприятелював з іншою заблукалою душею — кудлатою собакою на ім’я Вобі. Попри те, що про неї досі майже нічого не відомо, Волтер заприсягся одного дня повернути її до справжнього дому (зрештою, повертати загублених собак — саме те, що личить скаутові Шишколісся).\n"
+msgstr "Єдине, що переважало Волтерову любов до дикої природи, — це його палке захоплення потворами та таємницями. Ніщо не вабило його так сильно, як моторошна історія по радіо чи місцева легенда про загадкового криптида.\n\nСаме гонитва за невідомим врешті-решт заманила Волтера до Константи. Розшукуючи людину, котра, на думку Волтера, могла відповісти на його запитання про загадкову істоту, що, за чутками, оселилася в лісі, хлопчик натомість натрапив на покинуте обістя. Здавалося, її власник квапливо покинув хатину, залишивши всі свої речі... зокрема дивний радіоприймач, котрий, на диво, досі, схоже, працював. Цікавість узяла гору, і Волтер вирішив докладніше дослідити його, мимоволі привівши в дію пастку, що пролежала бездіяльною роки...\n\nТепер, опинившись у пастці Константи, Волтер заприятелював з іншою заблукалою душею — кудлатою собакою на ім'я Вобі. Попри те, що про неї досі майже нічого не відомо, Волтер заприсягся одного дня повернути її до справжнього дому (зрештою, повертати загублених собак — саме те, що личить скаутові Шишколісся)."
 
 #. STRINGS.CHARACTER_BIOS.walter.3.title
 msgctxt "STRINGS.CHARACTER_BIOS.walter.3.title"
@@ -332736,7 +332736,7 @@ msgstr "Улюблена їжа"
 #. STRINGS.CHARACTER_BIOS.warly.3.desc
 msgctxt "STRINGS.CHARACTER_BIOS.warly.3.desc"
 msgid "Warly left a promising career as a sous chef in Paris to return home and care for his aging mother Angeline, whose memory had begun to deteriorate. His world soon revolved around telling her stories about her life, playing her favorite music, cooking the recipes she had taught him when he was young... all in the hopes of catching that spark of recognition in her eyes. As time went on and Angeline's moments of clarity became fewer and farther in-between, Warly became more desperate, willing to try anything to bring back his beloved Maman...\nThat was when he first started hearing the voice on the radio."
-msgstr "Варлі облишив багатообіцяючу кар'єру су-шефа в Парижі, щоб повернутися додому і доглядати за своєю старіючою матір'ю Анжеліною, пам'ять якої почала погіршуватися. Незабаром його життя почало обертатися навколо того, щоб розповідати їй історії зі свого життя, вмикати її улюблену музику, готувати страви за рецептами, яких вона його навчила, коли була молодою... Все з надією побачити той самий проблиск спогадів у її старих очах. Час минав, а моменти, коли Анжелін щось пригадувала, ставали все коротші, а час між ними все більшав. Варлі став іще відчайдушнішим у спробах повернути свою любу матусю...\nІ саме тоді, він уперше почув голос по радіо."
+msgstr "Варлі облишив перспективну кар'єру су-шефа в Парижі, щоб повернутися додому й доглядати за своєю літньою матір'ю Анжеліною, пам'ять якої почала слабшати. Незабаром усе його життя зосередилося на турботі про неї: він розповідав їй історії з її минулого, вмикав її улюблену музику, готував за рецептами, які вона передала йому ще в дитинстві... І все це — в надії побачити в її очах той проблиск, коли вона впізнавала його. Час минав, а моменти просвітлення в Анжеліни траплялися дедалі рідше. Варлі дедалі більше впадав у відчай і був готовий на все, аби повернути свою любу матусю...\nІ саме тоді він уперше почув голос з радіо."
 
 #. STRINGS.CHARACTER_BIOS.warly.3.title
 msgctxt "STRINGS.CHARACTER_BIOS.warly.3.title"
@@ -333146,7 +333146,7 @@ msgstr "Улюблена їжа"
 #. STRINGS.CHARACTER_BIOS.wortox.3.desc
 msgctxt "STRINGS.CHARACTER_BIOS.wortox.3.desc"
 msgid "Wortox learned the hard way that one should always be mindful of the company they keep. Once a playful imp without a care in the world, Wortox spent his days helping a Krampus make mischief throughout the Constant. While the pair of rascals revelled in their roguery for a time, Wortox slowly began to see a darkness in the Krampus' heart, and the malice in his pranks. Not wishing for any real harm to come to anyone, the little imp finally put his cloven foot down, but in trying to stop his fiendish friend he unwittingly awakened a terrible power in himself..."
-msgstr "Вортоксу на власній шкурі довелося збагнути справжнє значення прислів’я «ти — це твоє оточення». Колись він був безтурботним, пустотливим бісеням, що разом із Крампусом вчиняло капості по всій Константі. Та лише з часом Вортокс почав помічати ту темряву, що огортала серце Крампуса, і дедалі зліші наміри, що проступали в його вчинках. Чортеня не хотіло, щоб безневинні жарти перетворилися на щось справді лихе, і врешті наважилося грюкнути копитцем та поставити свого лихого друга на місце — чим мимоволі пробудило в собі страшну силу..."
+msgstr "Вортоксу на власній шкурі довелося збагнути справжнє значення прислів'я «ти — це твоє оточення». Колись він був безтурботним, пустотливим бісеням, що разом із Крампусом вчиняло капості по всій Константі. Та лише з часом Вортокс почав помічати ту темряву, що огортала серце Крампуса, і дедалі зліші наміри, що проступали в його вчинках. Чортеня не хотіло, щоб безневинні жарти перетворилися на щось справді лихе, і врешті наважилося грюкнути копитцем та поставити свого лихого друга на місце — чим мимоволі пробудило в собі страшну силу..."
 
 #. STRINGS.CHARACTER_BIOS.wortox.3.title
 msgctxt "STRINGS.CHARACTER_BIOS.wortox.3.title"
@@ -333306,7 +333306,7 @@ msgstr "*Має кохану сокиру... \n*Точить війну з лі�
 #. STRINGS.CHARACTER_DESCRIPTIONS.wormwood
 msgctxt "STRINGS.CHARACTER_DESCRIPTIONS.wormwood"
 msgid "*Plants relate to him \n*Saddened when plants are killed \n*Has a Green Thumb \n*Food fills his stomach, but not his heart"
-msgstr "*Рослини споріднені йому \n*Сумує, коли рослини страждають \n*Має дар садівництва \n*Їжа наповнює його шлунок, але не серце"
+msgstr "*Свій серед рослин\n*Сумує, коли рослини гинуть\n*Має хист до садівництва\n*Їжа наповнює його живіт, але не серце"
 
 #. STRINGS.CHARACTER_DESCRIPTIONS.wortox
 msgctxt "STRINGS.CHARACTER_DESCRIPTIONS.wortox"
@@ -333336,7 +333336,7 @@ msgstr "Цитата"
 #. STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_NONE
 msgctxt "STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_NONE"
 msgid "Nothing in hand"
-msgstr "Пустими руками"
+msgstr "Порожніми руками"
 
 #. STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_TITLE
 msgctxt "STRINGS.CHARACTER_DETAILS.STARTING_ITEMS_TITLE"
@@ -351281,27 +351281,27 @@ msgstr "Платівка"
 #. STRINGS.NAMES.RECORD_ADVENT
 msgctxt "STRINGS.NAMES.RECORD_ADVENT"
 msgid "Winter's Feast"
-msgstr "Зимовий бенкет"
+msgstr "«Winter's Feast»"
 
 #. STRINGS.NAMES.RECORD_CREEPYFOREST
 msgctxt "STRINGS.NAMES.RECORD_CREEPYFOREST"
 msgid "Creepy Forest"
-msgstr ""
+msgstr "«Creepy Forest»"
 
 #. STRINGS.NAMES.RECORD_DRSTYLE
 msgctxt "STRINGS.NAMES.RECORD_DRSTYLE"
 msgid "D.R. Style"
-msgstr ""
+msgstr "«D.R. Style»"
 
 #. STRINGS.NAMES.RECORD_EFS
 msgctxt "STRINGS.NAMES.RECORD_EFS"
 msgid "E.F.S."
-msgstr ""
+msgstr "«E.F.S.»"
 
 #. STRINGS.NAMES.RECORD_HALLOWEDNIGHTS
 msgctxt "STRINGS.NAMES.RECORD_HALLOWEDNIGHTS"
 msgid "Hallowed Night"
-msgstr "Ніч усіх святих"
+msgstr "«Hallowed Night»"
 
 #. STRINGS.NAMES.REDGEM
 msgctxt "STRINGS.NAMES.REDGEM"
@@ -376956,7 +376956,7 @@ msgstr "Ласа зброя для тих, хто не хоче розлучат
 #. STRINGS.SKIN_DESCRIPTIONS.boomerang_bandedwood
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_bandedwood"
 msgid "Deadliness and fun, all bound into one."
-msgstr "Забавка й зброя — два в одному."
+msgstr "І для забави, і для розправи."
 
 #. STRINGS.SKIN_DESCRIPTIONS.boomerang_tiger
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.boomerang_tiger"
@@ -384041,7 +384041,7 @@ msgstr "Ця скриня містить наступні надбання дл�
 #. STRINGS.SKIN_DESCRIPTIONS.pack_boomerang_psn
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_boomerang_psn"
 msgid "This chest contains a Maiming Crescent."
-msgstr "Ця скриня містить спотворений півмісяць."
+msgstr "Ця скриня містить забійний півмісяць."
 
 #. STRINGS.SKIN_DESCRIPTIONS.pack_boy_items
 msgctxt "STRINGS.SKIN_DESCRIPTIONS.pack_boy_items"
@@ -398066,7 +398066,7 @@ msgstr "Бананоранг"
 #. STRINGS.SKIN_NAMES.boomerang_bandedwood
 msgctxt "STRINGS.SKIN_NAMES.boomerang_bandedwood"
 msgid "Maiming Crescent"
-msgstr "Спотворений півмісяць"
+msgstr "Забійний півмісяць"
 
 #. STRINGS.SKIN_NAMES.boomerang_tiger
 msgctxt "STRINGS.SKIN_NAMES.boomerang_tiger"
@@ -405151,7 +405151,7 @@ msgstr "Скриня «Прекрасний біфало»"
 #. STRINGS.SKIN_NAMES.pack_boomerang_psn
 msgctxt "STRINGS.SKIN_NAMES.pack_boomerang_psn"
 msgid "Maiming Crescent Chest"
-msgstr "Скриня «Спотворений півмісяць»"
+msgstr "Скриня «Забійний півмісяць»"
 
 #. STRINGS.SKIN_NAMES.pack_boy_items
 msgctxt "STRINGS.SKIN_NAMES.pack_boy_items"
@@ -410121,17 +410121,17 @@ msgstr "Небезпечна бритва"
 #. STRINGS.SKIN_NAMES.record_advent
 msgctxt "STRINGS.SKIN_NAMES.record_advent"
 msgid "Winter's Feast"
-msgstr ""
+msgstr "«Winter's Feast»"
 
 #. STRINGS.SKIN_NAMES.record_creepyforest
 msgctxt "STRINGS.SKIN_NAMES.record_creepyforest"
 msgid "Creepy Forest"
-msgstr "«Моторошний ліс»"
+msgstr "«Creepy Forest»"
 
 #. STRINGS.SKIN_NAMES.record_drstyle
 msgctxt "STRINGS.SKIN_NAMES.record_drstyle"
 msgid "D.R. Style"
-msgstr "«D.R. стиль»"
+msgstr "«D.R. Style»"
 
 #. STRINGS.SKIN_NAMES.record_efs
 msgctxt "STRINGS.SKIN_NAMES.record_efs"
@@ -410141,7 +410141,7 @@ msgstr "«E.F.S.»"
 #. STRINGS.SKIN_NAMES.record_hallowednights
 msgctxt "STRINGS.SKIN_NAMES.record_hallowednights"
 msgid "Hallowed Night"
-msgstr "«Ніч усіх святих»"
+msgstr "«Hallowed Night»"
 
 #. STRINGS.SKIN_NAMES.reflectivevest_cawnival
 msgctxt "STRINGS.SKIN_NAMES.reflectivevest_cawnival"
@@ -444406,12 +444406,12 @@ msgstr "Ви впевнені, що бажаєте створити автоно
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world. Players will not be able to receive or use Collection Items in this world."
-msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
+msgstr "Ви продовжуєте гру в офлайн світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі, а отримання та використання предметів колекції недоступні."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODEBODYRESUME_CANSKIN"
 msgid "You are resuming an offline world. Only users on your Local Area Network will be able to join this world."
-msgstr "Ви продовжуєте гру в автономному світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
+msgstr "Ви продовжуєте гру в офлайн світі. Приєднатися до світу можуть лише гравці з вашої локальної мережі."
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINEMODETITLE"
@@ -444421,7 +444421,7 @@ msgstr "Автономний режим"
 #. STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OFFLINE_WORLD"
 msgid "Offline"
-msgstr "Автономний"
+msgstr "Офлайн"
 
 #. STRINGS.UI.SERVERCREATIONSCREEN.OK
 msgctxt "STRINGS.UI.SERVERCREATIONSCREEN.OK"
